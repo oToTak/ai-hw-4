@@ -1,0 +1,1400 @@
+{"id": "syn00000", "skill": "N-ADD-MULTI", "statement": "Обчисли: 964 + 494", "answer": "1458"}
+{"id": "syn00001", "skill": "N-ADD-MULTI", "statement": "Обчисли: 876 + 530", "answer": "1406"}
+{"id": "syn00002", "skill": "N-ADD-MULTI", "statement": "Обчисли: 141 + 365", "answer": "506"}
+{"id": "syn00003", "skill": "N-ADD-MULTI", "statement": "Обчисли: 623 + 597", "answer": "1220"}
+{"id": "syn00004", "skill": "N-ADD-MULTI", "statement": "Обчисли: 514 + 902", "answer": "1416"}
+{"id": "syn00005", "skill": "N-ADD-MULTI", "statement": "Обчисли: 949 + 410", "answer": "1359"}
+{"id": "syn00006", "skill": "N-ADD-MULTI", "statement": "Обчисли: 588 + 466", "answer": "1054"}
+{"id": "syn00007", "skill": "N-ADD-MULTI", "statement": "Обчисли: 697 + 323", "answer": "1020"}
+{"id": "syn00008", "skill": "N-ADD-MULTI", "statement": "Обчисли: 616 + 242", "answer": "858"}
+{"id": "syn00009", "skill": "N-ADD-MULTI", "statement": "Обчисли: 388 + 243", "answer": "631"}
+{"id": "syn00010", "skill": "N-ADD-MULTI", "statement": "Обчисли: 873 + 197", "answer": "1070"}
+{"id": "syn00011", "skill": "N-ADD-MULTI", "statement": "Обчисли: 733 + 918", "answer": "1651"}
+{"id": "syn00012", "skill": "N-ADD-MULTI", "statement": "Обчисли: 356 + 645", "answer": "1001"}
+{"id": "syn00013", "skill": "N-ADD-MULTI", "statement": "Обчисли: 822 + 929", "answer": "1751"}
+{"id": "syn00014", "skill": "N-ADD-MULTI", "statement": "Обчисли: 716 + 250", "answer": "966"}
+{"id": "syn00015", "skill": "N-ADD-MULTI", "statement": "Обчисли: 417 + 201", "answer": "618"}
+{"id": "syn00016", "skill": "N-ADD-MULTI", "statement": "Обчисли: 847 + 175", "answer": "1022"}
+{"id": "syn00017", "skill": "N-ADD-MULTI", "statement": "Обчисли: 970 + 800", "answer": "1770"}
+{"id": "syn00018", "skill": "N-ADD-MULTI", "statement": "Обчисли: 438 + 583", "answer": "1021"}
+{"id": "syn00019", "skill": "N-ADD-MULTI", "statement": "Обчисли: 673 + 203", "answer": "876"}
+{"id": "syn00020", "skill": "N-ADD-MULTI", "statement": "Обчисли: 462 + 544", "answer": "1006"}
+{"id": "syn00021", "skill": "N-ADD-MULTI", "statement": "Обчисли: 423 + 725", "answer": "1148"}
+{"id": "syn00022", "skill": "N-ADD-MULTI", "statement": "Обчисли: 755 + 309", "answer": "1064"}
+{"id": "syn00023", "skill": "N-ADD-MULTI", "statement": "Обчисли: 665 + 588", "answer": "1253"}
+{"id": "syn00024", "skill": "N-ADD-MULTI", "statement": "Обчисли: 553 + 986", "answer": "1539"}
+{"id": "syn00025", "skill": "N-ADD-MULTI", "statement": "Обчисли: 633 + 366", "answer": "999"}
+{"id": "syn00026", "skill": "N-ADD-MULTI", "statement": "Обчисли: 163 + 924", "answer": "1087"}
+{"id": "syn00027", "skill": "N-ADD-MULTI", "statement": "Обчисли: 661 + 114", "answer": "775"}
+{"id": "syn00028", "skill": "N-ADD-MULTI", "statement": "Обчисли: 195 + 836", "answer": "1031"}
+{"id": "syn00029", "skill": "N-ADD-MULTI", "statement": "Обчисли: 960 + 508", "answer": "1468"}
+{"id": "syn00030", "skill": "N-ADD-MULTI", "statement": "Обчисли: 827 + 944", "answer": "1771"}
+{"id": "syn00031", "skill": "N-ADD-MULTI", "statement": "Обчисли: 903 + 784", "answer": "1687"}
+{"id": "syn00032", "skill": "N-ADD-MULTI", "statement": "Обчисли: 740 + 101", "answer": "841"}
+{"id": "syn00033", "skill": "N-ADD-MULTI", "statement": "Обчисли: 726 + 605", "answer": "1331"}
+{"id": "syn00034", "skill": "N-ADD-MULTI", "statement": "Обчисли: 947 + 988", "answer": "1935"}
+{"id": "syn00035", "skill": "N-ADD-MULTI", "statement": "Обчисли: 441 + 349", "answer": "790"}
+{"id": "syn00036", "skill": "N-ADD-MULTI", "statement": "Обчисли: 847 + 433", "answer": "1280"}
+{"id": "syn00037", "skill": "N-ADD-MULTI", "statement": "Обчисли: 820 + 991", "answer": "1811"}
+{"id": "syn00038", "skill": "N-ADD-MULTI", "statement": "Обчисли: 164 + 295", "answer": "459"}
+{"id": "syn00039", "skill": "N-ADD-MULTI", "statement": "Обчисли: 681 + 327", "answer": "1008"}
+{"id": "syn00040", "skill": "N-ADD-MULTI", "statement": "Обчисли: 344 + 922", "answer": "1266"}
+{"id": "syn00041", "skill": "N-ADD-MULTI", "statement": "Обчисли: 245 + 922", "answer": "1167"}
+{"id": "syn00042", "skill": "N-ADD-MULTI", "statement": "Обчисли: 656 + 558", "answer": "1214"}
+{"id": "syn00043", "skill": "N-ADD-MULTI", "statement": "Обчисли: 193 + 182", "answer": "375"}
+{"id": "syn00044", "skill": "N-ADD-MULTI", "statement": "Обчисли: 427 + 996", "answer": "1423"}
+{"id": "syn00045", "skill": "N-ADD-MULTI", "statement": "Обчисли: 620 + 601", "answer": "1221"}
+{"id": "syn00046", "skill": "N-ADD-MULTI", "statement": "Обчисли: 211 + 408", "answer": "619"}
+{"id": "syn00047", "skill": "N-ADD-MULTI", "statement": "Обчисли: 664 + 398", "answer": "1062"}
+{"id": "syn00048", "skill": "N-ADD-MULTI", "statement": "Обчисли: 823 + 227", "answer": "1050"}
+{"id": "syn00049", "skill": "N-ADD-MULTI", "statement": "Обчисли: 660 + 440", "answer": "1100"}
+{"id": "syn00050", "skill": "N-ADD-MULTI", "statement": "Обчисли: 934 + 653", "answer": "1587"}
+{"id": "syn00051", "skill": "N-ADD-MULTI", "statement": "Обчисли: 308 + 918", "answer": "1226"}
+{"id": "syn00052", "skill": "N-ADD-MULTI", "statement": "Обчисли: 717 + 660", "answer": "1377"}
+{"id": "syn00053", "skill": "N-ADD-MULTI", "statement": "Обчисли: 701 + 394", "answer": "1095"}
+{"id": "syn00054", "skill": "N-ADD-MULTI", "statement": "Обчисли: 555 + 193", "answer": "748"}
+{"id": "syn00055", "skill": "N-ADD-MULTI", "statement": "Обчисли: 710 + 917", "answer": "1627"}
+{"id": "syn00056", "skill": "N-ADD-MULTI", "statement": "Обчисли: 494 + 424", "answer": "918"}
+{"id": "syn00057", "skill": "N-ADD-MULTI", "statement": "Обчисли: 689 + 347", "answer": "1036"}
+{"id": "syn00058", "skill": "N-ADD-MULTI", "statement": "Обчисли: 397 + 288", "answer": "685"}
+{"id": "syn00059", "skill": "N-ADD-MULTI", "statement": "Обчисли: 293 + 941", "answer": "1234"}
+{"id": "syn00060", "skill": "N-ADD-MULTI", "statement": "Обчисли: 291 + 133", "answer": "424"}
+{"id": "syn00061", "skill": "N-ADD-MULTI", "statement": "Обчисли: 727 + 772", "answer": "1499"}
+{"id": "syn00062", "skill": "N-ADD-MULTI", "statement": "Обчисли: 366 + 587", "answer": "953"}
+{"id": "syn00063", "skill": "N-ADD-MULTI", "statement": "Обчисли: 170 + 191", "answer": "361"}
+{"id": "syn00064", "skill": "N-ADD-MULTI", "statement": "Обчисли: 795 + 875", "answer": "1670"}
+{"id": "syn00065", "skill": "N-ADD-MULTI", "statement": "Обчисли: 233 + 997", "answer": "1230"}
+{"id": "syn00066", "skill": "N-ADD-MULTI", "statement": "Обчисли: 253 + 139", "answer": "392"}
+{"id": "syn00067", "skill": "N-ADD-MULTI", "statement": "Обчисли: 962 + 182", "answer": "1144"}
+{"id": "syn00068", "skill": "N-ADD-MULTI", "statement": "Обчисли: 816 + 949", "answer": "1765"}
+{"id": "syn00069", "skill": "N-ADD-MULTI", "statement": "Обчисли: 653 + 799", "answer": "1452"}
+{"id": "syn00070", "skill": "N-ADD-MULTI", "statement": "Обчисли: 500 + 957", "answer": "1457"}
+{"id": "syn00071", "skill": "N-ADD-MULTI", "statement": "Обчисли: 822 + 637", "answer": "1459"}
+{"id": "syn00072", "skill": "N-ADD-MULTI", "statement": "Обчисли: 382 + 634", "answer": "1016"}
+{"id": "syn00073", "skill": "N-ADD-MULTI", "statement": "Обчисли: 931 + 341", "answer": "1272"}
+{"id": "syn00074", "skill": "N-ADD-MULTI", "statement": "Обчисли: 969 + 320", "answer": "1289"}
+{"id": "syn00075", "skill": "N-ADD-MULTI", "statement": "Обчисли: 795 + 703", "answer": "1498"}
+{"id": "syn00076", "skill": "N-ADD-MULTI", "statement": "Обчисли: 945 + 529", "answer": "1474"}
+{"id": "syn00077", "skill": "N-ADD-MULTI", "statement": "Обчисли: 693 + 381", "answer": "1074"}
+{"id": "syn00078", "skill": "N-ADD-MULTI", "statement": "Обчисли: 561 + 604", "answer": "1165"}
+{"id": "syn00079", "skill": "N-ADD-MULTI", "statement": "Обчисли: 776 + 756", "answer": "1532"}
+{"id": "syn00080", "skill": "N-ADD-MULTI", "statement": "Обчисли: 817 + 912", "answer": "1729"}
+{"id": "syn00081", "skill": "N-ADD-MULTI", "statement": "Обчисли: 465 + 184", "answer": "649"}
+{"id": "syn00082", "skill": "N-ADD-MULTI", "statement": "Обчисли: 432 + 727", "answer": "1159"}
+{"id": "syn00083", "skill": "N-ADD-MULTI", "statement": "Обчисли: 218 + 598", "answer": "816"}
+{"id": "syn00084", "skill": "N-ADD-MULTI", "statement": "Обчисли: 701 + 745", "answer": "1446"}
+{"id": "syn00085", "skill": "N-ADD-MULTI", "statement": "Обчисли: 443 + 965", "answer": "1408"}
+{"id": "syn00086", "skill": "N-ADD-MULTI", "statement": "Обчисли: 294 + 348", "answer": "642"}
+{"id": "syn00087", "skill": "N-ADD-MULTI", "statement": "Обчисли: 116 + 849", "answer": "965"}
+{"id": "syn00088", "skill": "N-ADD-MULTI", "statement": "Обчисли: 377 + 219", "answer": "596"}
+{"id": "syn00089", "skill": "N-ADD-MULTI", "statement": "Обчисли: 822 + 325", "answer": "1147"}
+{"id": "syn00090", "skill": "N-ADD-MULTI", "statement": "Обчисли: 480 + 913", "answer": "1393"}
+{"id": "syn00091", "skill": "N-ADD-MULTI", "statement": "Обчисли: 274 + 440", "answer": "714"}
+{"id": "syn00092", "skill": "N-ADD-MULTI", "statement": "Обчисли: 536 + 935", "answer": "1471"}
+{"id": "syn00093", "skill": "N-ADD-MULTI", "statement": "Обчисли: 163 + 203", "answer": "366"}
+{"id": "syn00094", "skill": "N-ADD-MULTI", "statement": "Обчисли: 901 + 249", "answer": "1150"}
+{"id": "syn00095", "skill": "N-ADD-MULTI", "statement": "Обчисли: 975 + 814", "answer": "1789"}
+{"id": "syn00096", "skill": "N-ADD-MULTI", "statement": "Обчисли: 324 + 146", "answer": "470"}
+{"id": "syn00097", "skill": "N-ADD-MULTI", "statement": "Обчисли: 936 + 687", "answer": "1623"}
+{"id": "syn00098", "skill": "N-ADD-MULTI", "statement": "Обчисли: 749 + 647", "answer": "1396"}
+{"id": "syn00099", "skill": "N-ADD-MULTI", "statement": "Обчисли: 716 + 796", "answer": "1512"}
+{"id": "syn00100", "skill": "N-SUB-MULTI", "statement": "Обчисли: 275 - 106", "answer": "169"}
+{"id": "syn00101", "skill": "N-SUB-MULTI", "statement": "Обчисли: 327 - 262", "answer": "65"}
+{"id": "syn00102", "skill": "N-SUB-MULTI", "statement": "Обчисли: 393 - 161", "answer": "232"}
+{"id": "syn00103", "skill": "N-SUB-MULTI", "statement": "Обчисли: 600 - 146", "answer": "454"}
+{"id": "syn00104", "skill": "N-SUB-MULTI", "statement": "Обчисли: 579 - 526", "answer": "53"}
+{"id": "syn00105", "skill": "N-SUB-MULTI", "statement": "Обчисли: 318 - 109", "answer": "209"}
+{"id": "syn00106", "skill": "N-SUB-MULTI", "statement": "Обчисли: 820 - 122", "answer": "698"}
+{"id": "syn00107", "skill": "N-SUB-MULTI", "statement": "Обчисли: 399 - 194", "answer": "205"}
+{"id": "syn00108", "skill": "N-SUB-MULTI", "statement": "Обчисли: 935 - 226", "answer": "709"}
+{"id": "syn00109", "skill": "N-SUB-MULTI", "statement": "Обчисли: 690 - 315", "answer": "375"}
+{"id": "syn00110", "skill": "N-SUB-MULTI", "statement": "Обчисли: 944 - 919", "answer": "25"}
+{"id": "syn00111", "skill": "N-SUB-MULTI", "statement": "Обчисли: 262 - 105", "answer": "157"}
+{"id": "syn00112", "skill": "N-SUB-MULTI", "statement": "Обчисли: 757 - 535", "answer": "222"}
+{"id": "syn00113", "skill": "N-SUB-MULTI", "statement": "Обчисли: 835 - 203", "answer": "632"}
+{"id": "syn00114", "skill": "N-SUB-MULTI", "statement": "Обчисли: 466 - 135", "answer": "331"}
+{"id": "syn00115", "skill": "N-SUB-MULTI", "statement": "Обчисли: 426 - 136", "answer": "290"}
+{"id": "syn00116", "skill": "N-SUB-MULTI", "statement": "Обчисли: 862 - 408", "answer": "454"}
+{"id": "syn00117", "skill": "N-SUB-MULTI", "statement": "Обчисли: 558 - 323", "answer": "235"}
+{"id": "syn00118", "skill": "N-SUB-MULTI", "statement": "Обчисли: 384 - 131", "answer": "253"}
+{"id": "syn00119", "skill": "N-SUB-MULTI", "statement": "Обчисли: 715 - 578", "answer": "137"}
+{"id": "syn00120", "skill": "N-SUB-MULTI", "statement": "Обчисли: 240 - 125", "answer": "115"}
+{"id": "syn00121", "skill": "N-SUB-MULTI", "statement": "Обчисли: 916 - 500", "answer": "416"}
+{"id": "syn00122", "skill": "N-SUB-MULTI", "statement": "Обчисли: 404 - 233", "answer": "171"}
+{"id": "syn00123", "skill": "N-SUB-MULTI", "statement": "Обчисли: 567 - 563", "answer": "4"}
+{"id": "syn00124", "skill": "N-SUB-MULTI", "statement": "Обчисли: 949 - 581", "answer": "368"}
+{"id": "syn00125", "skill": "N-SUB-MULTI", "statement": "Обчисли: 783 - 273", "answer": "510"}
+{"id": "syn00126", "skill": "N-SUB-MULTI", "statement": "Обчисли: 914 - 788", "answer": "126"}
+{"id": "syn00127", "skill": "N-SUB-MULTI", "statement": "Обчисли: 408 - 129", "answer": "279"}
+{"id": "syn00128", "skill": "N-SUB-MULTI", "statement": "Обчисли: 892 - 262", "answer": "630"}
+{"id": "syn00129", "skill": "N-SUB-MULTI", "statement": "Обчисли: 365 - 275", "answer": "90"}
+{"id": "syn00130", "skill": "N-SUB-MULTI", "statement": "Обчисли: 742 - 356", "answer": "386"}
+{"id": "syn00131", "skill": "N-SUB-MULTI", "statement": "Обчисли: 320 - 252", "answer": "68"}
+{"id": "syn00132", "skill": "N-SUB-MULTI", "statement": "Обчисли: 652 - 279", "answer": "373"}
+{"id": "syn00133", "skill": "N-SUB-MULTI", "statement": "Обчисли: 213 - 160", "answer": "53"}
+{"id": "syn00134", "skill": "N-SUB-MULTI", "statement": "Обчисли: 897 - 519", "answer": "378"}
+{"id": "syn00135", "skill": "N-SUB-MULTI", "statement": "Обчисли: 782 - 620", "answer": "162"}
+{"id": "syn00136", "skill": "N-SUB-MULTI", "statement": "Обчисли: 518 - 432", "answer": "86"}
+{"id": "syn00137", "skill": "N-SUB-MULTI", "statement": "Обчисли: 565 - 298", "answer": "267"}
+{"id": "syn00138", "skill": "N-SUB-MULTI", "statement": "Обчисли: 873 - 356", "answer": "517"}
+{"id": "syn00139", "skill": "N-SUB-MULTI", "statement": "Обчисли: 357 - 106", "answer": "251"}
+{"id": "syn00140", "skill": "N-SUB-MULTI", "statement": "Обчисли: 668 - 180", "answer": "488"}
+{"id": "syn00141", "skill": "N-SUB-MULTI", "statement": "Обчисли: 543 - 478", "answer": "65"}
+{"id": "syn00142", "skill": "N-SUB-MULTI", "statement": "Обчисли: 246 - 239", "answer": "7"}
+{"id": "syn00143", "skill": "N-SUB-MULTI", "statement": "Обчисли: 487 - 169", "answer": "318"}
+{"id": "syn00144", "skill": "N-SUB-MULTI", "statement": "Обчисли: 445 - 346", "answer": "99"}
+{"id": "syn00145", "skill": "N-SUB-MULTI", "statement": "Обчисли: 560 - 412", "answer": "148"}
+{"id": "syn00146", "skill": "N-SUB-MULTI", "statement": "Обчисли: 494 - 444", "answer": "50"}
+{"id": "syn00147", "skill": "N-SUB-MULTI", "statement": "Обчисли: 567 - 402", "answer": "165"}
+{"id": "syn00148", "skill": "N-SUB-MULTI", "statement": "Обчисли: 848 - 735", "answer": "113"}
+{"id": "syn00149", "skill": "N-SUB-MULTI", "statement": "Обчисли: 335 - 283", "answer": "52"}
+{"id": "syn00150", "skill": "N-SUB-MULTI", "statement": "Обчисли: 517 - 298", "answer": "219"}
+{"id": "syn00151", "skill": "N-SUB-MULTI", "statement": "Обчисли: 966 - 524", "answer": "442"}
+{"id": "syn00152", "skill": "N-SUB-MULTI", "statement": "Обчисли: 866 - 182", "answer": "684"}
+{"id": "syn00153", "skill": "N-SUB-MULTI", "statement": "Обчисли: 201 - 176", "answer": "25"}
+{"id": "syn00154", "skill": "N-SUB-MULTI", "statement": "Обчисли: 396 - 271", "answer": "125"}
+{"id": "syn00155", "skill": "N-SUB-MULTI", "statement": "Обчисли: 363 - 222", "answer": "141"}
+{"id": "syn00156", "skill": "N-SUB-MULTI", "statement": "Обчисли: 428 - 426", "answer": "2"}
+{"id": "syn00157", "skill": "N-SUB-MULTI", "statement": "Обчисли: 658 - 487", "answer": "171"}
+{"id": "syn00158", "skill": "N-SUB-MULTI", "statement": "Обчисли: 927 - 789", "answer": "138"}
+{"id": "syn00159", "skill": "N-SUB-MULTI", "statement": "Обчисли: 781 - 524", "answer": "257"}
+{"id": "syn00160", "skill": "N-SUB-MULTI", "statement": "Обчисли: 232 - 202", "answer": "30"}
+{"id": "syn00161", "skill": "N-SUB-MULTI", "statement": "Обчисли: 918 - 681", "answer": "237"}
+{"id": "syn00162", "skill": "N-SUB-MULTI", "statement": "Обчисли: 628 - 147", "answer": "481"}
+{"id": "syn00163", "skill": "N-SUB-MULTI", "statement": "Обчисли: 369 - 328", "answer": "41"}
+{"id": "syn00164", "skill": "N-SUB-MULTI", "statement": "Обчисли: 265 - 166", "answer": "99"}
+{"id": "syn00165", "skill": "N-SUB-MULTI", "statement": "Обчисли: 918 - 261", "answer": "657"}
+{"id": "syn00166", "skill": "N-SUB-MULTI", "statement": "Обчисли: 657 - 640", "answer": "17"}
+{"id": "syn00167", "skill": "N-SUB-MULTI", "statement": "Обчисли: 698 - 674", "answer": "24"}
+{"id": "syn00168", "skill": "N-SUB-MULTI", "statement": "Обчисли: 818 - 100", "answer": "718"}
+{"id": "syn00169", "skill": "N-SUB-MULTI", "statement": "Обчисли: 239 - 226", "answer": "13"}
+{"id": "syn00170", "skill": "N-SUB-MULTI", "statement": "Обчисли: 533 - 259", "answer": "274"}
+{"id": "syn00171", "skill": "N-SUB-MULTI", "statement": "Обчисли: 678 - 151", "answer": "527"}
+{"id": "syn00172", "skill": "N-SUB-MULTI", "statement": "Обчисли: 625 - 292", "answer": "333"}
+{"id": "syn00173", "skill": "N-SUB-MULTI", "statement": "Обчисли: 761 - 748", "answer": "13"}
+{"id": "syn00174", "skill": "N-SUB-MULTI", "statement": "Обчисли: 285 - 133", "answer": "152"}
+{"id": "syn00175", "skill": "N-SUB-MULTI", "statement": "Обчисли: 215 - 151", "answer": "64"}
+{"id": "syn00176", "skill": "N-SUB-MULTI", "statement": "Обчисли: 894 - 527", "answer": "367"}
+{"id": "syn00177", "skill": "N-SUB-MULTI", "statement": "Обчисли: 523 - 101", "answer": "422"}
+{"id": "syn00178", "skill": "N-SUB-MULTI", "statement": "Обчисли: 418 - 107", "answer": "311"}
+{"id": "syn00179", "skill": "N-SUB-MULTI", "statement": "Обчисли: 934 - 872", "answer": "62"}
+{"id": "syn00180", "skill": "N-SUB-MULTI", "statement": "Обчисли: 202 - 186", "answer": "16"}
+{"id": "syn00181", "skill": "N-SUB-MULTI", "statement": "Обчисли: 741 - 726", "answer": "15"}
+{"id": "syn00182", "skill": "N-SUB-MULTI", "statement": "Обчисли: 300 - 148", "answer": "152"}
+{"id": "syn00183", "skill": "N-SUB-MULTI", "statement": "Обчисли: 321 - 255", "answer": "66"}
+{"id": "syn00184", "skill": "N-SUB-MULTI", "statement": "Обчисли: 864 - 303", "answer": "561"}
+{"id": "syn00185", "skill": "N-SUB-MULTI", "statement": "Обчисли: 509 - 243", "answer": "266"}
+{"id": "syn00186", "skill": "N-SUB-MULTI", "statement": "Обчисли: 905 - 286", "answer": "619"}
+{"id": "syn00187", "skill": "N-SUB-MULTI", "statement": "Обчисли: 302 - 221", "answer": "81"}
+{"id": "syn00188", "skill": "N-SUB-MULTI", "statement": "Обчисли: 606 - 421", "answer": "185"}
+{"id": "syn00189", "skill": "N-SUB-MULTI", "statement": "Обчисли: 283 - 105", "answer": "178"}
+{"id": "syn00190", "skill": "N-SUB-MULTI", "statement": "Обчисли: 481 - 331", "answer": "150"}
+{"id": "syn00191", "skill": "N-SUB-MULTI", "statement": "Обчисли: 318 - 165", "answer": "153"}
+{"id": "syn00192", "skill": "N-SUB-MULTI", "statement": "Обчисли: 336 - 267", "answer": "69"}
+{"id": "syn00193", "skill": "N-SUB-MULTI", "statement": "Обчисли: 733 - 455", "answer": "278"}
+{"id": "syn00194", "skill": "N-SUB-MULTI", "statement": "Обчисли: 317 - 139", "answer": "178"}
+{"id": "syn00195", "skill": "N-SUB-MULTI", "statement": "Обчисли: 485 - 109", "answer": "376"}
+{"id": "syn00196", "skill": "N-SUB-MULTI", "statement": "Обчисли: 243 - 110", "answer": "133"}
+{"id": "syn00197", "skill": "N-SUB-MULTI", "statement": "Обчисли: 410 - 232", "answer": "178"}
+{"id": "syn00198", "skill": "N-SUB-MULTI", "statement": "Обчисли: 771 - 422", "answer": "349"}
+{"id": "syn00199", "skill": "N-SUB-MULTI", "statement": "Обчисли: 575 - 390", "answer": "185"}
+{"id": "syn00200", "skill": "N-MUL-MULTI", "statement": "Обчисли: 16 × 88", "answer": "1408"}
+{"id": "syn00201", "skill": "N-MUL-MULTI", "statement": "Обчисли: 94 × 74", "answer": "6956"}
+{"id": "syn00202", "skill": "N-MUL-MULTI", "statement": "Обчисли: 93 × 69", "answer": "6417"}
+{"id": "syn00203", "skill": "N-MUL-MULTI", "statement": "Обчисли: 92 × 66", "answer": "6072"}
+{"id": "syn00204", "skill": "N-MUL-MULTI", "statement": "Обчисли: 58 × 79", "answer": "4582"}
+{"id": "syn00205", "skill": "N-MUL-MULTI", "statement": "Обчисли: 33 × 37", "answer": "1221"}
+{"id": "syn00206", "skill": "N-MUL-MULTI", "statement": "Обчисли: 59 × 86", "answer": "5074"}
+{"id": "syn00207", "skill": "N-MUL-MULTI", "statement": "Обчисли: 48 × 12", "answer": "576"}
+{"id": "syn00208", "skill": "N-MUL-MULTI", "statement": "Обчисли: 28 × 30", "answer": "840"}
+{"id": "syn00209", "skill": "N-MUL-MULTI", "statement": "Обчисли: 45 × 53", "answer": "2385"}
+{"id": "syn00210", "skill": "N-MUL-MULTI", "statement": "Обчисли: 54 × 58", "answer": "3132"}
+{"id": "syn00211", "skill": "N-MUL-MULTI", "statement": "Обчисли: 22 × 54", "answer": "1188"}
+{"id": "syn00212", "skill": "N-MUL-MULTI", "statement": "Обчисли: 90 × 15", "answer": "1350"}
+{"id": "syn00213", "skill": "N-MUL-MULTI", "statement": "Обчисли: 16 × 45", "answer": "720"}
+{"id": "syn00214", "skill": "N-MUL-MULTI", "statement": "Обчисли: 31 × 30", "answer": "930"}
+{"id": "syn00215", "skill": "N-MUL-MULTI", "statement": "Обчисли: 85 × 48", "answer": "4080"}
+{"id": "syn00216", "skill": "N-MUL-MULTI", "statement": "Обчисли: 57 × 61", "answer": "3477"}
+{"id": "syn00217", "skill": "N-MUL-MULTI", "statement": "Обчисли: 81 × 27", "answer": "2187"}
+{"id": "syn00218", "skill": "N-MUL-MULTI", "statement": "Обчисли: 48 × 25", "answer": "1200"}
+{"id": "syn00219", "skill": "N-MUL-MULTI", "statement": "Обчисли: 72 × 41", "answer": "2952"}
+{"id": "syn00220", "skill": "N-MUL-MULTI", "statement": "Обчисли: 17 × 50", "answer": "850"}
+{"id": "syn00221", "skill": "N-MUL-MULTI", "statement": "Обчисли: 33 × 77", "answer": "2541"}
+{"id": "syn00222", "skill": "N-MUL-MULTI", "statement": "Обчисли: 20 × 49", "answer": "980"}
+{"id": "syn00223", "skill": "N-MUL-MULTI", "statement": "Обчисли: 62 × 53", "answer": "3286"}
+{"id": "syn00224", "skill": "N-MUL-MULTI", "statement": "Обчисли: 49 × 64", "answer": "3136"}
+{"id": "syn00225", "skill": "N-MUL-MULTI", "statement": "Обчисли: 24 × 23", "answer": "552"}
+{"id": "syn00226", "skill": "N-MUL-MULTI", "statement": "Обчисли: 82 × 72", "answer": "5904"}
+{"id": "syn00227", "skill": "N-MUL-MULTI", "statement": "Обчисли: 71 × 54", "answer": "3834"}
+{"id": "syn00228", "skill": "N-MUL-MULTI", "statement": "Обчисли: 54 × 26", "answer": "1404"}
+{"id": "syn00229", "skill": "N-MUL-MULTI", "statement": "Обчисли: 72 × 25", "answer": "1800"}
+{"id": "syn00230", "skill": "N-MUL-MULTI", "statement": "Обчисли: 15 × 49", "answer": "735"}
+{"id": "syn00231", "skill": "N-MUL-MULTI", "statement": "Обчисли: 53 × 98", "answer": "5194"}
+{"id": "syn00232", "skill": "N-MUL-MULTI", "statement": "Обчисли: 30 × 32", "answer": "960"}
+{"id": "syn00233", "skill": "N-MUL-MULTI", "statement": "Обчисли: 91 × 83", "answer": "7553"}
+{"id": "syn00234", "skill": "N-MUL-MULTI", "statement": "Обчисли: 59 × 92", "answer": "5428"}
+{"id": "syn00235", "skill": "N-MUL-MULTI", "statement": "Обчисли: 22 × 19", "answer": "418"}
+{"id": "syn00236", "skill": "N-MUL-MULTI", "statement": "Обчисли: 21 × 36", "answer": "756"}
+{"id": "syn00237", "skill": "N-MUL-MULTI", "statement": "Обчисли: 39 × 18", "answer": "702"}
+{"id": "syn00238", "skill": "N-MUL-MULTI", "statement": "Обчисли: 60 × 12", "answer": "720"}
+{"id": "syn00239", "skill": "N-MUL-MULTI", "statement": "Обчисли: 23 × 61", "answer": "1403"}
+{"id": "syn00240", "skill": "N-MUL-MULTI", "statement": "Обчисли: 82 × 77", "answer": "6314"}
+{"id": "syn00241", "skill": "N-MUL-MULTI", "statement": "Обчисли: 48 × 68", "answer": "3264"}
+{"id": "syn00242", "skill": "N-MUL-MULTI", "statement": "Обчисли: 73 × 85", "answer": "6205"}
+{"id": "syn00243", "skill": "N-MUL-MULTI", "statement": "Обчисли: 97 × 38", "answer": "3686"}
+{"id": "syn00244", "skill": "N-MUL-MULTI", "statement": "Обчисли: 65 × 21", "answer": "1365"}
+{"id": "syn00245", "skill": "N-MUL-MULTI", "statement": "Обчисли: 58 × 39", "answer": "2262"}
+{"id": "syn00246", "skill": "N-MUL-MULTI", "statement": "Обчисли: 44 × 85", "answer": "3740"}
+{"id": "syn00247", "skill": "N-MUL-MULTI", "statement": "Обчисли: 32 × 66", "answer": "2112"}
+{"id": "syn00248", "skill": "N-MUL-MULTI", "statement": "Обчисли: 35 × 56", "answer": "1960"}
+{"id": "syn00249", "skill": "N-MUL-MULTI", "statement": "Обчисли: 25 × 19", "answer": "475"}
+{"id": "syn00250", "skill": "N-MUL-MULTI", "statement": "Обчисли: 14 × 78", "answer": "1092"}
+{"id": "syn00251", "skill": "N-MUL-MULTI", "statement": "Обчисли: 68 × 97", "answer": "6596"}
+{"id": "syn00252", "skill": "N-MUL-MULTI", "statement": "Обчисли: 36 × 26", "answer": "936"}
+{"id": "syn00253", "skill": "N-MUL-MULTI", "statement": "Обчисли: 74 × 61", "answer": "4514"}
+{"id": "syn00254", "skill": "N-MUL-MULTI", "statement": "Обчисли: 43 × 37", "answer": "1591"}
+{"id": "syn00255", "skill": "N-MUL-MULTI", "statement": "Обчисли: 38 × 90", "answer": "3420"}
+{"id": "syn00256", "skill": "N-MUL-MULTI", "statement": "Обчисли: 29 × 24", "answer": "696"}
+{"id": "syn00257", "skill": "N-MUL-MULTI", "statement": "Обчисли: 36 × 69", "answer": "2484"}
+{"id": "syn00258", "skill": "N-MUL-MULTI", "statement": "Обчисли: 59 × 57", "answer": "3363"}
+{"id": "syn00259", "skill": "N-MUL-MULTI", "statement": "Обчисли: 80 × 30", "answer": "2400"}
+{"id": "syn00260", "skill": "N-MUL-MULTI", "statement": "Обчисли: 24 × 87", "answer": "2088"}
+{"id": "syn00261", "skill": "N-MUL-MULTI", "statement": "Обчисли: 73 × 29", "answer": "2117"}
+{"id": "syn00262", "skill": "N-MUL-MULTI", "statement": "Обчисли: 83 × 62", "answer": "5146"}
+{"id": "syn00263", "skill": "N-MUL-MULTI", "statement": "Обчисли: 92 × 98", "answer": "9016"}
+{"id": "syn00264", "skill": "N-MUL-MULTI", "statement": "Обчисли: 65 × 77", "answer": "5005"}
+{"id": "syn00265", "skill": "N-MUL-MULTI", "statement": "Обчисли: 74 × 97", "answer": "7178"}
+{"id": "syn00266", "skill": "N-MUL-MULTI", "statement": "Обчисли: 52 × 74", "answer": "3848"}
+{"id": "syn00267", "skill": "N-MUL-MULTI", "statement": "Обчисли: 74 × 92", "answer": "6808"}
+{"id": "syn00268", "skill": "N-MUL-MULTI", "statement": "Обчисли: 96 × 36", "answer": "3456"}
+{"id": "syn00269", "skill": "N-MUL-MULTI", "statement": "Обчисли: 80 × 89", "answer": "7120"}
+{"id": "syn00270", "skill": "N-MUL-MULTI", "statement": "Обчисли: 39 × 12", "answer": "468"}
+{"id": "syn00271", "skill": "N-MUL-MULTI", "statement": "Обчисли: 54 × 51", "answer": "2754"}
+{"id": "syn00272", "skill": "N-MUL-MULTI", "statement": "Обчисли: 52 × 15", "answer": "780"}
+{"id": "syn00273", "skill": "N-MUL-MULTI", "statement": "Обчисли: 78 × 29", "answer": "2262"}
+{"id": "syn00274", "skill": "N-MUL-MULTI", "statement": "Обчисли: 43 × 88", "answer": "3784"}
+{"id": "syn00275", "skill": "N-MUL-MULTI", "statement": "Обчисли: 30 × 59", "answer": "1770"}
+{"id": "syn00276", "skill": "N-MUL-MULTI", "statement": "Обчисли: 71 × 19", "answer": "1349"}
+{"id": "syn00277", "skill": "N-MUL-MULTI", "statement": "Обчисли: 21 × 77", "answer": "1617"}
+{"id": "syn00278", "skill": "N-MUL-MULTI", "statement": "Обчисли: 16 × 19", "answer": "304"}
+{"id": "syn00279", "skill": "N-MUL-MULTI", "statement": "Обчисли: 39 × 27", "answer": "1053"}
+{"id": "syn00280", "skill": "N-MUL-MULTI", "statement": "Обчисли: 16 × 49", "answer": "784"}
+{"id": "syn00281", "skill": "N-MUL-MULTI", "statement": "Обчисли: 12 × 68", "answer": "816"}
+{"id": "syn00282", "skill": "N-MUL-MULTI", "statement": "Обчисли: 53 × 31", "answer": "1643"}
+{"id": "syn00283", "skill": "N-MUL-MULTI", "statement": "Обчисли: 30 × 94", "answer": "2820"}
+{"id": "syn00284", "skill": "N-MUL-MULTI", "statement": "Обчисли: 69 × 58", "answer": "4002"}
+{"id": "syn00285", "skill": "N-MUL-MULTI", "statement": "Обчисли: 78 × 75", "answer": "5850"}
+{"id": "syn00286", "skill": "N-MUL-MULTI", "statement": "Обчисли: 15 × 84", "answer": "1260"}
+{"id": "syn00287", "skill": "N-MUL-MULTI", "statement": "Обчисли: 22 × 97", "answer": "2134"}
+{"id": "syn00288", "skill": "N-MUL-MULTI", "statement": "Обчисли: 77 × 87", "answer": "6699"}
+{"id": "syn00289", "skill": "N-MUL-MULTI", "statement": "Обчисли: 20 × 65", "answer": "1300"}
+{"id": "syn00290", "skill": "N-MUL-MULTI", "statement": "Обчисли: 37 × 48", "answer": "1776"}
+{"id": "syn00291", "skill": "N-MUL-MULTI", "statement": "Обчисли: 79 × 87", "answer": "6873"}
+{"id": "syn00292", "skill": "N-MUL-MULTI", "statement": "Обчисли: 64 × 72", "answer": "4608"}
+{"id": "syn00293", "skill": "N-MUL-MULTI", "statement": "Обчисли: 60 × 88", "answer": "5280"}
+{"id": "syn00294", "skill": "N-MUL-MULTI", "statement": "Обчисли: 86 × 40", "answer": "3440"}
+{"id": "syn00295", "skill": "N-MUL-MULTI", "statement": "Обчисли: 13 × 95", "answer": "1235"}
+{"id": "syn00296", "skill": "N-MUL-MULTI", "statement": "Обчисли: 11 × 34", "answer": "374"}
+{"id": "syn00297", "skill": "N-MUL-MULTI", "statement": "Обчисли: 49 × 75", "answer": "3675"}
+{"id": "syn00298", "skill": "N-MUL-MULTI", "statement": "Обчисли: 83 × 43", "answer": "3569"}
+{"id": "syn00299", "skill": "N-MUL-MULTI", "statement": "Обчисли: 53 × 19", "answer": "1007"}
+{"id": "syn00300", "skill": "N-DIV-MULTI", "statement": "Обчисли: 47628 : 9", "answer": "5292"}
+{"id": "syn00301", "skill": "N-DIV-MULTI", "statement": "Обчисли: 46110 : 6", "answer": "7685"}
+{"id": "syn00302", "skill": "N-DIV-MULTI", "statement": "Обчисли: 58288 : 8", "answer": "7286"}
+{"id": "syn00303", "skill": "N-DIV-MULTI", "statement": "Обчисли: 7366 : 2", "answer": "3683"}
+{"id": "syn00304", "skill": "N-DIV-MULTI", "statement": "Обчисли: 19656 : 4", "answer": "4914"}
+{"id": "syn00305", "skill": "N-DIV-MULTI", "statement": "Обчисли: 38832 : 6", "answer": "6472"}
+{"id": "syn00306", "skill": "N-DIV-MULTI", "statement": "Обчисли: 3176 : 2", "answer": "1588"}
+{"id": "syn00307", "skill": "N-DIV-MULTI", "statement": "Обчисли: 70614 : 9", "answer": "7846"}
+{"id": "syn00308", "skill": "N-DIV-MULTI", "statement": "Обчисли: 36232 : 4", "answer": "9058"}
+{"id": "syn00309", "skill": "N-DIV-MULTI", "statement": "Обчисли: 10440 : 3", "answer": "3480"}
+{"id": "syn00310", "skill": "N-DIV-MULTI", "statement": "Обчисли: 54152 : 7", "answer": "7736"}
+{"id": "syn00311", "skill": "N-DIV-MULTI", "statement": "Обчисли: 17278 : 2", "answer": "8639"}
+{"id": "syn00312", "skill": "N-DIV-MULTI", "statement": "Обчисли: 68144 : 8", "answer": "8518"}
+{"id": "syn00313", "skill": "N-DIV-MULTI", "statement": "Обчисли: 5324 : 2", "answer": "2662"}
+{"id": "syn00314", "skill": "N-DIV-MULTI", "statement": "Обчисли: 31320 : 9", "answer": "3480"}
+{"id": "syn00315", "skill": "N-DIV-MULTI", "statement": "Обчисли: 3062 : 2", "answer": "1531"}
+{"id": "syn00316", "skill": "N-DIV-MULTI", "statement": "Обчисли: 25224 : 4", "answer": "6306"}
+{"id": "syn00317", "skill": "N-DIV-MULTI", "statement": "Обчисли: 29991 : 3", "answer": "9997"}
+{"id": "syn00318", "skill": "N-DIV-MULTI", "statement": "Обчисли: 29358 : 7", "answer": "4194"}
+{"id": "syn00319", "skill": "N-DIV-MULTI", "statement": "Обчисли: 72264 : 8", "answer": "9033"}
+{"id": "syn00320", "skill": "N-DIV-MULTI", "statement": "Обчисли: 5955 : 3", "answer": "1985"}
+{"id": "syn00321", "skill": "N-DIV-MULTI", "statement": "Обчисли: 58815 : 9", "answer": "6535"}
+{"id": "syn00322", "skill": "N-DIV-MULTI", "statement": "Обчисли: 17565 : 3", "answer": "5855"}
+{"id": "syn00323", "skill": "N-DIV-MULTI", "statement": "Обчисли: 29404 : 4", "answer": "7351"}
+{"id": "syn00324", "skill": "N-DIV-MULTI", "statement": "Обчисли: 17946 : 6", "answer": "2991"}
+{"id": "syn00325", "skill": "N-DIV-MULTI", "statement": "Обчисли: 8125 : 5", "answer": "1625"}
+{"id": "syn00326", "skill": "N-DIV-MULTI", "statement": "Обчисли: 66264 : 8", "answer": "8283"}
+{"id": "syn00327", "skill": "N-DIV-MULTI", "statement": "Обчисли: 28840 : 7", "answer": "4120"}
+{"id": "syn00328", "skill": "N-DIV-MULTI", "statement": "Обчисли: 61569 : 9", "answer": "6841"}
+{"id": "syn00329", "skill": "N-DIV-MULTI", "statement": "Обчисли: 5193 : 3", "answer": "1731"}
+{"id": "syn00330", "skill": "N-DIV-MULTI", "statement": "Обчисли: 17930 : 2", "answer": "8965"}
+{"id": "syn00331", "skill": "N-DIV-MULTI", "statement": "Обчисли: 8616 : 6", "answer": "1436"}
+{"id": "syn00332", "skill": "N-DIV-MULTI", "statement": "Обчисли: 23810 : 5", "answer": "4762"}
+{"id": "syn00333", "skill": "N-DIV-MULTI", "statement": "Обчисли: 27693 : 3", "answer": "9231"}
+{"id": "syn00334", "skill": "N-DIV-MULTI", "statement": "Обчисли: 74464 : 8", "answer": "9308"}
+{"id": "syn00335", "skill": "N-DIV-MULTI", "statement": "Обчисли: 17148 : 6", "answer": "2858"}
+{"id": "syn00336", "skill": "N-DIV-MULTI", "statement": "Обчисли: 31916 : 4", "answer": "7979"}
+{"id": "syn00337", "skill": "N-DIV-MULTI", "statement": "Обчисли: 19008 : 8", "answer": "2376"}
+{"id": "syn00338", "skill": "N-DIV-MULTI", "statement": "Обчисли: 23427 : 3", "answer": "7809"}
+{"id": "syn00339", "skill": "N-DIV-MULTI", "statement": "Обчисли: 7875 : 3", "answer": "2625"}
+{"id": "syn00340", "skill": "N-DIV-MULTI", "statement": "Обчисли: 28464 : 8", "answer": "3558"}
+{"id": "syn00341", "skill": "N-DIV-MULTI", "statement": "Обчисли: 16638 : 2", "answer": "8319"}
+{"id": "syn00342", "skill": "N-DIV-MULTI", "statement": "Обчисли: 62656 : 8", "answer": "7832"}
+{"id": "syn00343", "skill": "N-DIV-MULTI", "statement": "Обчисли: 18272 : 2", "answer": "9136"}
+{"id": "syn00344", "skill": "N-DIV-MULTI", "statement": "Обчисли: 35966 : 7", "answer": "5138"}
+{"id": "syn00345", "skill": "N-DIV-MULTI", "statement": "Обчисли: 20325 : 3", "answer": "6775"}
+{"id": "syn00346", "skill": "N-DIV-MULTI", "statement": "Обчисли: 8964 : 3", "answer": "2988"}
+{"id": "syn00347", "skill": "N-DIV-MULTI", "statement": "Обчисли: 10367 : 7", "answer": "1481"}
+{"id": "syn00348", "skill": "N-DIV-MULTI", "statement": "Обчисли: 46893 : 7", "answer": "6699"}
+{"id": "syn00349", "skill": "N-DIV-MULTI", "statement": "Обчисли: 4652 : 4", "answer": "1163"}
+{"id": "syn00350", "skill": "N-DIV-MULTI", "statement": "Обчисли: 34965 : 5", "answer": "6993"}
+{"id": "syn00351", "skill": "N-DIV-MULTI", "statement": "Обчисли: 10041 : 3", "answer": "3347"}
+{"id": "syn00352", "skill": "N-DIV-MULTI", "statement": "Обчисли: 5260 : 5", "answer": "1052"}
+{"id": "syn00353", "skill": "N-DIV-MULTI", "statement": "Обчисли: 15090 : 5", "answer": "3018"}
+{"id": "syn00354", "skill": "N-DIV-MULTI", "statement": "Обчисли: 11608 : 2", "answer": "5804"}
+{"id": "syn00355", "skill": "N-DIV-MULTI", "statement": "Обчисли: 9821 : 7", "answer": "1403"}
+{"id": "syn00356", "skill": "N-DIV-MULTI", "statement": "Обчисли: 16620 : 5", "answer": "3324"}
+{"id": "syn00357", "skill": "N-DIV-MULTI", "statement": "Обчисли: 33756 : 4", "answer": "8439"}
+{"id": "syn00358", "skill": "N-DIV-MULTI", "statement": "Обчисли: 26430 : 3", "answer": "8810"}
+{"id": "syn00359", "skill": "N-DIV-MULTI", "statement": "Обчисли: 36610 : 7", "answer": "5230"}
+{"id": "syn00360", "skill": "N-DIV-MULTI", "statement": "Обчисли: 5828 : 4", "answer": "1457"}
+{"id": "syn00361", "skill": "N-DIV-MULTI", "statement": "Обчисли: 34670 : 5", "answer": "6934"}
+{"id": "syn00362", "skill": "N-DIV-MULTI", "statement": "Обчисли: 61285 : 7", "answer": "8755"}
+{"id": "syn00363", "skill": "N-DIV-MULTI", "statement": "Обчисли: 35130 : 6", "answer": "5855"}
+{"id": "syn00364", "skill": "N-DIV-MULTI", "statement": "Обчисли: 28105 : 7", "answer": "4015"}
+{"id": "syn00365", "skill": "N-DIV-MULTI", "statement": "Обчисли: 8040 : 3", "answer": "2680"}
+{"id": "syn00366", "skill": "N-DIV-MULTI", "statement": "Обчисли: 21372 : 6", "answer": "3562"}
+{"id": "syn00367", "skill": "N-DIV-MULTI", "statement": "Обчисли: 27256 : 8", "answer": "3407"}
+{"id": "syn00368", "skill": "N-DIV-MULTI", "statement": "Обчисли: 18600 : 4", "answer": "4650"}
+{"id": "syn00369", "skill": "N-DIV-MULTI", "statement": "Обчисли: 65296 : 7", "answer": "9328"}
+{"id": "syn00370", "skill": "N-DIV-MULTI", "statement": "Обчисли: 24385 : 5", "answer": "4877"}
+{"id": "syn00371", "skill": "N-DIV-MULTI", "statement": "Обчисли: 23072 : 4", "answer": "5768"}
+{"id": "syn00372", "skill": "N-DIV-MULTI", "statement": "Обчисли: 55139 : 7", "answer": "7877"}
+{"id": "syn00373", "skill": "N-DIV-MULTI", "statement": "Обчисли: 6332 : 2", "answer": "3166"}
+{"id": "syn00374", "skill": "N-DIV-MULTI", "statement": "Обчисли: 14904 : 2", "answer": "7452"}
+{"id": "syn00375", "skill": "N-DIV-MULTI", "statement": "Обчисли: 6597 : 3", "answer": "2199"}
+{"id": "syn00376", "skill": "N-DIV-MULTI", "statement": "Обчисли: 31540 : 4", "answer": "7885"}
+{"id": "syn00377", "skill": "N-DIV-MULTI", "statement": "Обчисли: 46968 : 6", "answer": "7828"}
+{"id": "syn00378", "skill": "N-DIV-MULTI", "statement": "Обчисли: 31668 : 4", "answer": "7917"}
+{"id": "syn00379", "skill": "N-DIV-MULTI", "statement": "Обчисли: 40854 : 6", "answer": "6809"}
+{"id": "syn00380", "skill": "N-DIV-MULTI", "statement": "Обчисли: 15192 : 3", "answer": "5064"}
+{"id": "syn00381", "skill": "N-DIV-MULTI", "statement": "Обчисли: 63441 : 9", "answer": "7049"}
+{"id": "syn00382", "skill": "N-DIV-MULTI", "statement": "Обчисли: 14334 : 2", "answer": "7167"}
+{"id": "syn00383", "skill": "N-DIV-MULTI", "statement": "Обчисли: 9104 : 8", "answer": "1138"}
+{"id": "syn00384", "skill": "N-DIV-MULTI", "statement": "Обчисли: 50024 : 8", "answer": "6253"}
+{"id": "syn00385", "skill": "N-DIV-MULTI", "statement": "Обчисли: 39078 : 9", "answer": "4342"}
+{"id": "syn00386", "skill": "N-DIV-MULTI", "statement": "Обчисли: 40635 : 7", "answer": "5805"}
+{"id": "syn00387", "skill": "N-DIV-MULTI", "statement": "Обчисли: 22419 : 9", "answer": "2491"}
+{"id": "syn00388", "skill": "N-DIV-MULTI", "statement": "Обчисли: 11116 : 4", "answer": "2779"}
+{"id": "syn00389", "skill": "N-DIV-MULTI", "statement": "Обчисли: 17022 : 6", "answer": "2837"}
+{"id": "syn00390", "skill": "N-DIV-MULTI", "statement": "Обчисли: 33236 : 4", "answer": "8309"}
+{"id": "syn00391", "skill": "N-DIV-MULTI", "statement": "Обчисли: 32296 : 8", "answer": "4037"}
+{"id": "syn00392", "skill": "N-DIV-MULTI", "statement": "Обчисли: 64584 : 8", "answer": "8073"}
+{"id": "syn00393", "skill": "N-DIV-MULTI", "statement": "Обчисли: 20248 : 4", "answer": "5062"}
+{"id": "syn00394", "skill": "N-DIV-MULTI", "statement": "Обчисли: 59184 : 9", "answer": "6576"}
+{"id": "syn00395", "skill": "N-DIV-MULTI", "statement": "Обчисли: 27288 : 4", "answer": "6822"}
+{"id": "syn00396", "skill": "N-DIV-MULTI", "statement": "Обчисли: 21753 : 9", "answer": "2417"}
+{"id": "syn00397", "skill": "N-DIV-MULTI", "statement": "Обчисли: 39024 : 9", "answer": "4336"}
+{"id": "syn00398", "skill": "N-DIV-MULTI", "statement": "Обчисли: 6180 : 6", "answer": "1030"}
+{"id": "syn00399", "skill": "N-DIV-MULTI", "statement": "Обчисли: 77121 : 9", "answer": "8569"}
+{"id": "syn00400", "skill": "D-ADD", "statement": "Обчисли: 23,3 + 19,75", "answer": "43.05"}
+{"id": "syn00401", "skill": "D-ADD", "statement": "Обчисли: 90,32 + 44,4", "answer": "134.72"}
+{"id": "syn00402", "skill": "D-ADD", "statement": "Обчисли: 16,16 + 39,07", "answer": "55.23"}
+{"id": "syn00403", "skill": "D-ADD", "statement": "Обчисли: 46,88 + 13,3", "answer": "60.18"}
+{"id": "syn00404", "skill": "D-ADD", "statement": "Обчисли: 7,64 + 27,2", "answer": "34.84"}
+{"id": "syn00405", "skill": "D-ADD", "statement": "Обчисли: 87,19 + 73,84", "answer": "161.03"}
+{"id": "syn00406", "skill": "D-ADD", "statement": "Обчисли: 77,4 + 58,97", "answer": "136.37"}
+{"id": "syn00407", "skill": "D-ADD", "statement": "Обчисли: 33,11 + 4,6", "answer": "37.71"}
+{"id": "syn00408", "skill": "D-ADD", "statement": "Обчисли: 82,1 + 51,07", "answer": "133.17"}
+{"id": "syn00409", "skill": "D-ADD", "statement": "Обчисли: 20,36 + 92,2", "answer": "112.56"}
+{"id": "syn00410", "skill": "D-ADD", "statement": "Обчисли: 7,9 + 48,46", "answer": "56.36"}
+{"id": "syn00411", "skill": "D-ADD", "statement": "Обчисли: 86,16 + 59,7", "answer": "145.86"}
+{"id": "syn00412", "skill": "D-ADD", "statement": "Обчисли: 55,4 + 43,0", "answer": "98.4"}
+{"id": "syn00413", "skill": "D-ADD", "statement": "Обчисли: 46,64 + 73,47", "answer": "120.11"}
+{"id": "syn00414", "skill": "D-ADD", "statement": "Обчисли: 94,09 + 17,0", "answer": "111.09"}
+{"id": "syn00415", "skill": "D-ADD", "statement": "Обчисли: 72,3 + 40,0", "answer": "112.3"}
+{"id": "syn00416", "skill": "D-ADD", "statement": "Обчисли: 97,83 + 23,86", "answer": "121.69"}
+{"id": "syn00417", "skill": "D-ADD", "statement": "Обчисли: 59,00 + 69,01", "answer": "128.01"}
+{"id": "syn00418", "skill": "D-ADD", "statement": "Обчисли: 49,8 + 83,17", "answer": "132.97"}
+{"id": "syn00419", "skill": "D-ADD", "statement": "Обчисли: 81,72 + 46,4", "answer": "128.12"}
+{"id": "syn00420", "skill": "D-ADD", "statement": "Обчисли: 24,39 + 9,58", "answer": "33.97"}
+{"id": "syn00421", "skill": "D-ADD", "statement": "Обчисли: 3,6 + 78,25", "answer": "81.85"}
+{"id": "syn00422", "skill": "D-ADD", "statement": "Обчисли: 2,65 + 71,3", "answer": "73.95"}
+{"id": "syn00423", "skill": "D-ADD", "statement": "Обчисли: 71,2 + 2,05", "answer": "73.25"}
+{"id": "syn00424", "skill": "D-ADD", "statement": "Обчисли: 7,74 + 64,5", "answer": "72.24"}
+{"id": "syn00425", "skill": "D-ADD", "statement": "Обчисли: 28,6 + 38,14", "answer": "66.74"}
+{"id": "syn00426", "skill": "D-ADD", "statement": "Обчисли: 77,9 + 32,32", "answer": "110.22"}
+{"id": "syn00427", "skill": "D-ADD", "statement": "Обчисли: 45,4 + 55,09", "answer": "100.49"}
+{"id": "syn00428", "skill": "D-ADD", "statement": "Обчисли: 28,56 + 70,09", "answer": "98.65"}
+{"id": "syn00429", "skill": "D-ADD", "statement": "Обчисли: 25,25 + 25,16", "answer": "50.41"}
+{"id": "syn00430", "skill": "D-ADD", "statement": "Обчисли: 22,17 + 94,2", "answer": "116.37"}
+{"id": "syn00431", "skill": "D-ADD", "statement": "Обчисли: 46,4 + 64,71", "answer": "111.11"}
+{"id": "syn00432", "skill": "D-ADD", "statement": "Обчисли: 81,60 + 37,07", "answer": "118.67"}
+{"id": "syn00433", "skill": "D-ADD", "statement": "Обчисли: 45,9 + 61,0", "answer": "106.9"}
+{"id": "syn00434", "skill": "D-ADD", "statement": "Обчисли: 93,7 + 6,45", "answer": "100.15"}
+{"id": "syn00435", "skill": "D-ADD", "statement": "Обчисли: 65,8 + 90,1", "answer": "155.9"}
+{"id": "syn00436", "skill": "D-ADD", "statement": "Обчисли: 38,2 + 77,0", "answer": "115.2"}
+{"id": "syn00437", "skill": "D-ADD", "statement": "Обчисли: 24,8 + 15,19", "answer": "39.99"}
+{"id": "syn00438", "skill": "D-ADD", "statement": "Обчисли: 58,84 + 76,08", "answer": "134.92"}
+{"id": "syn00439", "skill": "D-ADD", "statement": "Обчисли: 65,7 + 96,18", "answer": "161.88"}
+{"id": "syn00440", "skill": "D-ADD", "statement": "Обчисли: 81,31 + 78,93", "answer": "160.24"}
+{"id": "syn00441", "skill": "D-ADD", "statement": "Обчисли: 35,5 + 7,91", "answer": "43.41"}
+{"id": "syn00442", "skill": "D-ADD", "statement": "Обчисли: 6,3 + 36,8", "answer": "43.1"}
+{"id": "syn00443", "skill": "D-ADD", "statement": "Обчисли: 30,6 + 15,3", "answer": "45.9"}
+{"id": "syn00444", "skill": "D-ADD", "statement": "Обчисли: 81,5 + 37,39", "answer": "118.89"}
+{"id": "syn00445", "skill": "D-ADD", "statement": "Обчисли: 92,38 + 47,4", "answer": "139.78"}
+{"id": "syn00446", "skill": "D-ADD", "statement": "Обчисли: 35,7 + 63,0", "answer": "98.7"}
+{"id": "syn00447", "skill": "D-ADD", "statement": "Обчисли: 82,3 + 53,90", "answer": "136.2"}
+{"id": "syn00448", "skill": "D-ADD", "statement": "Обчисли: 54,27 + 5,72", "answer": "59.99"}
+{"id": "syn00449", "skill": "D-ADD", "statement": "Обчисли: 20,4 + 14,12", "answer": "34.52"}
+{"id": "syn00450", "skill": "D-ADD", "statement": "Обчисли: 90,0 + 31,76", "answer": "121.76"}
+{"id": "syn00451", "skill": "D-ADD", "statement": "Обчисли: 26,7 + 52,15", "answer": "78.85"}
+{"id": "syn00452", "skill": "D-ADD", "statement": "Обчисли: 42,72 + 57,35", "answer": "100.07"}
+{"id": "syn00453", "skill": "D-ADD", "statement": "Обчисли: 5,5 + 91,43", "answer": "96.93"}
+{"id": "syn00454", "skill": "D-ADD", "statement": "Обчисли: 1,9 + 82,15", "answer": "84.05"}
+{"id": "syn00455", "skill": "D-ADD", "statement": "Обчисли: 8,77 + 81,86", "answer": "90.63"}
+{"id": "syn00456", "skill": "D-ADD", "statement": "Обчисли: 73,10 + 9,7", "answer": "82.8"}
+{"id": "syn00457", "skill": "D-ADD", "statement": "Обчисли: 25,6 + 85,6", "answer": "111.2"}
+{"id": "syn00458", "skill": "D-ADD", "statement": "Обчисли: 43,3 + 46,1", "answer": "89.4"}
+{"id": "syn00459", "skill": "D-ADD", "statement": "Обчисли: 84,7 + 92,58", "answer": "177.28"}
+{"id": "syn00460", "skill": "D-ADD", "statement": "Обчисли: 7,44 + 26,5", "answer": "33.94"}
+{"id": "syn00461", "skill": "D-ADD", "statement": "Обчисли: 37,05 + 87,0", "answer": "124.05"}
+{"id": "syn00462", "skill": "D-ADD", "statement": "Обчисли: 58,68 + 72,24", "answer": "130.92"}
+{"id": "syn00463", "skill": "D-ADD", "statement": "Обчисли: 58,0 + 89,64", "answer": "147.64"}
+{"id": "syn00464", "skill": "D-ADD", "statement": "Обчисли: 73,8 + 73,38", "answer": "147.18"}
+{"id": "syn00465", "skill": "D-ADD", "statement": "Обчисли: 88,84 + 45,65", "answer": "134.49"}
+{"id": "syn00466", "skill": "D-ADD", "statement": "Обчисли: 2,6 + 63,9", "answer": "66.5"}
+{"id": "syn00467", "skill": "D-ADD", "statement": "Обчисли: 18,6 + 41,75", "answer": "60.35"}
+{"id": "syn00468", "skill": "D-ADD", "statement": "Обчисли: 30,1 + 76,9", "answer": "107"}
+{"id": "syn00469", "skill": "D-ADD", "statement": "Обчисли: 9,15 + 40,3", "answer": "49.45"}
+{"id": "syn00470", "skill": "D-ADD", "statement": "Обчисли: 20,37 + 38,61", "answer": "58.98"}
+{"id": "syn00471", "skill": "D-ADD", "statement": "Обчисли: 37,30 + 7,6", "answer": "44.9"}
+{"id": "syn00472", "skill": "D-ADD", "statement": "Обчисли: 54,62 + 39,2", "answer": "93.82"}
+{"id": "syn00473", "skill": "D-ADD", "statement": "Обчисли: 47,99 + 15,0", "answer": "62.99"}
+{"id": "syn00474", "skill": "D-ADD", "statement": "Обчисли: 57,6 + 61,12", "answer": "118.72"}
+{"id": "syn00475", "skill": "D-ADD", "statement": "Обчисли: 84,1 + 90,7", "answer": "174.8"}
+{"id": "syn00476", "skill": "D-ADD", "statement": "Обчисли: 26,43 + 53,2", "answer": "79.63"}
+{"id": "syn00477", "skill": "D-ADD", "statement": "Обчисли: 14,8 + 81,0", "answer": "95.8"}
+{"id": "syn00478", "skill": "D-ADD", "statement": "Обчисли: 94,30 + 25,0", "answer": "119.3"}
+{"id": "syn00479", "skill": "D-ADD", "statement": "Обчисли: 84,5 + 78,8", "answer": "163.3"}
+{"id": "syn00480", "skill": "D-ADD", "statement": "Обчисли: 58,91 + 65,4", "answer": "124.31"}
+{"id": "syn00481", "skill": "D-ADD", "statement": "Обчисли: 18,69 + 54,9", "answer": "73.59"}
+{"id": "syn00482", "skill": "D-ADD", "statement": "Обчисли: 81,15 + 51,57", "answer": "132.72"}
+{"id": "syn00483", "skill": "D-ADD", "statement": "Обчисли: 23,5 + 68,6", "answer": "92.1"}
+{"id": "syn00484", "skill": "D-ADD", "statement": "Обчисли: 79,79 + 13,90", "answer": "93.69"}
+{"id": "syn00485", "skill": "D-ADD", "statement": "Обчисли: 23,51 + 32,30", "answer": "55.81"}
+{"id": "syn00486", "skill": "D-ADD", "statement": "Обчисли: 48,79 + 10,69", "answer": "59.48"}
+{"id": "syn00487", "skill": "D-ADD", "statement": "Обчисли: 4,9 + 41,89", "answer": "46.79"}
+{"id": "syn00488", "skill": "D-ADD", "statement": "Обчисли: 73,28 + 27,6", "answer": "100.88"}
+{"id": "syn00489", "skill": "D-ADD", "statement": "Обчисли: 27,59 + 3,78", "answer": "31.37"}
+{"id": "syn00490", "skill": "D-ADD", "statement": "Обчисли: 94,97 + 75,9", "answer": "170.87"}
+{"id": "syn00491", "skill": "D-ADD", "statement": "Обчисли: 37,1 + 51,2", "answer": "88.3"}
+{"id": "syn00492", "skill": "D-ADD", "statement": "Обчисли: 3,5 + 5,6", "answer": "9.1"}
+{"id": "syn00493", "skill": "D-ADD", "statement": "Обчисли: 24,1 + 11,90", "answer": "36"}
+{"id": "syn00494", "skill": "D-ADD", "statement": "Обчисли: 36,3 + 23,25", "answer": "59.55"}
+{"id": "syn00495", "skill": "D-ADD", "statement": "Обчисли: 46,9 + 24,27", "answer": "71.17"}
+{"id": "syn00496", "skill": "D-ADD", "statement": "Обчисли: 52,11 + 67,4", "answer": "119.51"}
+{"id": "syn00497", "skill": "D-ADD", "statement": "Обчисли: 67,95 + 2,57", "answer": "70.52"}
+{"id": "syn00498", "skill": "D-ADD", "statement": "Обчисли: 44,21 + 7,87", "answer": "52.08"}
+{"id": "syn00499", "skill": "D-ADD", "statement": "Обчисли: 42,8 + 29,06", "answer": "71.86"}
+{"id": "syn00500", "skill": "D-SUB", "statement": "Обчисли: 64,6 - 52,2", "answer": "12.4"}
+{"id": "syn00501", "skill": "D-SUB", "statement": "Обчисли: 39,89 - 9,1", "answer": "30.79"}
+{"id": "syn00502", "skill": "D-SUB", "statement": "Обчисли: 98,9 - 26,2", "answer": "72.7"}
+{"id": "syn00503", "skill": "D-SUB", "statement": "Обчисли: 77,0 - 74,5", "answer": "2.5"}
+{"id": "syn00504", "skill": "D-SUB", "statement": "Обчисли: 64,5 - 44,7", "answer": "19.8"}
+{"id": "syn00505", "skill": "D-SUB", "statement": "Обчисли: 26,8 - 25,58", "answer": "1.22"}
+{"id": "syn00506", "skill": "D-SUB", "statement": "Обчисли: 65,0 - 62,68", "answer": "2.32"}
+{"id": "syn00507", "skill": "D-SUB", "statement": "Обчисли: 51,8 - 37,6", "answer": "14.2"}
+{"id": "syn00508", "skill": "D-SUB", "statement": "Обчисли: 39,69 - 25,70", "answer": "13.99"}
+{"id": "syn00509", "skill": "D-SUB", "statement": "Обчисли: 56,31 - 27,58", "answer": "28.73"}
+{"id": "syn00510", "skill": "D-SUB", "statement": "Обчисли: 81,66 - 3,42", "answer": "78.24"}
+{"id": "syn00511", "skill": "D-SUB", "statement": "Обчисли: 91,18 - 87,89", "answer": "3.29"}
+{"id": "syn00512", "skill": "D-SUB", "statement": "Обчисли: 7,27 - 6,72", "answer": "0.55"}
+{"id": "syn00513", "skill": "D-SUB", "statement": "Обчисли: 65,72 - 42,3", "answer": "23.42"}
+{"id": "syn00514", "skill": "D-SUB", "statement": "Обчисли: 82,26 - 3,1", "answer": "79.16"}
+{"id": "syn00515", "skill": "D-SUB", "statement": "Обчисли: 96,35 - 6,61", "answer": "89.74"}
+{"id": "syn00516", "skill": "D-SUB", "statement": "Обчисли: 64,25 - 34,93", "answer": "29.32"}
+{"id": "syn00517", "skill": "D-SUB", "statement": "Обчисли: 58,9 - 35,23", "answer": "23.67"}
+{"id": "syn00518", "skill": "D-SUB", "statement": "Обчисли: 40,75 - 27,63", "answer": "13.12"}
+{"id": "syn00519", "skill": "D-SUB", "statement": "Обчисли: 60,8 - 34,8", "answer": "26"}
+{"id": "syn00520", "skill": "D-SUB", "statement": "Обчисли: 98,5 - 58,8", "answer": "39.7"}
+{"id": "syn00521", "skill": "D-SUB", "statement": "Обчисли: 60,50 - 49,07", "answer": "11.43"}
+{"id": "syn00522", "skill": "D-SUB", "statement": "Обчисли: 82,07 - 71,61", "answer": "10.46"}
+{"id": "syn00523", "skill": "D-SUB", "statement": "Обчисли: 59,2 - 1,1", "answer": "58.1"}
+{"id": "syn00524", "skill": "D-SUB", "statement": "Обчисли: 46,2 - 35,9", "answer": "10.3"}
+{"id": "syn00525", "skill": "D-SUB", "statement": "Обчисли: 98,1 - 43,20", "answer": "54.9"}
+{"id": "syn00526", "skill": "D-SUB", "statement": "Обчисли: 46,66 - 8,1", "answer": "38.56"}
+{"id": "syn00527", "skill": "D-SUB", "statement": "Обчисли: 55,2 - 7,4", "answer": "47.8"}
+{"id": "syn00528", "skill": "D-SUB", "statement": "Обчисли: 97,4 - 60,3", "answer": "37.1"}
+{"id": "syn00529", "skill": "D-SUB", "statement": "Обчисли: 72,21 - 52,01", "answer": "20.2"}
+{"id": "syn00530", "skill": "D-SUB", "statement": "Обчисли: 46,94 - 3,23", "answer": "43.71"}
+{"id": "syn00531", "skill": "D-SUB", "statement": "Обчисли: 89,12 - 57,07", "answer": "32.05"}
+{"id": "syn00532", "skill": "D-SUB", "statement": "Обчисли: 73,2 - 24,21", "answer": "48.99"}
+{"id": "syn00533", "skill": "D-SUB", "statement": "Обчисли: 81,3 - 77,8", "answer": "3.5"}
+{"id": "syn00534", "skill": "D-SUB", "statement": "Обчисли: 60,13 - 6,95", "answer": "53.18"}
+{"id": "syn00535", "skill": "D-SUB", "statement": "Обчисли: 38,40 - 38,0", "answer": "0.4"}
+{"id": "syn00536", "skill": "D-SUB", "statement": "Обчисли: 70,6 - 65,6", "answer": "5"}
+{"id": "syn00537", "skill": "D-SUB", "statement": "Обчисли: 82,42 - 75,8", "answer": "6.62"}
+{"id": "syn00538", "skill": "D-SUB", "statement": "Обчисли: 59,5 - 29,1", "answer": "30.4"}
+{"id": "syn00539", "skill": "D-SUB", "statement": "Обчисли: 97,7 - 13,76", "answer": "83.94"}
+{"id": "syn00540", "skill": "D-SUB", "statement": "Обчисли: 84,37 - 39,78", "answer": "44.59"}
+{"id": "syn00541", "skill": "D-SUB", "statement": "Обчисли: 99,0 - 17,8", "answer": "81.2"}
+{"id": "syn00542", "skill": "D-SUB", "statement": "Обчисли: 65,67 - 11,68", "answer": "53.99"}
+{"id": "syn00543", "skill": "D-SUB", "statement": "Обчисли: 59,35 - 42,40", "answer": "16.95"}
+{"id": "syn00544", "skill": "D-SUB", "statement": "Обчисли: 15,84 - 5,93", "answer": "9.91"}
+{"id": "syn00545", "skill": "D-SUB", "statement": "Обчисли: 34,22 - 2,79", "answer": "31.43"}
+{"id": "syn00546", "skill": "D-SUB", "statement": "Обчисли: 64,77 - 64,34", "answer": "0.43"}
+{"id": "syn00547", "skill": "D-SUB", "statement": "Обчисли: 60,6 - 59,09", "answer": "1.51"}
+{"id": "syn00548", "skill": "D-SUB", "statement": "Обчисли: 58,7 - 54,75", "answer": "3.95"}
+{"id": "syn00549", "skill": "D-SUB", "statement": "Обчисли: 86,47 - 41,7", "answer": "44.77"}
+{"id": "syn00550", "skill": "D-SUB", "statement": "Обчисли: 58,9 - 5,2", "answer": "53.7"}
+{"id": "syn00551", "skill": "D-SUB", "statement": "Обчисли: 60,14 - 8,1", "answer": "52.04"}
+{"id": "syn00552", "skill": "D-SUB", "statement": "Обчисли: 74,4 - 69,7", "answer": "4.7"}
+{"id": "syn00553", "skill": "D-SUB", "statement": "Обчисли: 8,06 - 5,15", "answer": "2.91"}
+{"id": "syn00554", "skill": "D-SUB", "statement": "Обчисли: 79,3 - 65,33", "answer": "13.97"}
+{"id": "syn00555", "skill": "D-SUB", "statement": "Обчисли: 67,58 - 61,9", "answer": "5.68"}
+{"id": "syn00556", "skill": "D-SUB", "statement": "Обчисли: 84,80 - 42,3", "answer": "42.5"}
+{"id": "syn00557", "skill": "D-SUB", "statement": "Обчисли: 92,4 - 17,6", "answer": "74.8"}
+{"id": "syn00558", "skill": "D-SUB", "statement": "Обчисли: 94,2 - 8,65", "answer": "85.55"}
+{"id": "syn00559", "skill": "D-SUB", "statement": "Обчисли: 85,3 - 30,52", "answer": "54.78"}
+{"id": "syn00560", "skill": "D-SUB", "statement": "Обчисли: 96,99 - 9,2", "answer": "87.79"}
+{"id": "syn00561", "skill": "D-SUB", "statement": "Обчисли: 84,2 - 34,03", "answer": "50.17"}
+{"id": "syn00562", "skill": "D-SUB", "statement": "Обчисли: 54,72 - 43,47", "answer": "11.25"}
+{"id": "syn00563", "skill": "D-SUB", "statement": "Обчисли: 91,55 - 26,42", "answer": "65.13"}
+{"id": "syn00564", "skill": "D-SUB", "statement": "Обчисли: 66,6 - 4,9", "answer": "61.7"}
+{"id": "syn00565", "skill": "D-SUB", "statement": "Обчисли: 92,7 - 12,73", "answer": "79.97"}
+{"id": "syn00566", "skill": "D-SUB", "statement": "Обчисли: 67,3 - 40,11", "answer": "27.19"}
+{"id": "syn00567", "skill": "D-SUB", "statement": "Обчисли: 86,56 - 73,6", "answer": "12.96"}
+{"id": "syn00568", "skill": "D-SUB", "statement": "Обчисли: 92,08 - 23,09", "answer": "68.99"}
+{"id": "syn00569", "skill": "D-SUB", "statement": "Обчисли: 85,0 - 56,6", "answer": "28.4"}
+{"id": "syn00570", "skill": "D-SUB", "statement": "Обчисли: 11,6 - 1,40", "answer": "10.2"}
+{"id": "syn00571", "skill": "D-SUB", "statement": "Обчисли: 58,72 - 56,01", "answer": "2.71"}
+{"id": "syn00572", "skill": "D-SUB", "statement": "Обчисли: 84,95 - 20,47", "answer": "64.48"}
+{"id": "syn00573", "skill": "D-SUB", "statement": "Обчисли: 33,4 - 19,6", "answer": "13.8"}
+{"id": "syn00574", "skill": "D-SUB", "statement": "Обчисли: 32,67 - 2,9", "answer": "29.77"}
+{"id": "syn00575", "skill": "D-SUB", "statement": "Обчисли: 72,5 - 43,3", "answer": "29.2"}
+{"id": "syn00576", "skill": "D-SUB", "statement": "Обчисли: 64,81 - 62,4", "answer": "2.41"}
+{"id": "syn00577", "skill": "D-SUB", "statement": "Обчисли: 42,8 - 37,6", "answer": "5.2"}
+{"id": "syn00578", "skill": "D-SUB", "statement": "Обчисли: 46,1 - 42,91", "answer": "3.19"}
+{"id": "syn00579", "skill": "D-SUB", "statement": "Обчисли: 93,19 - 68,53", "answer": "24.66"}
+{"id": "syn00580", "skill": "D-SUB", "statement": "Обчисли: 44,27 - 4,1", "answer": "40.17"}
+{"id": "syn00581", "skill": "D-SUB", "statement": "Обчисли: 98,2 - 11,50", "answer": "86.7"}
+{"id": "syn00582", "skill": "D-SUB", "statement": "Обчисли: 16,77 - 3,6", "answer": "13.17"}
+{"id": "syn00583", "skill": "D-SUB", "statement": "Обчисли: 42,3 - 4,49", "answer": "37.81"}
+{"id": "syn00584", "skill": "D-SUB", "statement": "Обчисли: 91,77 - 34,0", "answer": "57.77"}
+{"id": "syn00585", "skill": "D-SUB", "statement": "Обчисли: 88,8 - 79,07", "answer": "9.73"}
+{"id": "syn00586", "skill": "D-SUB", "statement": "Обчисли: 55,8 - 43,96", "answer": "11.84"}
+{"id": "syn00587", "skill": "D-SUB", "statement": "Обчисли: 86,6 - 67,3", "answer": "19.3"}
+{"id": "syn00588", "skill": "D-SUB", "statement": "Обчисли: 35,1 - 17,13", "answer": "17.97"}
+{"id": "syn00589", "skill": "D-SUB", "statement": "Обчисли: 94,0 - 6,41", "answer": "87.59"}
+{"id": "syn00590", "skill": "D-SUB", "statement": "Обчисли: 39,5 - 7,02", "answer": "32.48"}
+{"id": "syn00591", "skill": "D-SUB", "statement": "Обчисли: 26,70 - 17,4", "answer": "9.3"}
+{"id": "syn00592", "skill": "D-SUB", "statement": "Обчисли: 80,8 - 66,5", "answer": "14.3"}
+{"id": "syn00593", "skill": "D-SUB", "statement": "Обчисли: 97,5 - 4,90", "answer": "92.6"}
+{"id": "syn00594", "skill": "D-SUB", "statement": "Обчисли: 66,22 - 24,1", "answer": "42.12"}
+{"id": "syn00595", "skill": "D-SUB", "statement": "Обчисли: 66,0 - 54,83", "answer": "11.17"}
+{"id": "syn00596", "skill": "D-SUB", "statement": "Обчисли: 38,03 - 25,3", "answer": "12.73"}
+{"id": "syn00597", "skill": "D-SUB", "statement": "Обчисли: 90,9 - 76,84", "answer": "14.06"}
+{"id": "syn00598", "skill": "D-SUB", "statement": "Обчисли: 93,63 - 40,5", "answer": "53.13"}
+{"id": "syn00599", "skill": "D-SUB", "statement": "Обчисли: 71,3 - 17,6", "answer": "53.7"}
+{"id": "syn00600", "skill": "D-MUL10", "statement": "Обчисли: 196 : 100", "answer": "49/25"}
+{"id": "syn00601", "skill": "D-MUL10", "statement": "Обчисли: 84,57 × 10", "answer": "845.7"}
+{"id": "syn00602", "skill": "D-MUL10", "statement": "Обчисли: 59,6 × 10", "answer": "596"}
+{"id": "syn00603", "skill": "D-MUL10", "statement": "Обчисли: 69,9 × 1000", "answer": "69900"}
+{"id": "syn00604", "skill": "D-MUL10", "statement": "Обчисли: 448 : 100", "answer": "112/25"}
+{"id": "syn00605", "skill": "D-MUL10", "statement": "Обчисли: 44,636 × 100", "answer": "4463.6"}
+{"id": "syn00606", "skill": "D-MUL10", "statement": "Обчисли: 38,2 × 1000", "answer": "38200"}
+{"id": "syn00607", "skill": "D-MUL10", "statement": "Обчисли: 12,96 × 1000", "answer": "12960"}
+{"id": "syn00608", "skill": "D-MUL10", "statement": "Обчисли: 46,952 × 10", "answer": "469.52"}
+{"id": "syn00609", "skill": "D-MUL10", "statement": "Обчисли: 41,24 × 10", "answer": "412.4"}
+{"id": "syn00610", "skill": "D-MUL10", "statement": "Обчисли: 40,33 × 100", "answer": "4033"}
+{"id": "syn00611", "skill": "D-MUL10", "statement": "Обчисли: 10,046 × 1000", "answer": "10046"}
+{"id": "syn00612", "skill": "D-MUL10", "statement": "Обчисли: 926 : 100", "answer": "463/50"}
+{"id": "syn00613", "skill": "D-MUL10", "statement": "Обчисли: 62,8 × 1000", "answer": "62800"}
+{"id": "syn00614", "skill": "D-MUL10", "statement": "Обчисли: 917 : 1000", "answer": "917/1000"}
+{"id": "syn00615", "skill": "D-MUL10", "statement": "Обчисли: 43,148 × 10", "answer": "431.48"}
+{"id": "syn00616", "skill": "D-MUL10", "statement": "Обчисли: 129 : 100", "answer": "129/100"}
+{"id": "syn00617", "skill": "D-MUL10", "statement": "Обчисли: 69 : 1000", "answer": "69/1000"}
+{"id": "syn00618", "skill": "D-MUL10", "statement": "Обчисли: 47 : 10", "answer": "47/10"}
+{"id": "syn00619", "skill": "D-MUL10", "statement": "Обчисли: 422 : 100", "answer": "211/50"}
+{"id": "syn00620", "skill": "D-MUL10", "statement": "Обчисли: 750 : 100", "answer": "15/2"}
+{"id": "syn00621", "skill": "D-MUL10", "statement": "Обчисли: 185 : 100", "answer": "37/20"}
+{"id": "syn00622", "skill": "D-MUL10", "statement": "Обчисли: 27,05 × 10", "answer": "270.5"}
+{"id": "syn00623", "skill": "D-MUL10", "statement": "Обчисли: 905 : 1000", "answer": "181/200"}
+{"id": "syn00624", "skill": "D-MUL10", "statement": "Обчисли: 135 : 100", "answer": "27/20"}
+{"id": "syn00625", "skill": "D-MUL10", "statement": "Обчисли: 47,874 × 100", "answer": "4787.4"}
+{"id": "syn00626", "skill": "D-MUL10", "statement": "Обчисли: 791 : 100", "answer": "791/100"}
+{"id": "syn00627", "skill": "D-MUL10", "statement": "Обчисли: 29,98 × 10", "answer": "299.8"}
+{"id": "syn00628", "skill": "D-MUL10", "statement": "Обчисли: 63,27 × 1000", "answer": "63270"}
+{"id": "syn00629", "skill": "D-MUL10", "statement": "Обчисли: 57,519 × 1000", "answer": "57519"}
+{"id": "syn00630", "skill": "D-MUL10", "statement": "Обчисли: 295 : 10", "answer": "59/2"}
+{"id": "syn00631", "skill": "D-MUL10", "statement": "Обчисли: 375 : 100", "answer": "15/4"}
+{"id": "syn00632", "skill": "D-MUL10", "statement": "Обчисли: 47,787 × 10", "answer": "477.87"}
+{"id": "syn00633", "skill": "D-MUL10", "statement": "Обчисли: 53,218 × 10", "answer": "532.18"}
+{"id": "syn00634", "skill": "D-MUL10", "statement": "Обчисли: 93,672 × 100", "answer": "9367.2"}
+{"id": "syn00635", "skill": "D-MUL10", "statement": "Обчисли: 90,27 × 1000", "answer": "90270"}
+{"id": "syn00636", "skill": "D-MUL10", "statement": "Обчисли: 16,6 × 1000", "answer": "16600"}
+{"id": "syn00637", "skill": "D-MUL10", "statement": "Обчисли: 54,7 × 10", "answer": "547"}
+{"id": "syn00638", "skill": "D-MUL10", "statement": "Обчисли: 385 : 10", "answer": "77/2"}
+{"id": "syn00639", "skill": "D-MUL10", "statement": "Обчисли: 753 : 1000", "answer": "753/1000"}
+{"id": "syn00640", "skill": "D-MUL10", "statement": "Обчисли: 841 : 100", "answer": "841/100"}
+{"id": "syn00641", "skill": "D-MUL10", "statement": "Обчисли: 288 : 100", "answer": "72/25"}
+{"id": "syn00642", "skill": "D-MUL10", "statement": "Обчисли: 44,488 × 10", "answer": "444.88"}
+{"id": "syn00643", "skill": "D-MUL10", "statement": "Обчисли: 954 : 1000", "answer": "477/500"}
+{"id": "syn00644", "skill": "D-MUL10", "statement": "Обчисли: 781 : 100", "answer": "781/100"}
+{"id": "syn00645", "skill": "D-MUL10", "statement": "Обчисли: 57,77 × 1000", "answer": "57770"}
+{"id": "syn00646", "skill": "D-MUL10", "statement": "Обчисли: 543 : 100", "answer": "543/100"}
+{"id": "syn00647", "skill": "D-MUL10", "statement": "Обчисли: 436 : 100", "answer": "109/25"}
+{"id": "syn00648", "skill": "D-MUL10", "statement": "Обчисли: 177 : 10", "answer": "177/10"}
+{"id": "syn00649", "skill": "D-MUL10", "statement": "Обчисли: 84,106 × 10", "answer": "841.06"}
+{"id": "syn00650", "skill": "D-MUL10", "statement": "Обчисли: 922 : 1000", "answer": "461/500"}
+{"id": "syn00651", "skill": "D-MUL10", "statement": "Обчисли: 92,497 × 1000", "answer": "92497"}
+{"id": "syn00652", "skill": "D-MUL10", "statement": "Обчисли: 68,299 × 10", "answer": "682.99"}
+{"id": "syn00653", "skill": "D-MUL10", "statement": "Обчисли: 81,518 × 10", "answer": "815.18"}
+{"id": "syn00654", "skill": "D-MUL10", "statement": "Обчисли: 2,0 × 10", "answer": "20"}
+{"id": "syn00655", "skill": "D-MUL10", "statement": "Обчисли: 856 : 10", "answer": "428/5"}
+{"id": "syn00656", "skill": "D-MUL10", "statement": "Обчисли: 70,2 × 1000", "answer": "70200"}
+{"id": "syn00657", "skill": "D-MUL10", "statement": "Обчисли: 34,277 × 100", "answer": "3427.7"}
+{"id": "syn00658", "skill": "D-MUL10", "statement": "Обчисли: 95,4 × 1000", "answer": "95400"}
+{"id": "syn00659", "skill": "D-MUL10", "statement": "Обчисли: 80,9 × 10", "answer": "809"}
+{"id": "syn00660", "skill": "D-MUL10", "statement": "Обчисли: 192 : 1000", "answer": "24/125"}
+{"id": "syn00661", "skill": "D-MUL10", "statement": "Обчисли: 889 : 10", "answer": "889/10"}
+{"id": "syn00662", "skill": "D-MUL10", "statement": "Обчисли: 549 : 10", "answer": "549/10"}
+{"id": "syn00663", "skill": "D-MUL10", "statement": "Обчисли: 233 : 100", "answer": "233/100"}
+{"id": "syn00664", "skill": "D-MUL10", "statement": "Обчисли: 434 : 100", "answer": "217/50"}
+{"id": "syn00665", "skill": "D-MUL10", "statement": "Обчисли: 95,1 × 100", "answer": "9510"}
+{"id": "syn00666", "skill": "D-MUL10", "statement": "Обчисли: 93,56 × 100", "answer": "9356"}
+{"id": "syn00667", "skill": "D-MUL10", "statement": "Обчисли: 971 : 10", "answer": "971/10"}
+{"id": "syn00668", "skill": "D-MUL10", "statement": "Обчисли: 434 : 10", "answer": "217/5"}
+{"id": "syn00669", "skill": "D-MUL10", "statement": "Обчисли: 7,40 × 100", "answer": "740"}
+{"id": "syn00670", "skill": "D-MUL10", "statement": "Обчисли: 295 : 100", "answer": "59/20"}
+{"id": "syn00671", "skill": "D-MUL10", "statement": "Обчисли: 52,654 × 1000", "answer": "52654"}
+{"id": "syn00672", "skill": "D-MUL10", "statement": "Обчисли: 56,3 × 100", "answer": "5630"}
+{"id": "syn00673", "skill": "D-MUL10", "statement": "Обчисли: 19,827 × 100", "answer": "1982.7"}
+{"id": "syn00674", "skill": "D-MUL10", "statement": "Обчисли: 49,9 × 100", "answer": "4990"}
+{"id": "syn00675", "skill": "D-MUL10", "statement": "Обчисли: 92,11 × 100", "answer": "9211"}
+{"id": "syn00676", "skill": "D-MUL10", "statement": "Обчисли: 84,4 × 10", "answer": "844"}
+{"id": "syn00677", "skill": "D-MUL10", "statement": "Обчисли: 16,42 × 10", "answer": "164.2"}
+{"id": "syn00678", "skill": "D-MUL10", "statement": "Обчисли: 78 : 10", "answer": "39/5"}
+{"id": "syn00679", "skill": "D-MUL10", "statement": "Обчисли: 27,018 × 1000", "answer": "27018"}
+{"id": "syn00680", "skill": "D-MUL10", "statement": "Обчисли: 92,46 × 10", "answer": "924.6"}
+{"id": "syn00681", "skill": "D-MUL10", "statement": "Обчисли: 522 : 1000", "answer": "261/500"}
+{"id": "syn00682", "skill": "D-MUL10", "statement": "Обчисли: 973 : 1000", "answer": "973/1000"}
+{"id": "syn00683", "skill": "D-MUL10", "statement": "Обчисли: 16,97 × 100", "answer": "1697"}
+{"id": "syn00684", "skill": "D-MUL10", "statement": "Обчисли: 51,9 × 1000", "answer": "51900"}
+{"id": "syn00685", "skill": "D-MUL10", "statement": "Обчисли: 51,7 × 100", "answer": "5170"}
+{"id": "syn00686", "skill": "D-MUL10", "statement": "Обчисли: 541 : 100", "answer": "541/100"}
+{"id": "syn00687", "skill": "D-MUL10", "statement": "Обчисли: 94,98 × 100", "answer": "9498"}
+{"id": "syn00688", "skill": "D-MUL10", "statement": "Обчисли: 63,44 × 100", "answer": "6344"}
+{"id": "syn00689", "skill": "D-MUL10", "statement": "Обчисли: 77,0 × 10", "answer": "770"}
+{"id": "syn00690", "skill": "D-MUL10", "statement": "Обчисли: 820 : 100", "answer": "41/5"}
+{"id": "syn00691", "skill": "D-MUL10", "statement": "Обчисли: 17,956 × 100", "answer": "1795.6"}
+{"id": "syn00692", "skill": "D-MUL10", "statement": "Обчисли: 62,730 × 10", "answer": "627.3"}
+{"id": "syn00693", "skill": "D-MUL10", "statement": "Обчисли: 402 : 10", "answer": "201/5"}
+{"id": "syn00694", "skill": "D-MUL10", "statement": "Обчисли: 462 : 1000", "answer": "231/500"}
+{"id": "syn00695", "skill": "D-MUL10", "statement": "Обчисли: 47,38 × 100", "answer": "4738"}
+{"id": "syn00696", "skill": "D-MUL10", "statement": "Обчисли: 20,76 × 10", "answer": "207.6"}
+{"id": "syn00697", "skill": "D-MUL10", "statement": "Обчисли: 77,1 × 100", "answer": "7710"}
+{"id": "syn00698", "skill": "D-MUL10", "statement": "Обчисли: 366 : 10", "answer": "183/5"}
+{"id": "syn00699", "skill": "D-MUL10", "statement": "Обчисли: 51,319 × 100", "answer": "5131.9"}
+{"id": "syn00700", "skill": "N-ROUND", "statement": "Округли число 488397 до сотень.", "answer": "488400"}
+{"id": "syn00701", "skill": "N-ROUND", "statement": "Округли число 485206 до тисяч.", "answer": "485000"}
+{"id": "syn00702", "skill": "N-ROUND", "statement": "Округли число 869744 до тисяч.", "answer": "870000"}
+{"id": "syn00703", "skill": "N-ROUND", "statement": "Округли число 232373 до тисяч.", "answer": "232000"}
+{"id": "syn00704", "skill": "N-ROUND", "statement": "Округли число 419684 до тисяч.", "answer": "420000"}
+{"id": "syn00705", "skill": "N-ROUND", "statement": "Округли число 327322 до тисяч.", "answer": "327000"}
+{"id": "syn00706", "skill": "N-ROUND", "statement": "Округли число 244957 до сотень.", "answer": "245000"}
+{"id": "syn00707", "skill": "N-ROUND", "statement": "Округли число 544076 до сотень.", "answer": "544100"}
+{"id": "syn00708", "skill": "N-ROUND", "statement": "Округли число 2720 до тисяч.", "answer": "3000"}
+{"id": "syn00709", "skill": "N-ROUND", "statement": "Округли число 495682 до десятків.", "answer": "495680"}
+{"id": "syn00710", "skill": "N-ROUND", "statement": "Округли число 414420 до сотень.", "answer": "414400"}
+{"id": "syn00711", "skill": "N-ROUND", "statement": "Округли число 861635 до десятків.", "answer": "861640"}
+{"id": "syn00712", "skill": "N-ROUND", "statement": "Округли число 51991 до сотень.", "answer": "52000"}
+{"id": "syn00713", "skill": "N-ROUND", "statement": "Округли число 809836 до тисяч.", "answer": "810000"}
+{"id": "syn00714", "skill": "N-ROUND", "statement": "Округли число 427249 до десятків.", "answer": "427250"}
+{"id": "syn00715", "skill": "N-ROUND", "statement": "Округли число 277260 до десятків.", "answer": "277260"}
+{"id": "syn00716", "skill": "N-ROUND", "statement": "Округли число 761668 до десятків.", "answer": "761670"}
+{"id": "syn00717", "skill": "N-ROUND", "statement": "Округли число 188245 до сотень.", "answer": "188200"}
+{"id": "syn00718", "skill": "N-ROUND", "statement": "Округли число 190606 до десятків.", "answer": "190610"}
+{"id": "syn00719", "skill": "N-ROUND", "statement": "Округли число 382843 до тисяч.", "answer": "383000"}
+{"id": "syn00720", "skill": "N-ROUND", "statement": "Округли число 246087 до десятків.", "answer": "246090"}
+{"id": "syn00721", "skill": "N-ROUND", "statement": "Округли число 9485 до десятків.", "answer": "9490"}
+{"id": "syn00722", "skill": "N-ROUND", "statement": "Округли число 561544 до сотень.", "answer": "561500"}
+{"id": "syn00723", "skill": "N-ROUND", "statement": "Округли число 136954 до десятків.", "answer": "136950"}
+{"id": "syn00724", "skill": "N-ROUND", "statement": "Округли число 862411 до десятків.", "answer": "862410"}
+{"id": "syn00725", "skill": "N-ROUND", "statement": "Округли число 636310 до тисяч.", "answer": "636000"}
+{"id": "syn00726", "skill": "N-ROUND", "statement": "Округли число 86526 до десятків.", "answer": "86530"}
+{"id": "syn00727", "skill": "N-ROUND", "statement": "Округли число 489731 до тисяч.", "answer": "490000"}
+{"id": "syn00728", "skill": "N-ROUND", "statement": "Округли число 889947 до десятків.", "answer": "889950"}
+{"id": "syn00729", "skill": "N-ROUND", "statement": "Округли число 546490 до десятків.", "answer": "546490"}
+{"id": "syn00730", "skill": "N-ROUND", "statement": "Округли число 888209 до тисяч.", "answer": "888000"}
+{"id": "syn00731", "skill": "N-ROUND", "statement": "Округли число 71022 до сотень.", "answer": "71000"}
+{"id": "syn00732", "skill": "N-ROUND", "statement": "Округли число 186739 до тисяч.", "answer": "187000"}
+{"id": "syn00733", "skill": "N-ROUND", "statement": "Округли число 238974 до десятків.", "answer": "238970"}
+{"id": "syn00734", "skill": "N-ROUND", "statement": "Округли число 401481 до сотень.", "answer": "401500"}
+{"id": "syn00735", "skill": "N-ROUND", "statement": "Округли число 847601 до сотень.", "answer": "847600"}
+{"id": "syn00736", "skill": "N-ROUND", "statement": "Округли число 457983 до десятків.", "answer": "457980"}
+{"id": "syn00737", "skill": "N-ROUND", "statement": "Округли число 400764 до десятків.", "answer": "400760"}
+{"id": "syn00738", "skill": "N-ROUND", "statement": "Округли число 646672 до десятків.", "answer": "646670"}
+{"id": "syn00739", "skill": "N-ROUND", "statement": "Округли число 30939 до сотень.", "answer": "30900"}
+{"id": "syn00740", "skill": "N-ROUND", "statement": "Округли число 364927 до тисяч.", "answer": "365000"}
+{"id": "syn00741", "skill": "N-ROUND", "statement": "Округли число 386316 до тисяч.", "answer": "386000"}
+{"id": "syn00742", "skill": "N-ROUND", "statement": "Округли число 711073 до сотень.", "answer": "711100"}
+{"id": "syn00743", "skill": "N-ROUND", "statement": "Округли число 672872 до сотень.", "answer": "672900"}
+{"id": "syn00744", "skill": "N-ROUND", "statement": "Округли число 625848 до десятків.", "answer": "625850"}
+{"id": "syn00745", "skill": "N-ROUND", "statement": "Округли число 97522 до тисяч.", "answer": "98000"}
+{"id": "syn00746", "skill": "N-ROUND", "statement": "Округли число 992102 до сотень.", "answer": "992100"}
+{"id": "syn00747", "skill": "N-ROUND", "statement": "Округли число 750566 до десятків.", "answer": "750570"}
+{"id": "syn00748", "skill": "N-ROUND", "statement": "Округли число 287126 до десятків.", "answer": "287130"}
+{"id": "syn00749", "skill": "N-ROUND", "statement": "Округли число 726982 до десятків.", "answer": "726980"}
+{"id": "syn00750", "skill": "N-ROUND", "statement": "Округли число 651974 до десятків.", "answer": "651970"}
+{"id": "syn00751", "skill": "N-ROUND", "statement": "Округли число 143505 до тисяч.", "answer": "144000"}
+{"id": "syn00752", "skill": "N-ROUND", "statement": "Округли число 218148 до сотень.", "answer": "218100"}
+{"id": "syn00753", "skill": "N-ROUND", "statement": "Округли число 693088 до тисяч.", "answer": "693000"}
+{"id": "syn00754", "skill": "N-ROUND", "statement": "Округли число 212451 до сотень.", "answer": "212500"}
+{"id": "syn00755", "skill": "N-ROUND", "statement": "Округли число 533689 до сотень.", "answer": "533700"}
+{"id": "syn00756", "skill": "N-ROUND", "statement": "Округли число 127187 до тисяч.", "answer": "127000"}
+{"id": "syn00757", "skill": "N-ROUND", "statement": "Округли число 111656 до тисяч.", "answer": "112000"}
+{"id": "syn00758", "skill": "N-ROUND", "statement": "Округли число 956316 до тисяч.", "answer": "956000"}
+{"id": "syn00759", "skill": "N-ROUND", "statement": "Округли число 131597 до сотень.", "answer": "131600"}
+{"id": "syn00760", "skill": "N-ROUND", "statement": "Округли число 937658 до тисяч.", "answer": "938000"}
+{"id": "syn00761", "skill": "N-ROUND", "statement": "Округли число 493620 до сотень.", "answer": "493600"}
+{"id": "syn00762", "skill": "N-ROUND", "statement": "Округли число 477999 до десятків.", "answer": "478000"}
+{"id": "syn00763", "skill": "N-ROUND", "statement": "Округли число 357322 до тисяч.", "answer": "357000"}
+{"id": "syn00764", "skill": "N-ROUND", "statement": "Округли число 437435 до десятків.", "answer": "437440"}
+{"id": "syn00765", "skill": "N-ROUND", "statement": "Округли число 396556 до сотень.", "answer": "396600"}
+{"id": "syn00766", "skill": "N-ROUND", "statement": "Округли число 593427 до десятків.", "answer": "593430"}
+{"id": "syn00767", "skill": "N-ROUND", "statement": "Округли число 352895 до тисяч.", "answer": "353000"}
+{"id": "syn00768", "skill": "N-ROUND", "statement": "Округли число 476845 до десятків.", "answer": "476850"}
+{"id": "syn00769", "skill": "N-ROUND", "statement": "Округли число 369101 до десятків.", "answer": "369100"}
+{"id": "syn00770", "skill": "N-ROUND", "statement": "Округли число 813877 до сотень.", "answer": "813900"}
+{"id": "syn00771", "skill": "N-ROUND", "statement": "Округли число 26077 до сотень.", "answer": "26100"}
+{"id": "syn00772", "skill": "N-ROUND", "statement": "Округли число 759554 до сотень.", "answer": "759600"}
+{"id": "syn00773", "skill": "N-ROUND", "statement": "Округли число 580300 до десятків.", "answer": "580300"}
+{"id": "syn00774", "skill": "N-ROUND", "statement": "Округли число 802329 до сотень.", "answer": "802300"}
+{"id": "syn00775", "skill": "N-ROUND", "statement": "Округли число 235863 до сотень.", "answer": "235900"}
+{"id": "syn00776", "skill": "N-ROUND", "statement": "Округли число 253769 до сотень.", "answer": "253800"}
+{"id": "syn00777", "skill": "N-ROUND", "statement": "Округли число 501414 до сотень.", "answer": "501400"}
+{"id": "syn00778", "skill": "N-ROUND", "statement": "Округли число 148841 до сотень.", "answer": "148800"}
+{"id": "syn00779", "skill": "N-ROUND", "statement": "Округли число 463326 до десятків.", "answer": "463330"}
+{"id": "syn00780", "skill": "N-ROUND", "statement": "Округли число 378463 до сотень.", "answer": "378500"}
+{"id": "syn00781", "skill": "N-ROUND", "statement": "Округли число 510802 до тисяч.", "answer": "511000"}
+{"id": "syn00782", "skill": "N-ROUND", "statement": "Округли число 978136 до тисяч.", "answer": "978000"}
+{"id": "syn00783", "skill": "N-ROUND", "statement": "Округли число 872974 до десятків.", "answer": "872970"}
+{"id": "syn00784", "skill": "N-ROUND", "statement": "Округли число 718749 до тисяч.", "answer": "719000"}
+{"id": "syn00785", "skill": "N-ROUND", "statement": "Округли число 197719 до десятків.", "answer": "197720"}
+{"id": "syn00786", "skill": "N-ROUND", "statement": "Округли число 979079 до сотень.", "answer": "979100"}
+{"id": "syn00787", "skill": "N-ROUND", "statement": "Округли число 662550 до тисяч.", "answer": "663000"}
+{"id": "syn00788", "skill": "N-ROUND", "statement": "Округли число 129718 до тисяч.", "answer": "130000"}
+{"id": "syn00789", "skill": "N-ROUND", "statement": "Округли число 163641 до десятків.", "answer": "163640"}
+{"id": "syn00790", "skill": "N-ROUND", "statement": "Округли число 39466 до сотень.", "answer": "39500"}
+{"id": "syn00791", "skill": "N-ROUND", "statement": "Округли число 913298 до сотень.", "answer": "913300"}
+{"id": "syn00792", "skill": "N-ROUND", "statement": "Округли число 845276 до тисяч.", "answer": "845000"}
+{"id": "syn00793", "skill": "N-ROUND", "statement": "Округли число 803945 до десятків.", "answer": "803950"}
+{"id": "syn00794", "skill": "N-ROUND", "statement": "Округли число 410258 до сотень.", "answer": "410300"}
+{"id": "syn00795", "skill": "N-ROUND", "statement": "Округли число 197746 до тисяч.", "answer": "198000"}
+{"id": "syn00796", "skill": "N-ROUND", "statement": "Округли число 521198 до сотень.", "answer": "521200"}
+{"id": "syn00797", "skill": "N-ROUND", "statement": "Округли число 176648 до десятків.", "answer": "176650"}
+{"id": "syn00798", "skill": "N-ROUND", "statement": "Округли число 50422 до сотень.", "answer": "50400"}
+{"id": "syn00799", "skill": "N-ROUND", "statement": "Округли число 931786 до сотень.", "answer": "931800"}
+{"id": "syn00800", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 108/48?", "answer": "12"}
+{"id": "syn00801", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 12/28?", "answer": "4"}
+{"id": "syn00802", "skill": "F-REDUCE", "statement": "Скороти дріб 110/77 повністю. Який чисельник має скорочений дріб?", "answer": "10"}
+{"id": "syn00803", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 88/121?", "answer": "11"}
+{"id": "syn00804", "skill": "F-REDUCE", "statement": "Скороти дріб 15/35 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00805", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 27/63?", "answer": "9"}
+{"id": "syn00806", "skill": "F-REDUCE", "statement": "Скороти дріб 5/60 повністю. Який чисельник має скорочений дріб?", "answer": "1"}
+{"id": "syn00807", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 40/55?", "answer": "5"}
+{"id": "syn00808", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 132/24?", "answer": "12"}
+{"id": "syn00809", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 70/110?", "answer": "10"}
+{"id": "syn00810", "skill": "F-REDUCE", "statement": "Скороти дріб 66/36 повністю. Який чисельник має скорочений дріб?", "answer": "11"}
+{"id": "syn00811", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 15/35?", "answer": "5"}
+{"id": "syn00812", "skill": "F-REDUCE", "statement": "Скороти дріб 21/49 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00813", "skill": "F-REDUCE", "statement": "Скороти дріб 36/84 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00814", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 10/15?", "answer": "5"}
+{"id": "syn00815", "skill": "F-REDUCE", "statement": "Скороти дріб 64/72 повністю. Який чисельник має скорочений дріб?", "answer": "8"}
+{"id": "syn00816", "skill": "F-REDUCE", "statement": "Скороти дріб 84/7 повністю. Який чисельник має скорочений дріб?", "answer": "12"}
+{"id": "syn00817", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 10/35?", "answer": "5"}
+{"id": "syn00818", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 72/32?", "answer": "8"}
+{"id": "syn00819", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 36/84?", "answer": "12"}
+{"id": "syn00820", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 45/63?", "answer": "9"}
+{"id": "syn00821", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 9/21?", "answer": "3"}
+{"id": "syn00822", "skill": "F-REDUCE", "statement": "Скороти дріб 9/36 повністю. Який чисельник має скорочений дріб?", "answer": "1"}
+{"id": "syn00823", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 35/14?", "answer": "7"}
+{"id": "syn00824", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 50/5?", "answer": "5"}
+{"id": "syn00825", "skill": "F-REDUCE", "statement": "Скороти дріб 30/70 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00826", "skill": "F-REDUCE", "statement": "Скороти дріб 9/21 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00827", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 35/60?", "answer": "5"}
+{"id": "syn00828", "skill": "F-REDUCE", "statement": "Скороти дріб 3/9 повністю. Який чисельник має скорочений дріб?", "answer": "1"}
+{"id": "syn00829", "skill": "F-REDUCE", "statement": "Скороти дріб 33/77 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00830", "skill": "F-REDUCE", "statement": "Скороти дріб 80/70 повністю. Який чисельник має скорочений дріб?", "answer": "8"}
+{"id": "syn00831", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 4/14?", "answer": "2"}
+{"id": "syn00832", "skill": "F-REDUCE", "statement": "Скороти дріб 12/4 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00833", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 32/8?", "answer": "8"}
+{"id": "syn00834", "skill": "F-REDUCE", "statement": "Скороти дріб 42/12 повністю. Який чисельник має скорочений дріб?", "answer": "7"}
+{"id": "syn00835", "skill": "F-REDUCE", "statement": "Скороти дріб 70/77 повністю. Який чисельник має скорочений дріб?", "answer": "10"}
+{"id": "syn00836", "skill": "F-REDUCE", "statement": "Скороти дріб 90/10 повністю. Який чисельник має скорочений дріб?", "answer": "9"}
+{"id": "syn00837", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 10/30?", "answer": "10"}
+{"id": "syn00838", "skill": "F-REDUCE", "statement": "Скороти дріб 22/10 повністю. Який чисельник має скорочений дріб?", "answer": "11"}
+{"id": "syn00839", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 21/49?", "answer": "7"}
+{"id": "syn00840", "skill": "F-REDUCE", "statement": "Скороти дріб 30/9 повністю. Який чисельник має скорочений дріб?", "answer": "10"}
+{"id": "syn00841", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 15/55?", "answer": "5"}
+{"id": "syn00842", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 24/56?", "answer": "8"}
+{"id": "syn00843", "skill": "F-REDUCE", "statement": "Скороти дріб 27/63 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00844", "skill": "F-REDUCE", "statement": "Скороти дріб 63/28 повністю. Який чисельник має скорочений дріб?", "answer": "9"}
+{"id": "syn00845", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 21/35?", "answer": "7"}
+{"id": "syn00846", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 4/22?", "answer": "2"}
+{"id": "syn00847", "skill": "F-REDUCE", "statement": "Скороти дріб 18/42 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00848", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 11/55?", "answer": "11"}
+{"id": "syn00849", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 48/20?", "answer": "4"}
+{"id": "syn00850", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 30/70?", "answer": "10"}
+{"id": "syn00851", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 21/27?", "answer": "3"}
+{"id": "syn00852", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 84/132?", "answer": "12"}
+{"id": "syn00853", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 2/24?", "answer": "2"}
+{"id": "syn00854", "skill": "F-REDUCE", "statement": "Скороти дріб 12/66 повністю. Який чисельник має скорочений дріб?", "answer": "2"}
+{"id": "syn00855", "skill": "F-REDUCE", "statement": "Скороти дріб 110/50 повністю. Який чисельник має скорочений дріб?", "answer": "11"}
+{"id": "syn00856", "skill": "F-REDUCE", "statement": "Скороти дріб 11/77 повністю. Який чисельник має скорочений дріб?", "answer": "1"}
+{"id": "syn00857", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 44/55?", "answer": "11"}
+{"id": "syn00858", "skill": "F-REDUCE", "statement": "Скороти дріб 10/25 повністю. Який чисельник має скорочений дріб?", "answer": "2"}
+{"id": "syn00859", "skill": "F-REDUCE", "statement": "Скороти дріб 12/32 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00860", "skill": "F-REDUCE", "statement": "Скороти дріб 63/49 повністю. Який чисельник має скорочений дріб?", "answer": "9"}
+{"id": "syn00861", "skill": "F-REDUCE", "statement": "Скороти дріб 40/25 повністю. Який чисельник має скорочений дріб?", "answer": "8"}
+{"id": "syn00862", "skill": "F-REDUCE", "statement": "Скороти дріб 64/8 повністю. Який чисельник має скорочений дріб?", "answer": "8"}
+{"id": "syn00863", "skill": "F-REDUCE", "statement": "Скороти дріб 25/15 повністю. Який чисельник має скорочений дріб?", "answer": "5"}
+{"id": "syn00864", "skill": "F-REDUCE", "statement": "Скороти дріб 54/6 повністю. Який чисельник має скорочений дріб?", "answer": "9"}
+{"id": "syn00865", "skill": "F-REDUCE", "statement": "Скороти дріб 24/56 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00866", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 30/100?", "answer": "10"}
+{"id": "syn00867", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 45/25?", "answer": "5"}
+{"id": "syn00868", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 6/14?", "answer": "2"}
+{"id": "syn00869", "skill": "F-REDUCE", "statement": "Скороти дріб 5/35 повністю. Який чисельник має скорочений дріб?", "answer": "1"}
+{"id": "syn00870", "skill": "F-REDUCE", "statement": "Скороти дріб 70/40 повністю. Який чисельник має скорочений дріб?", "answer": "7"}
+{"id": "syn00871", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 27/3?", "answer": "3"}
+{"id": "syn00872", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 3/12?", "answer": "3"}
+{"id": "syn00873", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 99/45?", "answer": "9"}
+{"id": "syn00874", "skill": "F-REDUCE", "statement": "Скороти дріб 77/49 повністю. Який чисельник має скорочений дріб?", "answer": "11"}
+{"id": "syn00875", "skill": "F-REDUCE", "statement": "Скороти дріб 9/30 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00876", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 5/60?", "answer": "5"}
+{"id": "syn00877", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 36/120?", "answer": "12"}
+{"id": "syn00878", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 50/10?", "answer": "10"}
+{"id": "syn00879", "skill": "F-REDUCE", "statement": "Скороти дріб 77/42 повністю. Який чисельник має скорочений дріб?", "answer": "11"}
+{"id": "syn00880", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 54/66?", "answer": "6"}
+{"id": "syn00881", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 4/32?", "answer": "4"}
+{"id": "syn00882", "skill": "F-REDUCE", "statement": "Скороти дріб 50/35 повністю. Який чисельник має скорочений дріб?", "answer": "10"}
+{"id": "syn00883", "skill": "F-REDUCE", "statement": "Скороти дріб 48/18 повністю. Який чисельник має скорочений дріб?", "answer": "8"}
+{"id": "syn00884", "skill": "F-REDUCE", "statement": "Скороти дріб 120/84 повністю. Який чисельник має скорочений дріб?", "answer": "10"}
+{"id": "syn00885", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 18/42?", "answer": "6"}
+{"id": "syn00886", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 33/77?", "answer": "11"}
+{"id": "syn00887", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 110/80?", "answer": "10"}
+{"id": "syn00888", "skill": "F-REDUCE", "statement": "Скороти дріб 42/30 повністю. Який чисельник має скорочений дріб?", "answer": "7"}
+{"id": "syn00889", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 108/12?", "answer": "12"}
+{"id": "syn00890", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 25/40?", "answer": "5"}
+{"id": "syn00891", "skill": "F-REDUCE", "statement": "Скороти дріб 6/14 повністю. Який чисельник має скорочений дріб?", "answer": "3"}
+{"id": "syn00892", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 6/24?", "answer": "6"}
+{"id": "syn00893", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 40/12?", "answer": "4"}
+{"id": "syn00894", "skill": "F-REDUCE", "statement": "Скороти дріб 22/24 повністю. Який чисельник має скорочений дріб?", "answer": "11"}
+{"id": "syn00895", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 33/55?", "answer": "11"}
+{"id": "syn00896", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 35/40?", "answer": "5"}
+{"id": "syn00897", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 36/3?", "answer": "3"}
+{"id": "syn00898", "skill": "F-REDUCE", "statement": "Скороти дріб 20/18 повністю. Який чисельник має скорочений дріб?", "answer": "10"}
+{"id": "syn00899", "skill": "F-REDUCE", "statement": "Скороти дріб 35/20 повністю. Який чисельник має скорочений дріб?", "answer": "7"}
+{"id": "syn00900", "skill": "N-ORDER", "statement": "Обчисли: 32 + 9 × 12", "answer": "140"}
+{"id": "syn00901", "skill": "N-ORDER", "statement": "Обчисли: 129 - 11 × 10", "answer": "19"}
+{"id": "syn00902", "skill": "N-ORDER", "statement": "Обчисли: 90 + 5 × 2", "answer": "100"}
+{"id": "syn00903", "skill": "N-ORDER", "statement": "Обчисли: 65 + 11 × 2", "answer": "87"}
+{"id": "syn00904", "skill": "N-ORDER", "statement": "Обчисли: 74 - 3 × 8", "answer": "50"}
+{"id": "syn00905", "skill": "N-ORDER", "statement": "Обчисли: 52 + 12 × 12", "answer": "196"}
+{"id": "syn00906", "skill": "N-ORDER", "statement": "Обчисли: 50 - 7 × 4", "answer": "22"}
+{"id": "syn00907", "skill": "N-ORDER", "statement": "Обчисли: 90 - 9 × 9", "answer": "9"}
+{"id": "syn00908", "skill": "N-ORDER", "statement": "Обчисли: 92 + 3 × 9", "answer": "119"}
+{"id": "syn00909", "skill": "N-ORDER", "statement": "Обчисли: 80 - 10 × 6", "answer": "20"}
+{"id": "syn00910", "skill": "N-ORDER", "statement": "Обчисли: 67 + 8 × 12", "answer": "163"}
+{"id": "syn00911", "skill": "N-ORDER", "statement": "Обчисли: 87 + 8 × 4", "answer": "119"}
+{"id": "syn00912", "skill": "N-ORDER", "statement": "Обчисли: 84 - 3 × 4", "answer": "72"}
+{"id": "syn00913", "skill": "N-ORDER", "statement": "Обчисли: 47 - 12 × 3", "answer": "11"}
+{"id": "syn00914", "skill": "N-ORDER", "statement": "Обчисли: 43 - 6 × 3", "answer": "25"}
+{"id": "syn00915", "skill": "N-ORDER", "statement": "Обчисли: 75 + 10 × 3", "answer": "105"}
+{"id": "syn00916", "skill": "N-ORDER", "statement": "Обчисли: 15 + 11 × 2", "answer": "37"}
+{"id": "syn00917", "skill": "N-ORDER", "statement": "Обчисли: 93 - 8 × 8", "answer": "29"}
+{"id": "syn00918", "skill": "N-ORDER", "statement": "Обчисли: 13 + 7 × 12", "answer": "97"}
+{"id": "syn00919", "skill": "N-ORDER", "statement": "Обчисли: 20 + 8 × 12", "answer": "116"}
+{"id": "syn00920", "skill": "N-ORDER", "statement": "Обчисли: 16 + 5 × 8", "answer": "56"}
+{"id": "syn00921", "skill": "N-ORDER", "statement": "Обчисли: 16 + 11 × 8", "answer": "104"}
+{"id": "syn00922", "skill": "N-ORDER", "statement": "Обчисли: 81 - 6 × 8", "answer": "33"}
+{"id": "syn00923", "skill": "N-ORDER", "statement": "Обчисли: 79 + 2 × 9", "answer": "97"}
+{"id": "syn00924", "skill": "N-ORDER", "statement": "Обчисли: 81 + 4 × 12", "answer": "129"}
+{"id": "syn00925", "skill": "N-ORDER", "statement": "Обчисли: 85 - 4 × 3", "answer": "73"}
+{"id": "syn00926", "skill": "N-ORDER", "statement": "Обчисли: 46 + 6 × 6", "answer": "82"}
+{"id": "syn00927", "skill": "N-ORDER", "statement": "Обчисли: 61 + 12 × 2", "answer": "85"}
+{"id": "syn00928", "skill": "N-ORDER", "statement": "Обчисли: 77 - 3 × 2", "answer": "71"}
+{"id": "syn00929", "skill": "N-ORDER", "statement": "Обчисли: 29 + 4 × 10", "answer": "69"}
+{"id": "syn00930", "skill": "N-ORDER", "statement": "Обчисли: 24 - 7 × 2", "answer": "10"}
+{"id": "syn00931", "skill": "N-ORDER", "statement": "Обчисли: 28 + 7 × 11", "answer": "105"}
+{"id": "syn00932", "skill": "N-ORDER", "statement": "Обчисли: 50 - 7 × 5", "answer": "15"}
+{"id": "syn00933", "skill": "N-ORDER", "statement": "Обчисли: 126 - 12 × 9", "answer": "18"}
+{"id": "syn00934", "skill": "N-ORDER", "statement": "Обчисли: 77 - 3 × 3", "answer": "68"}
+{"id": "syn00935", "skill": "N-ORDER", "statement": "Обчисли: 66 - 8 × 8", "answer": "2"}
+{"id": "syn00936", "skill": "N-ORDER", "statement": "Обчисли: 80 + 8 × 10", "answer": "160"}
+{"id": "syn00937", "skill": "N-ORDER", "statement": "Обчисли: 75 - 4 × 12", "answer": "27"}
+{"id": "syn00938", "skill": "N-ORDER", "statement": "Обчисли: 75 + 7 × 4", "answer": "103"}
+{"id": "syn00939", "skill": "N-ORDER", "statement": "Обчисли: 28 - 4 × 2", "answer": "20"}
+{"id": "syn00940", "skill": "N-ORDER", "statement": "Обчисли: 92 + 11 × 3", "answer": "125"}
+{"id": "syn00941", "skill": "N-ORDER", "statement": "Обчисли: 77 - 6 × 11", "answer": "11"}
+{"id": "syn00942", "skill": "N-ORDER", "statement": "Обчисли: 127 - 12 × 9", "answer": "19"}
+{"id": "syn00943", "skill": "N-ORDER", "statement": "Обчисли: 149 - 12 × 11", "answer": "17"}
+{"id": "syn00944", "skill": "N-ORDER", "statement": "Обчисли: 54 + 5 × 10", "answer": "104"}
+{"id": "syn00945", "skill": "N-ORDER", "statement": "Обчисли: 59 + 7 × 7", "answer": "108"}
+{"id": "syn00946", "skill": "N-ORDER", "statement": "Обчисли: 41 - 11 × 3", "answer": "8"}
+{"id": "syn00947", "skill": "N-ORDER", "statement": "Обчисли: 24 + 7 × 8", "answer": "80"}
+{"id": "syn00948", "skill": "N-ORDER", "statement": "Обчисли: 79 + 2 × 10", "answer": "99"}
+{"id": "syn00949", "skill": "N-ORDER", "statement": "Обчисли: 15 + 11 × 7", "answer": "92"}
+{"id": "syn00950", "skill": "N-ORDER", "statement": "Обчисли: 56 - 4 × 7", "answer": "28"}
+{"id": "syn00951", "skill": "N-ORDER", "statement": "Обчисли: 72 + 9 × 8", "answer": "144"}
+{"id": "syn00952", "skill": "N-ORDER", "statement": "Обчисли: 92 - 5 × 12", "answer": "32"}
+{"id": "syn00953", "skill": "N-ORDER", "statement": "Обчисли: 54 + 12 × 4", "answer": "102"}
+{"id": "syn00954", "skill": "N-ORDER", "statement": "Обчисли: 71 + 10 × 12", "answer": "191"}
+{"id": "syn00955", "skill": "N-ORDER", "statement": "Обчисли: 79 - 6 × 12", "answer": "7"}
+{"id": "syn00956", "skill": "N-ORDER", "statement": "Обчисли: 13 + 9 × 11", "answer": "112"}
+{"id": "syn00957", "skill": "N-ORDER", "statement": "Обчисли: 88 - 9 × 7", "answer": "25"}
+{"id": "syn00958", "skill": "N-ORDER", "statement": "Обчисли: 65 + 11 × 12", "answer": "197"}
+{"id": "syn00959", "skill": "N-ORDER", "statement": "Обчисли: 75 + 8 × 8", "answer": "139"}
+{"id": "syn00960", "skill": "N-ORDER", "statement": "Обчисли: 57 + 8 × 6", "answer": "105"}
+{"id": "syn00961", "skill": "N-ORDER", "statement": "Обчисли: 37 - 6 × 5", "answer": "7"}
+{"id": "syn00962", "skill": "N-ORDER", "statement": "Обчисли: 68 - 5 × 11", "answer": "13"}
+{"id": "syn00963", "skill": "N-ORDER", "statement": "Обчисли: 89 - 12 × 4", "answer": "41"}
+{"id": "syn00964", "skill": "N-ORDER", "statement": "Обчисли: 41 + 4 × 6", "answer": "65"}
+{"id": "syn00965", "skill": "N-ORDER", "statement": "Обчисли: 78 - 11 × 3", "answer": "45"}
+{"id": "syn00966", "skill": "N-ORDER", "statement": "Обчисли: 71 - 5 × 4", "answer": "51"}
+{"id": "syn00967", "skill": "N-ORDER", "statement": "Обчисли: 87 - 5 × 3", "answer": "72"}
+{"id": "syn00968", "skill": "N-ORDER", "statement": "Обчисли: 65 - 6 × 8", "answer": "17"}
+{"id": "syn00969", "skill": "N-ORDER", "statement": "Обчисли: 80 - 7 × 8", "answer": "24"}
+{"id": "syn00970", "skill": "N-ORDER", "statement": "Обчисли: 12 + 2 × 5", "answer": "22"}
+{"id": "syn00971", "skill": "N-ORDER", "statement": "Обчисли: 87 - 4 × 10", "answer": "47"}
+{"id": "syn00972", "skill": "N-ORDER", "statement": "Обчисли: 83 - 6 × 10", "answer": "23"}
+{"id": "syn00973", "skill": "N-ORDER", "statement": "Обчисли: 72 - 8 × 7", "answer": "16"}
+{"id": "syn00974", "skill": "N-ORDER", "statement": "Обчисли: 16 - 3 × 2", "answer": "10"}
+{"id": "syn00975", "skill": "N-ORDER", "statement": "Обчисли: 76 - 6 × 11", "answer": "10"}
+{"id": "syn00976", "skill": "N-ORDER", "statement": "Обчисли: 80 - 8 × 9", "answer": "8"}
+{"id": "syn00977", "skill": "N-ORDER", "statement": "Обчисли: 38 + 12 × 3", "answer": "74"}
+{"id": "syn00978", "skill": "N-ORDER", "statement": "Обчисли: 90 + 3 × 10", "answer": "120"}
+{"id": "syn00979", "skill": "N-ORDER", "statement": "Обчисли: 134 - 11 × 10", "answer": "24"}
+{"id": "syn00980", "skill": "N-ORDER", "statement": "Обчисли: 86 + 3 × 11", "answer": "119"}
+{"id": "syn00981", "skill": "N-ORDER", "statement": "Обчисли: 12 - 2 × 3", "answer": "6"}
+{"id": "syn00982", "skill": "N-ORDER", "statement": "Обчисли: 21 + 11 × 8", "answer": "109"}
+{"id": "syn00983", "skill": "N-ORDER", "statement": "Обчисли: 83 + 11 × 10", "answer": "193"}
+{"id": "syn00984", "skill": "N-ORDER", "statement": "Обчисли: 45 + 6 × 4", "answer": "69"}
+{"id": "syn00985", "skill": "N-ORDER", "statement": "Обчисли: 85 + 5 × 4", "answer": "105"}
+{"id": "syn00986", "skill": "N-ORDER", "statement": "Обчисли: 59 - 6 × 9", "answer": "5"}
+{"id": "syn00987", "skill": "N-ORDER", "statement": "Обчисли: 88 + 6 × 5", "answer": "118"}
+{"id": "syn00988", "skill": "N-ORDER", "statement": "Обчисли: 27 + 12 × 8", "answer": "123"}
+{"id": "syn00989", "skill": "N-ORDER", "statement": "Обчисли: 35 - 11 × 2", "answer": "13"}
+{"id": "syn00990", "skill": "N-ORDER", "statement": "Обчисли: 78 + 12 × 9", "answer": "186"}
+{"id": "syn00991", "skill": "N-ORDER", "statement": "Обчисли: 44 - 3 × 11", "answer": "11"}
+{"id": "syn00992", "skill": "N-ORDER", "statement": "Обчисли: 86 + 5 × 2", "answer": "96"}
+{"id": "syn00993", "skill": "N-ORDER", "statement": "Обчисли: 36 + 11 × 12", "answer": "168"}
+{"id": "syn00994", "skill": "N-ORDER", "statement": "Обчисли: 63 - 4 × 4", "answer": "47"}
+{"id": "syn00995", "skill": "N-ORDER", "statement": "Обчисли: 78 - 2 × 10", "answer": "58"}
+{"id": "syn00996", "skill": "N-ORDER", "statement": "Обчисли: 59 - 12 × 4", "answer": "11"}
+{"id": "syn00997", "skill": "N-ORDER", "statement": "Обчисли: 95 - 9 × 5", "answer": "50"}
+{"id": "syn00998", "skill": "N-ORDER", "statement": "Обчисли: 96 - 5 × 3", "answer": "81"}
+{"id": "syn00999", "skill": "N-ORDER", "statement": "Обчисли: 72 - 6 × 7", "answer": "30"}
+{"id": "syn01000", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 30 і 50.", "answer": "10"}
+{"id": "syn01001", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 24 і 88.", "answer": "8"}
+{"id": "syn01002", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 32 і 24.", "answer": "8"}
+{"id": "syn01003", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 50 і 40.", "answer": "10"}
+{"id": "syn01004", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 56 і 70.", "answer": "14"}
+{"id": "syn01005", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 14 і 16.", "answer": "2"}
+{"id": "syn01006", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 80 і 32.", "answer": "16"}
+{"id": "syn01007", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 110 і 40.", "answer": "10"}
+{"id": "syn01008", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 24 і 72.", "answer": "24"}
+{"id": "syn01009", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 99 і 110.", "answer": "11"}
+{"id": "syn01010", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 88 і 55.", "answer": "11"}
+{"id": "syn01011", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 45 і 72.", "answer": "9"}
+{"id": "syn01012", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 9 і 30.", "answer": "3"}
+{"id": "syn01013", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 24 і 80.", "answer": "8"}
+{"id": "syn01014", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 108 і 48.", "answer": "12"}
+{"id": "syn01015", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 10 і 22.", "answer": "2"}
+{"id": "syn01016", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 15 і 40.", "answer": "5"}
+{"id": "syn01017", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 50 і 25.", "answer": "25"}
+{"id": "syn01018", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 45 і 15.", "answer": "15"}
+{"id": "syn01019", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 15 і 50.", "answer": "5"}
+{"id": "syn01020", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 44 і 20.", "answer": "4"}
+{"id": "syn01021", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 110 і 100.", "answer": "10"}
+{"id": "syn01022", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 132 і 96.", "answer": "12"}
+{"id": "syn01023", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 88 і 66.", "answer": "22"}
+{"id": "syn01024", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 49 і 35.", "answer": "7"}
+{"id": "syn01025", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 24 і 60.", "answer": "12"}
+{"id": "syn01026", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 45 і 90.", "answer": "45"}
+{"id": "syn01027", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 60 і 24.", "answer": "12"}
+{"id": "syn01028", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 20 і 36.", "answer": "4"}
+{"id": "syn01029", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 27 і 54.", "answer": "27"}
+{"id": "syn01030", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 72 і 96.", "answer": "24"}
+{"id": "syn01031", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 42 і 21.", "answer": "21"}
+{"id": "syn01032", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 33 і 99.", "answer": "33"}
+{"id": "syn01033", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 77 і 21.", "answer": "7"}
+{"id": "syn01034", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 20 і 40.", "answer": "20"}
+{"id": "syn01035", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 10 і 45.", "answer": "5"}
+{"id": "syn01036", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 84 і 48.", "answer": "12"}
+{"id": "syn01037", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 30 і 21.", "answer": "3"}
+{"id": "syn01038", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 21 і 49.", "answer": "7"}
+{"id": "syn01039", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 25 і 30.", "answer": "5"}
+{"id": "syn01040", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 80 і 110.", "answer": "10"}
+{"id": "syn01041", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 16 і 32.", "answer": "16"}
+{"id": "syn01042", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 48 і 120.", "answer": "24"}
+{"id": "syn01043", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 55 і 45.", "answer": "5"}
+{"id": "syn01044", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 28 і 77.", "answer": "7"}
+{"id": "syn01045", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 15 і 20.", "answer": "5"}
+{"id": "syn01046", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 36 і 40.", "answer": "4"}
+{"id": "syn01047", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 32 і 16.", "answer": "16"}
+{"id": "syn01048", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 54 і 18.", "answer": "18"}
+{"id": "syn01049", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 84 і 36.", "answer": "12"}
+{"id": "syn01050", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 27 і 15.", "answer": "3"}
+{"id": "syn01051", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 20 і 110.", "answer": "10"}
+{"id": "syn01052", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 132 і 36.", "answer": "12"}
+{"id": "syn01053", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 54 і 99.", "answer": "9"}
+{"id": "syn01054", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 80 і 40.", "answer": "40"}
+{"id": "syn01055", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 36 і 20.", "answer": "4"}
+{"id": "syn01056", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 10 і 8.", "answer": "2"}
+{"id": "syn01057", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 44 і 121.", "answer": "11"}
+{"id": "syn01058", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 121 і 44.", "answer": "11"}
+{"id": "syn01059", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 9 і 18.", "answer": "9"}
+{"id": "syn01060", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 66 і 88.", "answer": "22"}
+{"id": "syn01061", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 6 і 8.", "answer": "2"}
+{"id": "syn01062", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 18 і 63.", "answer": "9"}
+{"id": "syn01063", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 42 і 56.", "answer": "14"}
+{"id": "syn01064", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 16 і 48.", "answer": "16"}
+{"id": "syn01065", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 60 і 132.", "answer": "12"}
+{"id": "syn01066", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 33 і 12.", "answer": "3"}
+{"id": "syn01067", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 63 і 18.", "answer": "9"}
+{"id": "syn01068", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 48 і 60.", "answer": "12"}
+{"id": "syn01069", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 110 і 88.", "answer": "22"}
+{"id": "syn01070", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 30 і 15.", "answer": "15"}
+{"id": "syn01071", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 54 і 45.", "answer": "9"}
+{"id": "syn01072", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 72 і 132.", "answer": "12"}
+{"id": "syn01073", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 21 і 12.", "answer": "3"}
+{"id": "syn01074", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 18 і 72.", "answer": "18"}
+{"id": "syn01075", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 72 і 120.", "answer": "24"}
+{"id": "syn01076", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 88 і 99.", "answer": "11"}
+{"id": "syn01077", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 121 і 110.", "answer": "11"}
+{"id": "syn01078", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 20 і 10.", "answer": "10"}
+{"id": "syn01079", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 18 і 48.", "answer": "6"}
+{"id": "syn01080", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 54 і 90.", "answer": "18"}
+{"id": "syn01081", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 24 і 12.", "answer": "12"}
+{"id": "syn01082", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 35 і 30.", "answer": "5"}
+{"id": "syn01083", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 6 і 24.", "answer": "6"}
+{"id": "syn01084", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 42 і 30.", "answer": "6"}
+{"id": "syn01085", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 56 і 28.", "answer": "28"}
+{"id": "syn01086", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 36 і 60.", "answer": "12"}
+{"id": "syn01087", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 63 і 77.", "answer": "7"}
+{"id": "syn01088", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 28 і 32.", "answer": "4"}
+{"id": "syn01089", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 64 і 56.", "answer": "8"}
+{"id": "syn01090", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 33 і 121.", "answer": "11"}
+{"id": "syn01091", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 90 і 40.", "answer": "10"}
+{"id": "syn01092", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 6 і 30.", "answer": "6"}
+{"id": "syn01093", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 12 і 8.", "answer": "4"}
+{"id": "syn01094", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 8 і 4.", "answer": "4"}
+{"id": "syn01095", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 21 і 33.", "answer": "3"}
+{"id": "syn01096", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 45 і 99.", "answer": "9"}
+{"id": "syn01097", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 77 і 63.", "answer": "7"}
+{"id": "syn01098", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 72 і 18.", "answer": "18"}
+{"id": "syn01099", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 6 і 9.", "answer": "3"}
+{"id": "syn01100", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 25 і 17.", "answer": "425"}
+{"id": "syn01101", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 23 і 38.", "answer": "874"}
+{"id": "syn01102", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 11 і 36.", "answer": "396"}
+{"id": "syn01103", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 23 і 9.", "answer": "207"}
+{"id": "syn01104", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 10 і 38.", "answer": "190"}
+{"id": "syn01105", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 22 і 7.", "answer": "154"}
+{"id": "syn01106", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 19 і 11.", "answer": "209"}
+{"id": "syn01107", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 14 і 32.", "answer": "224"}
+{"id": "syn01108", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 14 і 33.", "answer": "462"}
+{"id": "syn01109", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 20 і 14.", "answer": "140"}
+{"id": "syn01110", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 32 і 5.", "answer": "160"}
+{"id": "syn01111", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 39 і 28.", "answer": "1092"}
+{"id": "syn01112", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 5 і 11.", "answer": "55"}
+{"id": "syn01113", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 10 і 23.", "answer": "230"}
+{"id": "syn01114", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 9 і 28.", "answer": "252"}
+{"id": "syn01115", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 17 і 20.", "answer": "340"}
+{"id": "syn01116", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 28 і 18.", "answer": "252"}
+{"id": "syn01117", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 33 і 36.", "answer": "396"}
+{"id": "syn01118", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 39 і 27.", "answer": "351"}
+{"id": "syn01119", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 15 і 31.", "answer": "465"}
+{"id": "syn01120", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 4 і 30.", "answer": "60"}
+{"id": "syn01121", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 18 і 22.", "answer": "198"}
+{"id": "syn01122", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 26 і 36.", "answer": "468"}
+{"id": "syn01123", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 24 і 34.", "answer": "408"}
+{"id": "syn01124", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 33 і 20.", "answer": "660"}
+{"id": "syn01125", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 26 і 21.", "answer": "546"}
+{"id": "syn01126", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 14 і 15.", "answer": "210"}
+{"id": "syn01127", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 18 і 33.", "answer": "198"}
+{"id": "syn01128", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 24 і 5.", "answer": "120"}
+{"id": "syn01129", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 27 і 34.", "answer": "918"}
+{"id": "syn01130", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 22 і 19.", "answer": "418"}
+{"id": "syn01131", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 5 і 10.", "answer": "10"}
+{"id": "syn01132", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 33 і 37.", "answer": "1221"}
+{"id": "syn01133", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 15 і 16.", "answer": "240"}
+{"id": "syn01134", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 28 і 25.", "answer": "700"}
+{"id": "syn01135", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 39 і 12.", "answer": "156"}
+{"id": "syn01136", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 6 і 35.", "answer": "210"}
+{"id": "syn01137", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 30 і 33.", "answer": "330"}
+{"id": "syn01138", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 32 і 27.", "answer": "864"}
+{"id": "syn01139", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 4 і 16.", "answer": "16"}
+{"id": "syn01140", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 17 і 8.", "answer": "136"}
+{"id": "syn01141", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 35 і 12.", "answer": "420"}
+{"id": "syn01142", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 9 і 37.", "answer": "333"}
+{"id": "syn01143", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 39 і 29.", "answer": "1131"}
+{"id": "syn01144", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 21 і 17.", "answer": "357"}
+{"id": "syn01145", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 9 і 31.", "answer": "279"}
+{"id": "syn01146", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 5 і 38.", "answer": "190"}
+{"id": "syn01147", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 34 і 25.", "answer": "850"}
+{"id": "syn01148", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 22 і 30.", "answer": "330"}
+{"id": "syn01149", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 32 і 36.", "answer": "288"}
+{"id": "syn01150", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 22 і 8.", "answer": "88"}
+{"id": "syn01151", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 26 і 28.", "answer": "364"}
+{"id": "syn01152", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 30 і 28.", "answer": "420"}
+{"id": "syn01153", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 35 і 29.", "answer": "1015"}
+{"id": "syn01154", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 39 і 4.", "answer": "156"}
+{"id": "syn01155", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 31 і 22.", "answer": "682"}
+{"id": "syn01156", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 35 і 13.", "answer": "455"}
+{"id": "syn01157", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 29 і 31.", "answer": "899"}
+{"id": "syn01158", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 29 і 23.", "answer": "667"}
+{"id": "syn01159", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 34 і 39.", "answer": "1326"}
+{"id": "syn01160", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 27 і 23.", "answer": "621"}
+{"id": "syn01161", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 30 і 14.", "answer": "210"}
+{"id": "syn01162", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 26 і 6.", "answer": "78"}
+{"id": "syn01163", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 31 і 32.", "answer": "992"}
+{"id": "syn01164", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 32 і 23.", "answer": "736"}
+{"id": "syn01165", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 8 і 18.", "answer": "72"}
+{"id": "syn01166", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 25 і 18.", "answer": "450"}
+{"id": "syn01167", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 28 і 5.", "answer": "140"}
+{"id": "syn01168", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 25 і 13.", "answer": "325"}
+{"id": "syn01169", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 15 і 35.", "answer": "105"}
+{"id": "syn01170", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 8 і 10.", "answer": "40"}
+{"id": "syn01171", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 18 і 15.", "answer": "90"}
+{"id": "syn01172", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 4 і 37.", "answer": "148"}
+{"id": "syn01173", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 31 і 15.", "answer": "465"}
+{"id": "syn01174", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 22 і 29.", "answer": "638"}
+{"id": "syn01175", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 38 і 6.", "answer": "114"}
+{"id": "syn01176", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 14 і 34.", "answer": "238"}
+{"id": "syn01177", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 14 і 10.", "answer": "70"}
+{"id": "syn01178", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 11 і 34.", "answer": "374"}
+{"id": "syn01179", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 22 і 23.", "answer": "506"}
+{"id": "syn01180", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 23 і 29.", "answer": "667"}
+{"id": "syn01181", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 6 і 21.", "answer": "42"}
+{"id": "syn01182", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 25 і 33.", "answer": "825"}
+{"id": "syn01183", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 8 і 7.", "answer": "56"}
+{"id": "syn01184", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 22 і 18.", "answer": "198"}
+{"id": "syn01185", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 33 і 23.", "answer": "759"}
+{"id": "syn01186", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 39 і 17.", "answer": "663"}
+{"id": "syn01187", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 31 і 6.", "answer": "186"}
+{"id": "syn01188", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 27 і 4.", "answer": "108"}
+{"id": "syn01189", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 7 і 4.", "answer": "28"}
+{"id": "syn01190", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 6 і 13.", "answer": "78"}
+{"id": "syn01191", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 9 і 12.", "answer": "36"}
+{"id": "syn01192", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 5 і 39.", "answer": "195"}
+{"id": "syn01193", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 12 і 10.", "answer": "60"}
+{"id": "syn01194", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 8 і 11.", "answer": "88"}
+{"id": "syn01195", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 35 і 31.", "answer": "1085"}
+{"id": "syn01196", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 9 і 11.", "answer": "99"}
+{"id": "syn01197", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 34 і 32.", "answer": "544"}
+{"id": "syn01198", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 36 і 14.", "answer": "252"}
+{"id": "syn01199", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 38 і 10.", "answer": "190"}
+{"id": "syn01200", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 85 на 8.", "answer": "5"}
+{"id": "syn01201", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 158 на 11.", "answer": "4"}
+{"id": "syn01202", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 83 на 4.", "answer": "3"}
+{"id": "syn01203", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 179 на 3.", "answer": "2"}
+{"id": "syn01204", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 191 на 6.", "answer": "5"}
+{"id": "syn01205", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 74 на 9.", "answer": "2"}
+{"id": "syn01206", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 145 на 11.", "answer": "2"}
+{"id": "syn01207", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 132 на 11.", "answer": "0"}
+{"id": "syn01208", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 196 на 11.", "answer": "9"}
+{"id": "syn01209", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 150 на 7.", "answer": "3"}
+{"id": "syn01210", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 111 на 12.", "answer": "3"}
+{"id": "syn01211", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 73 на 5.", "answer": "3"}
+{"id": "syn01212", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 153 на 8.", "answer": "1"}
+{"id": "syn01213", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 122 на 8.", "answer": "2"}
+{"id": "syn01214", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 179 на 8.", "answer": "3"}
+{"id": "syn01215", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 55 на 3.", "answer": "1"}
+{"id": "syn01216", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 50 на 5.", "answer": "0"}
+{"id": "syn01217", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 115 на 6.", "answer": "1"}
+{"id": "syn01218", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 85 на 5.", "answer": "0"}
+{"id": "syn01219", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 79 на 10.", "answer": "9"}
+{"id": "syn01220", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 173 на 5.", "answer": "3"}
+{"id": "syn01221", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 120 на 7.", "answer": "1"}
+{"id": "syn01222", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 85 на 3.", "answer": "1"}
+{"id": "syn01223", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 94 на 8.", "answer": "6"}
+{"id": "syn01224", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 132 на 6.", "answer": "0"}
+{"id": "syn01225", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 74 на 11.", "answer": "8"}
+{"id": "syn01226", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 176 на 5.", "answer": "1"}
+{"id": "syn01227", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 114 на 8.", "answer": "2"}
+{"id": "syn01228", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 98 на 4.", "answer": "2"}
+{"id": "syn01229", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 112 на 8.", "answer": "0"}
+{"id": "syn01230", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 152 на 4.", "answer": "0"}
+{"id": "syn01231", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 120 на 9.", "answer": "3"}
+{"id": "syn01232", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 192 на 8.", "answer": "0"}
+{"id": "syn01233", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 58 на 8.", "answer": "2"}
+{"id": "syn01234", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 109 на 9.", "answer": "1"}
+{"id": "syn01235", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 58 на 9.", "answer": "4"}
+{"id": "syn01236", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 187 на 7.", "answer": "5"}
+{"id": "syn01237", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 90 на 7.", "answer": "6"}
+{"id": "syn01238", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 61 на 7.", "answer": "5"}
+{"id": "syn01239", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 70 на 8.", "answer": "6"}
+{"id": "syn01240", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 156 на 3.", "answer": "0"}
+{"id": "syn01241", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 118 на 6.", "answer": "4"}
+{"id": "syn01242", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 95 на 7.", "answer": "4"}
+{"id": "syn01243", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 144 на 11.", "answer": "1"}
+{"id": "syn01244", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 79 на 5.", "answer": "4"}
+{"id": "syn01245", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 177 на 6.", "answer": "3"}
+{"id": "syn01246", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 195 на 12.", "answer": "3"}
+{"id": "syn01247", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 68 на 9.", "answer": "5"}
+{"id": "syn01248", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 123 на 3.", "answer": "0"}
+{"id": "syn01249", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 116 на 3.", "answer": "2"}
+{"id": "syn01250", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 57 на 12.", "answer": "9"}
+{"id": "syn01251", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 90 на 8.", "answer": "2"}
+{"id": "syn01252", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 94 на 9.", "answer": "4"}
+{"id": "syn01253", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 109 на 12.", "answer": "1"}
+{"id": "syn01254", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 190 на 6.", "answer": "4"}
+{"id": "syn01255", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 58 на 11.", "answer": "3"}
+{"id": "syn01256", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 98 на 10.", "answer": "8"}
+{"id": "syn01257", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 189 на 10.", "answer": "9"}
+{"id": "syn01258", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 135 на 8.", "answer": "7"}
+{"id": "syn01259", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 143 на 4.", "answer": "3"}
+{"id": "syn01260", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 54 на 9.", "answer": "0"}
+{"id": "syn01261", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 143 на 5.", "answer": "3"}
+{"id": "syn01262", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 172 на 6.", "answer": "4"}
+{"id": "syn01263", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 148 на 12.", "answer": "4"}
+{"id": "syn01264", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 53 на 6.", "answer": "5"}
+{"id": "syn01265", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 176 на 9.", "answer": "5"}
+{"id": "syn01266", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 150 на 5.", "answer": "0"}
+{"id": "syn01267", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 89 на 9.", "answer": "8"}
+{"id": "syn01268", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 147 на 10.", "answer": "7"}
+{"id": "syn01269", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 104 на 7.", "answer": "6"}
+{"id": "syn01270", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 66 на 5.", "answer": "1"}
+{"id": "syn01271", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 195 на 3.", "answer": "0"}
+{"id": "syn01272", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 127 на 5.", "answer": "2"}
+{"id": "syn01273", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 75 на 5.", "answer": "0"}
+{"id": "syn01274", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 114 на 5.", "answer": "4"}
+{"id": "syn01275", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 151 на 7.", "answer": "4"}
+{"id": "syn01276", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 183 на 9.", "answer": "3"}
+{"id": "syn01277", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 158 на 10.", "answer": "8"}
+{"id": "syn01278", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 168 на 4.", "answer": "0"}
+{"id": "syn01279", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 114 на 12.", "answer": "6"}
+{"id": "syn01280", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 130 на 7.", "answer": "4"}
+{"id": "syn01281", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 114 на 7.", "answer": "2"}
+{"id": "syn01282", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 146 на 12.", "answer": "2"}
+{"id": "syn01283", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 181 на 3.", "answer": "1"}
+{"id": "syn01284", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 177 на 11.", "answer": "1"}
+{"id": "syn01285", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 178 на 6.", "answer": "4"}
+{"id": "syn01286", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 158 на 7.", "answer": "4"}
+{"id": "syn01287", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 154 на 3.", "answer": "1"}
+{"id": "syn01288", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 55 на 9.", "answer": "1"}
+{"id": "syn01289", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 192 на 4.", "answer": "0"}
+{"id": "syn01290", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 121 на 3.", "answer": "1"}
+{"id": "syn01291", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 57 на 10.", "answer": "7"}
+{"id": "syn01292", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 149 на 11.", "answer": "6"}
+{"id": "syn01293", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 139 на 11.", "answer": "7"}
+{"id": "syn01294", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 170 на 11.", "answer": "5"}
+{"id": "syn01295", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 163 на 11.", "answer": "9"}
+{"id": "syn01296", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 171 на 12.", "answer": "3"}
+{"id": "syn01297", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 97 на 12.", "answer": "1"}
+{"id": "syn01298", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 56 на 12.", "answer": "8"}
+{"id": "syn01299", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 141 на 6.", "answer": "3"}
+{"id": "syn01300", "skill": "N-POWER", "statement": "Обчисли: 6³ + 3", "answer": "219"}
+{"id": "syn01301", "skill": "N-POWER", "statement": "Обчисли: 5² + 6", "answer": "31"}
+{"id": "syn01302", "skill": "N-POWER", "statement": "Обчисли: 14² + 20", "answer": "216"}
+{"id": "syn01303", "skill": "N-POWER", "statement": "Обчисли: 9² + 5", "answer": "86"}
+{"id": "syn01304", "skill": "N-POWER", "statement": "Обчисли: 9² + 11", "answer": "92"}
+{"id": "syn01305", "skill": "N-POWER", "statement": "Обчисли: 15² + 15", "answer": "240"}
+{"id": "syn01306", "skill": "N-POWER", "statement": "Обчисли: 15² + 5", "answer": "230"}
+{"id": "syn01307", "skill": "N-POWER", "statement": "Обчисли: 9² + 9", "answer": "90"}
+{"id": "syn01308", "skill": "N-POWER", "statement": "Обчисли: 13² + 17", "answer": "186"}
+{"id": "syn01309", "skill": "N-POWER", "statement": "Обчисли: 13² + 8", "answer": "177"}
+{"id": "syn01310", "skill": "N-POWER", "statement": "Обчисли: 14² + 2", "answer": "198"}
+{"id": "syn01311", "skill": "N-POWER", "statement": "Обчисли: 7² + 17", "answer": "66"}
+{"id": "syn01312", "skill": "N-POWER", "statement": "Обчисли: 6³ + 18", "answer": "234"}
+{"id": "syn01313", "skill": "N-POWER", "statement": "Обчисли: 12² + 20", "answer": "164"}
+{"id": "syn01314", "skill": "N-POWER", "statement": "Обчисли: 3³ + 5", "answer": "32"}
+{"id": "syn01315", "skill": "N-POWER", "statement": "Обчисли: 10² + 5", "answer": "105"}
+{"id": "syn01316", "skill": "N-POWER", "statement": "Обчисли: 4² + 11", "answer": "27"}
+{"id": "syn01317", "skill": "N-POWER", "statement": "Обчисли: 5² + 1", "answer": "26"}
+{"id": "syn01318", "skill": "N-POWER", "statement": "Обчисли: 9² + 16", "answer": "97"}
+{"id": "syn01319", "skill": "N-POWER", "statement": "Обчисли: 3² + 5", "answer": "14"}
+{"id": "syn01320", "skill": "N-POWER", "statement": "Обчисли: 12² + 15", "answer": "159"}
+{"id": "syn01321", "skill": "N-POWER", "statement": "Обчисли: 11² + 5", "answer": "126"}
+{"id": "syn01322", "skill": "N-POWER", "statement": "Обчисли: 11² + 9", "answer": "130"}
+{"id": "syn01323", "skill": "N-POWER", "statement": "Обчисли: 3³ + 12", "answer": "39"}
+{"id": "syn01324", "skill": "N-POWER", "statement": "Обчисли: 4³ + 12", "answer": "76"}
+{"id": "syn01325", "skill": "N-POWER", "statement": "Обчисли: 2³ + 4", "answer": "12"}
+{"id": "syn01326", "skill": "N-POWER", "statement": "Обчисли: 3² + 10", "answer": "19"}
+{"id": "syn01327", "skill": "N-POWER", "statement": "Обчисли: 12² + 10", "answer": "154"}
+{"id": "syn01328", "skill": "N-POWER", "statement": "Обчисли: 11² + 12", "answer": "133"}
+{"id": "syn01329", "skill": "N-POWER", "statement": "Обчисли: 4² + 16", "answer": "32"}
+{"id": "syn01330", "skill": "N-POWER", "statement": "Обчисли: 8² + 13", "answer": "77"}
+{"id": "syn01331", "skill": "N-POWER", "statement": "Обчисли: 12² + 7", "answer": "151"}
+{"id": "syn01332", "skill": "N-POWER", "statement": "Обчисли: 3³ + 9", "answer": "36"}
+{"id": "syn01333", "skill": "N-POWER", "statement": "Обчисли: 9² + 14", "answer": "95"}
+{"id": "syn01334", "skill": "N-POWER", "statement": "Обчисли: 12² + 16", "answer": "160"}
+{"id": "syn01335", "skill": "N-POWER", "statement": "Обчисли: 8² + 5", "answer": "69"}
+{"id": "syn01336", "skill": "N-POWER", "statement": "Обчисли: 8² + 7", "answer": "71"}
+{"id": "syn01337", "skill": "N-POWER", "statement": "Обчисли: 14² + 14", "answer": "210"}
+{"id": "syn01338", "skill": "N-POWER", "statement": "Обчисли: 6² + 5", "answer": "41"}
+{"id": "syn01339", "skill": "N-POWER", "statement": "Обчисли: 7² + 10", "answer": "59"}
+{"id": "syn01340", "skill": "N-POWER", "statement": "Обчисли: 14² + 15", "answer": "211"}
+{"id": "syn01341", "skill": "N-POWER", "statement": "Обчисли: 7² + 8", "answer": "57"}
+{"id": "syn01342", "skill": "N-POWER", "statement": "Обчисли: 4³ + 5", "answer": "69"}
+{"id": "syn01343", "skill": "N-POWER", "statement": "Обчисли: 13² + 11", "answer": "180"}
+{"id": "syn01344", "skill": "N-POWER", "statement": "Обчисли: 14² + 8", "answer": "204"}
+{"id": "syn01345", "skill": "N-POWER", "statement": "Обчисли: 3³ + 11", "answer": "38"}
+{"id": "syn01346", "skill": "N-POWER", "statement": "Обчисли: 12² + 4", "answer": "148"}
+{"id": "syn01347", "skill": "N-POWER", "statement": "Обчисли: 14² + 11", "answer": "207"}
+{"id": "syn01348", "skill": "N-POWER", "statement": "Обчисли: 6³ + 1", "answer": "217"}
+{"id": "syn01349", "skill": "N-POWER", "statement": "Обчисли: 5³ + 6", "answer": "131"}
+{"id": "syn01350", "skill": "N-POWER", "statement": "Обчисли: 5² + 17", "answer": "42"}
+{"id": "syn01351", "skill": "N-POWER", "statement": "Обчисли: 6² + 2", "answer": "38"}
+{"id": "syn01352", "skill": "N-POWER", "statement": "Обчисли: 8² + 3", "answer": "67"}
+{"id": "syn01353", "skill": "N-POWER", "statement": "Обчисли: 8² + 15", "answer": "79"}
+{"id": "syn01354", "skill": "N-POWER", "statement": "Обчисли: 13² + 5", "answer": "174"}
+{"id": "syn01355", "skill": "N-POWER", "statement": "Обчисли: 2² + 5", "answer": "9"}
+{"id": "syn01356", "skill": "N-POWER", "statement": "Обчисли: 15² + 13", "answer": "238"}
+{"id": "syn01357", "skill": "N-POWER", "statement": "Обчисли: 11² + 4", "answer": "125"}
+{"id": "syn01358", "skill": "N-POWER", "statement": "Обчисли: 6² + 19", "answer": "55"}
+{"id": "syn01359", "skill": "N-POWER", "statement": "Обчисли: 5³ + 13", "answer": "138"}
+{"id": "syn01360", "skill": "N-POWER", "statement": "Обчисли: 4³ + 9", "answer": "73"}
+{"id": "syn01361", "skill": "N-POWER", "statement": "Обчисли: 12² + 6", "answer": "150"}
+{"id": "syn01362", "skill": "N-POWER", "statement": "Обчисли: 12² + 13", "answer": "157"}
+{"id": "syn01363", "skill": "N-POWER", "statement": "Обчисли: 6² + 6", "answer": "42"}
+{"id": "syn01364", "skill": "N-POWER", "statement": "Обчисли: 5³ + 15", "answer": "140"}
+{"id": "syn01365", "skill": "N-POWER", "statement": "Обчисли: 8² + 10", "answer": "74"}
+{"id": "syn01366", "skill": "N-POWER", "statement": "Обчисли: 9² + 2", "answer": "83"}
+{"id": "syn01367", "skill": "N-POWER", "statement": "Обчисли: 4³ + 6", "answer": "70"}
+{"id": "syn01368", "skill": "N-POWER", "statement": "Обчисли: 9² + 8", "answer": "89"}
+{"id": "syn01369", "skill": "N-POWER", "statement": "Обчисли: 5² + 5", "answer": "30"}
+{"id": "syn01370", "skill": "N-POWER", "statement": "Обчисли: 8² + 4", "answer": "68"}
+{"id": "syn01371", "skill": "N-POWER", "statement": "Обчисли: 5² + 20", "answer": "45"}
+{"id": "syn01372", "skill": "N-POWER", "statement": "Обчисли: 10² + 11", "answer": "111"}
+{"id": "syn01373", "skill": "N-POWER", "statement": "Обчисли: 15² + 11", "answer": "236"}
+{"id": "syn01374", "skill": "N-POWER", "statement": "Обчисли: 11² + 16", "answer": "137"}
+{"id": "syn01375", "skill": "N-POWER", "statement": "Обчисли: 10² + 9", "answer": "109"}
+{"id": "syn01376", "skill": "N-POWER", "statement": "Обчисли: 14² + 10", "answer": "206"}
+{"id": "syn01377", "skill": "N-POWER", "statement": "Обчисли: 2² + 9", "answer": "13"}
+{"id": "syn01378", "skill": "N-POWER", "statement": "Обчисли: 5² + 10", "answer": "35"}
+{"id": "syn01379", "skill": "N-POWER", "statement": "Обчисли: 9² + 6", "answer": "87"}
+{"id": "syn01380", "skill": "N-POWER", "statement": "Обчисли: 3² + 15", "answer": "24"}
+{"id": "syn01381", "skill": "N-POWER", "statement": "Обчисли: 10² + 17", "answer": "117"}
+{"id": "syn01382", "skill": "N-POWER", "statement": "Обчисли: 10² + 20", "answer": "120"}
+{"id": "syn01383", "skill": "N-POWER", "statement": "Обчисли: 11² + 18", "answer": "139"}
+{"id": "syn01384", "skill": "N-POWER", "statement": "Обчисли: 13² + 13", "answer": "182"}
+{"id": "syn01385", "skill": "N-POWER", "statement": "Обчисли: 15² + 14", "answer": "239"}
+{"id": "syn01386", "skill": "N-POWER", "statement": "Обчисли: 7² + 20", "answer": "69"}
+{"id": "syn01387", "skill": "N-POWER", "statement": "Обчисли: 5³ + 16", "answer": "141"}
+{"id": "syn01388", "skill": "N-POWER", "statement": "Обчисли: 14² + 5", "answer": "201"}
+{"id": "syn01389", "skill": "N-POWER", "statement": "Обчисли: 2² + 18", "answer": "22"}
+{"id": "syn01390", "skill": "N-POWER", "statement": "Обчисли: 15² + 1", "answer": "226"}
+{"id": "syn01391", "skill": "N-POWER", "statement": "Обчисли: 14² + 4", "answer": "200"}
+{"id": "syn01392", "skill": "N-POWER", "statement": "Обчисли: 2³ + 10", "answer": "18"}
+{"id": "syn01393", "skill": "N-POWER", "statement": "Обчисли: 14² + 3", "answer": "199"}
+{"id": "syn01394", "skill": "N-POWER", "statement": "Обчисли: 12² + 2", "answer": "146"}
+{"id": "syn01395", "skill": "N-POWER", "statement": "Обчисли: 13² + 6", "answer": "175"}
+{"id": "syn01396", "skill": "N-POWER", "statement": "Обчисли: 14² + 12", "answer": "208"}
+{"id": "syn01397", "skill": "N-POWER", "statement": "Обчисли: 8² + 17", "answer": "81"}
+{"id": "syn01398", "skill": "N-POWER", "statement": "Обчисли: 8² + 2", "answer": "66"}
+{"id": "syn01399", "skill": "N-POWER", "statement": "Обчисли: 11² + 8", "answer": "129"}

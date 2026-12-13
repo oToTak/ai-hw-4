@@ -1,0 +1,10 @@
+{
+ "infer": [
+  "uv venv {venv} --python 3.12 --clear",
+  "timeout 600 uv pip install --python {venv}/bin/python vllm bitsandbytes accelerate || timeout 900 uv pip install --python {venv}/bin/python vllm bitsandbytes accelerate"
+ ],
+ "train": [
+  "uv venv {venv} --python 3.12 --clear",
+  "timeout 600 uv pip install --python {venv}/bin/python unsloth trl datasets || timeout 900 uv pip install --python {venv}/bin/python unsloth trl datasets"
+ ]
+}

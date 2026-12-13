@@ -1,0 +1,6 @@
+# Colab T4. Воркер ставить їх сам у два venv (colab/envs.json): infer (vllm) і train (unsloth, trl, datasets).
+vllm
+unsloth
+trl
+datasets
+huggingface_hub

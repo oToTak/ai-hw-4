@@ -1,0 +1,19 @@
+# сирі дані змагання не розповсюджуємо (качаються з Kaggle в data/)
+data/train.csv
+data/test.csv
+data/sample_submission.csv
+
+# ваги -> Hugging Face, не git
+runs/**/*.safetensors
+runs/lora_m_fit/tokenizer.*
+*.safetensors
+
+# локальне/службове
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+colab/_state/
+kernels/
+*.part
+ORCHESTRATOR.md

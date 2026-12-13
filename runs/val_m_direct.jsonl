@@ -1,0 +1,313 @@
+{"id": "1c5df9", "skill": "AVG", "statement": "Знайди середнє арифметичне чисел 51, 55 і 65.", "gold": "57", "pred": "58", "completions": ["Відповідь: 58."]}
+{"id": "e9af8e", "skill": "AVG", "statement": "Знайди середнє арифметичне чисел 49, 57, 58 і 48.", "gold": "53", "pred": "53.5", "completions": ["Відповідь: 53.5"]}
+{"id": "f8e1b2", "skill": "AVG", "statement": "Протягом кількох днів вимірювали довжину тіні дерева: 41 см, 36 см, 40 см. Знайди середню довжину тіні в сантиметрах.", "gold": "39", "pred": "39", "completions": ["Відповідь: 39"]}
+{"id": "ea640b", "skill": "AVG", "statement": "Температура повітря протягом кількох днів: 29 °C, 31 °C, 35 °C, 37 °C. Знайди середню температуру в градусах Цельсія.", "gold": "33", "pred": "33.25", "completions": ["Відповідь: 33.25"]}
+{"id": "13dcd3", "skill": "AVG", "statement": "Знайди середнє арифметичне чисел 54, 53, 43 і 46.", "gold": "49", "pred": "50.5", "completions": ["Відповідь: 50.5"]}
+{"id": "885655", "skill": "AVG", "statement": "Знайди середнє арифметичне чисел 13, 11 і 3.", "gold": "9", "pred": "11", "completions": ["Відповідь: 11"]}
+{"id": "789cd1", "skill": "AVG", "statement": "Знайди середнє арифметичне чисел 16, 15, 27 і 26.", "gold": "21", "pred": "21.5", "completions": ["Відповідь: 21.5"]}
+{"id": "ebec98", "skill": "AVG", "statement": "Температура повітря протягом кількох днів: 29 °C, 23 °C, 20 °C. Знайди середню температуру в градусах Цельсія.", "gold": "24", "pred": "24.333333333333335", "completions": ["Відповідь: 24.333333333333335"]}
+{"id": "53cf06", "skill": "AVG", "statement": "Знайди середнє арифметичне чисел 9, 18, 19 і 6.", "gold": "13", "pred": "13.5", "completions": ["Відповідь: 13.5"]}
+{"id": "352ab7", "skill": "AVG", "statement": "Знайди середнє арифметичне чисел 41, 33 і 43.", "gold": "39", "pred": "39.5", "completions": ["Відповідь: 39.5"]}
+{"id": "4c180e", "skill": "AVG", "statement": "У кількох відрах було води: 19 л, 20 л, 12 л, 13 л. Скільки літрів води в середньому було в одному відрі?", "gold": "16", "pred": "16.5", "completions": ["Відповідь: 16.5"]}
+{"id": "20ace2", "skill": "AVG", "statement": "Знайди середнє арифметичне чисел 10, 14 і 21.", "gold": "15", "pred": "15.5", "completions": ["Відповідь: 15.5"]}
+{"id": "8bed5b", "skill": "D-ADD", "statement": "Обчисли: 3,4 + 9,8", "gold": "13.2", "pred": "13.2", "completions": ["Відповідь: 13.2"]}
+{"id": "845074", "skill": "D-ADD", "statement": "Обчисли: 8,9 + 2,1", "gold": "11", "pred": "11", "completions": ["Відповідь: 11"]}
+{"id": "260679", "skill": "D-ADD", "statement": "Обчисли: 4,6 + 7,8", "gold": "12.4", "pred": "12.4", "completions": ["Відповідь: 12.4"]}
+{"id": "039e25", "skill": "D-ADD", "statement": "Обчисли: 9,6 + 9,5", "gold": "19.1", "pred": "19.1", "completions": ["Відповідь: 19.1"]}
+{"id": "703e53", "skill": "D-ADD", "statement": "Обчисли: 5,5 + 6,9", "gold": "12.4", "pred": "12.4", "completions": ["Відповідь: 12.4"]}
+{"id": "0c5603", "skill": "D-ADD", "statement": "Обчисли: 9,4 + 9,8", "gold": "19.2", "pred": "19.2", "completions": ["Відповідь: 19.2"]}
+{"id": "b07822", "skill": "D-ADD", "statement": "Обчисли: 2,5 + 5,5", "gold": "8", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "ba5c87", "skill": "D-ADD", "statement": "Обчисли: 4,8 + 2,7", "gold": "7.5", "pred": "7.5", "completions": ["Відповідь: 7.5"]}
+{"id": "9c31b9", "skill": "D-ADD", "statement": "Обчисли: 3,8 + 1,7", "gold": "5.5", "pred": "5.5", "completions": ["Відповідь: 5.5"]}
+{"id": "aecb9e", "skill": "D-ADD", "statement": "Обчисли: 1,9 + 8,5", "gold": "10.4", "pred": "10.4", "completions": ["Відповідь: 10.4"]}
+{"id": "2edc49", "skill": "D-ADD", "statement": "Обчисли: 3,5 + 1,9", "gold": "5.4", "pred": "5.4", "completions": ["Відповідь: 5.4"]}
+{"id": "f2bdfe", "skill": "D-MUL10", "statement": "Обчисли: 466,1 : 100", "gold": "4.661", "pred": "4.661", "completions": ["Відповідь: 4.661"]}
+{"id": "1206be", "skill": "D-MUL10", "statement": "Обчисли: 138 : 10", "gold": "69/5", "pred": "13.8", "completions": ["Відповідь: 13.8"]}
+{"id": "a44c82", "skill": "D-MUL10", "statement": "Обчисли: 176,2 × 100", "gold": "17620", "pred": "17620", "completions": ["Відповідь: 17620"]}
+{"id": "bed23f", "skill": "D-MUL10", "statement": "Обчисли: 41,15 : 100", "gold": "0.4115", "pred": "0.4115", "completions": ["Відповідь: 0.4115"]}
+{"id": "8318e1", "skill": "D-MUL10", "statement": "Обчисли: 860,4 × 1000", "gold": "860400", "pred": "860400", "completions": ["Відповідь: 860400"]}
+{"id": "33574a", "skill": "D-MUL10", "statement": "Обчисли: 3,711 × 1000", "gold": "3711", "pred": "3711", "completions": ["Відповідь: 3711"]}
+{"id": "77908a", "skill": "D-MUL10", "statement": "Обчисли: 4,544 × 100", "gold": "454.4", "pred": "454.4", "completions": ["Відповідь: 454.4"]}
+{"id": "d76bc4", "skill": "D-MUL10", "statement": "Обчисли: 96,51 : 100", "gold": "0.9651", "pred": "0.9651", "completions": ["Відповідь: 0.9651"]}
+{"id": "d3fff0", "skill": "D-MUL10", "statement": "Обчисли: 7,277 : 100", "gold": "0.07277", "pred": "0.07277", "completions": ["Відповідь: 0.07277"]}
+{"id": "4dcd35", "skill": "D-MUL10", "statement": "Обчисли: 5,15 × 100", "gold": "515", "pred": "515", "completions": ["Відповідь: 515"]}
+{"id": "5bc84a", "skill": "D-MUL10", "statement": "Обчисли: 805,6 × 1000", "gold": "805600", "pred": "805600", "completions": ["Відповідь: 805600"]}
+{"id": "fa0d5d", "skill": "D-MUL10", "statement": "Обчисли: 103 : 100", "gold": "103/100", "pred": "1.03", "completions": ["Відповідь: 1.03"]}
+{"id": "367467", "skill": "D-SUB", "statement": "Обчисли: 18,31 - 14,2", "gold": "4.11", "pred": "4.1", "completions": ["Відповідь: 4.1"]}
+{"id": "5aabbc", "skill": "D-SUB", "statement": "Обчисли: 9,87 - 1,4", "gold": "8.47", "pred": "8.47", "completions": ["Відповідь: 8.47"]}
+{"id": "a69fce", "skill": "D-SUB", "statement": "Обчисли: 7,14 - 4,1", "gold": "3.04", "pred": "3", "completions": ["Відповідь: 3.0"]}
+{"id": "e59d75", "skill": "D-SUB", "statement": "Обчисли: 24,39 - 3,6", "gold": "20.79", "pred": "20.79", "completions": ["Відповідь: 20.79"]}
+{"id": "e66f01", "skill": "D-SUB", "statement": "Обчисли: 9,11 - 6,3", "gold": "2.81", "pred": "2.8", "completions": ["Відповідь: 2.8"]}
+{"id": "80d5de", "skill": "D-SUB", "statement": "Обчисли: 26,38 - 23,3", "gold": "3.08", "pred": "3.08", "completions": ["Відповідь: 3.08"]}
+{"id": "8a020c", "skill": "D-SUB", "statement": "Обчисли: 15,62 - 10,8", "gold": "4.82", "pred": "4.82", "completions": ["Відповідь: 4.82"]}
+{"id": "f7eb0f", "skill": "D-SUB", "statement": "Обчисли: 7,27 - 1,1", "gold": "6.17", "pred": "6.17", "completions": ["Відповідь: 6.17"]}
+{"id": "7d5fc0", "skill": "D-SUB", "statement": "Обчисли: 9,48 - 6,2", "gold": "3.28", "pred": "3.22", "completions": ["Відповідь: 3.22"]}
+{"id": "609d6f", "skill": "D-SUB", "statement": "Обчисли: 27,53 - 16,8", "gold": "10.73", "pred": "10.73", "completions": ["Відповідь: 10.73"]}
+{"id": "ded258", "skill": "D-SUB", "statement": "Обчисли: 9,55 - 5,9", "gold": "3.65", "pred": "3.6", "completions": ["Відповідь: 3.6"]}
+{"id": "dd8c2c", "skill": "D-SUB", "statement": "Обчисли: 11,39 - 6,3", "gold": "5.09", "pred": "5", "completions": ["Відповідь: 5.0"]}
+{"id": "4f0bcb", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: x - 241 = 283", "gold": "524", "pred": "524", "completions": ["Відповідь: 524"]}
+{"id": "33942e", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: x - 27 = 42", "gold": "69", "pred": "69", "completions": ["Відповідь: 69"]}
+{"id": "aea3ba", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: x - 80 = 266", "gold": "346", "pred": "346", "completions": ["Відповідь: 346"]}
+{"id": "43a38f", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: 44 + x = 475", "gold": "431", "pred": "431", "completions": ["Відповідь: 431"]}
+{"id": "f480a9", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: 365 + x = 397", "gold": "32", "pred": "32", "completions": ["Відповідь: 32"]}
+{"id": "f522c5", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: 318 - x = 194", "gold": "124", "pred": "124", "completions": ["Відповідь: 124"]}
+{"id": "c985e1", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: x - 322 = 8", "gold": "330", "pred": "310", "completions": ["Відповідь: 310"]}
+{"id": "352589", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: x + 350 = 360", "gold": "10", "pred": "10", "completions": ["Відповідь: 10"]}
+{"id": "f60fc4", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: x + 185 = 298", "gold": "113", "pred": "113", "completions": ["Відповідь: 113"]}
+{"id": "4106ac", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: x - 375 = 101", "gold": "476", "pred": "476", "completions": ["Відповідь: 476"]}
+{"id": "494110", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: x + 248 = 699", "gold": "451", "pred": "451", "completions": ["Відповідь: 451"]}
+{"id": "8555bc", "skill": "EQ-ADD-SUB", "statement": "Розв'яжи рівняння: x + 113 = 399", "gold": "286", "pred": "286", "completions": ["Відповідь: 286"]}
+{"id": "f6d004", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: x : 5 = 23", "gold": "115", "pred": "46.5", "completions": ["Відповідь: 46.5"]}
+{"id": "e03373", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: x : 12 = 3", "gold": "36", "pred": "4", "completions": ["Відповідь: 4"]}
+{"id": "f2ca86", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: x × 14 = 434", "gold": "31", "pred": "31", "completions": ["Відповідь: 31"]}
+{"id": "04c641", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: 55 : x = 5", "gold": "11", "pred": "11", "completions": ["Відповідь: 11"]}
+{"id": "80e81a", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: x : 8 = 10", "gold": "80", "pred": "80", "completions": ["Відповідь: 80"]}
+{"id": "39d2ba", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: 115 : x = 5", "gold": "23", "pred": "23", "completions": ["Відповідь: 23"]}
+{"id": "0747fe", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: x : 3 = 30", "gold": "90", "pred": "10", "completions": ["Відповідь: 10"]}
+{"id": "17c46f", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: 116 : x = 4", "gold": "29", "pred": "29", "completions": ["Відповідь: 29"]}
+{"id": "18ac34", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: x : 5 = 2", "gold": "10", "pred": "10", "completions": ["Відповідь: 10"]}
+{"id": "bd173f", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: 28 : x = 4", "gold": "7", "pred": "7", "completions": ["Відповідь: 7"]}
+{"id": "176d1d", "skill": "EQ-MUL", "statement": "Розв'яжи рівняння: x × 15 = 585", "gold": "39", "pred": "39", "completions": ["Відповідь: 39"]}
+{"id": "cc2374", "skill": "F-MIXED", "statement": "Запиши неправильний дріб 44/5 мішаним числом. Яка в нього дробова частина?", "gold": "4/5", "pred": "84/5", "completions": ["Відповідь: 8 4/5"]}
+{"id": "a68509", "skill": "F-MIXED", "statement": "Виділи цілу частину неправильного дробу 87/10.", "gold": "8", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "e2f01c", "skill": "F-MIXED", "statement": "Запиши неправильний дріб 79/9 мішаним числом. Яка в нього дробова частина?", "gold": "7/9", "pred": "8.777", "completions": ["Відповідь: 8.777..."]}
+{"id": "5d0b5f", "skill": "F-MIXED", "statement": "Виділи цілу частину неправильного дробу 15/2.", "gold": "7", "pred": "7", "completions": ["Відповідь: 7"]}
+{"id": "1f40dc", "skill": "F-MIXED", "statement": "Виділи цілу частину неправильного дробу 26/3.", "gold": "8", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "c6653c", "skill": "F-MIXED", "statement": "Виділи цілу частину неправильного дробу 52/9.", "gold": "5", "pred": "5", "completions": ["Відповідь: 5"]}
+{"id": "a2965e", "skill": "F-MIXED", "statement": "Запиши неправильний дріб 89/7 мішаним числом. Яка в нього дробова частина?", "gold": "5/7", "pred": "125/7", "completions": ["Відповідь: 12 5/7"]}
+{"id": "80aad9", "skill": "F-REDUCE", "statement": "Скороти дріб 48/80 повністю. Який знаменник має скорочений дріб?", "gold": "5", "pred": "3", "completions": ["Відповідь: 3"]}
+{"id": "b7bcd2", "skill": "F-REDUCE", "statement": "Скороти дріб 8/72 повністю. Який знаменник має скорочений дріб?", "gold": "9", "pred": "1", "completions": ["Відповідь: 1"]}
+{"id": "3849f5", "skill": "F-REDUCE", "statement": "Скороти дріб 60/66 повністю. Який знаменник має скорочений дріб?", "gold": "11", "pred": "11", "completions": ["Відповідь: 11"]}
+{"id": "8e447d", "skill": "F-REDUCE", "statement": "Скороти дріб 36/48 повністю. Який чисельник має скорочений дріб?", "gold": "3", "pred": "3", "completions": ["Відповідь: 3"]}
+{"id": "0c54f1", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 63/99?", "gold": "9", "pred": "3", "completions": ["Відповідь: 3"]}
+{"id": "8f3206", "skill": "F-REDUCE", "statement": "Скороти дріб 108/198 повністю. Який чисельник має скорочений дріб?", "gold": "6", "pred": "2", "completions": ["Відповідь: 2"]}
+{"id": "f5bfa9", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 54/198?", "gold": "18", "pred": "3", "completions": ["Відповідь: 3"]}
+{"id": "7e7bd5", "skill": "F-REDUCE", "statement": "На яке найбільше число можна скоротити дріб 42/60?", "gold": "6", "pred": "7", "completions": ["Відповідь: 7"]}
+{"id": "7173f0", "skill": "F-REDUCE", "statement": "Скороти дріб 28/154 повністю. Який знаменник має скорочений дріб?", "gold": "11", "pred": "14", "completions": ["Відповідь: 14"]}
+{"id": "cf69ce", "skill": "F-REDUCE", "statement": "Скороти дріб 4/12 повністю. Який чисельник має скорочений дріб?", "gold": "1", "pred": "1", "completions": ["Відповідь: 1"]}
+{"id": "fa20e6", "skill": "F-REDUCE", "statement": "Скороти дріб 10/70 повністю. Який знаменник має скорочений дріб?", "gold": "7", "pred": "1", "completions": ["Відповідь: 1"]}
+{"id": "f69299", "skill": "F-REDUCE", "statement": "Скороти дріб 16/176 повністю. Який знаменник має скорочений дріб?", "gold": "11", "pred": "1", "completions": ["Відповідь: 1"]}
+{"id": "b9394f", "skill": "G-AREA", "statement": "Площа квадрата дорівнює 400 мм². Знайди довжину сторони.", "gold": "20", "pred": "20", "completions": ["Відповідь: 20 мм"]}
+{"id": "8a7f89", "skill": "G-AREA", "statement": "Площа квадрата дорівнює 625 см². Знайди довжину сторони.", "gold": "25", "pred": "25", "completions": ["Відповідь: 25 см"]}
+{"id": "510591", "skill": "G-AREA", "statement": "Площа квадрата дорівнює 169 км². Знайди довжину сторони.", "gold": "13", "pred": "13", "completions": ["Відповідь: 13 км"]}
+{"id": "56c19f", "skill": "G-AREA", "statement": "Площа квадрата дорівнює 784 дм². Знайди довжину сторони.", "gold": "28", "pred": "28", "completions": ["Відповідь: 28 дм"]}
+{"id": "2f7bf9", "skill": "G-PERIM", "statement": "Периметр квадрата дорівнює 52 см. Знайди довжину сторони.", "gold": "13", "pred": "13", "completions": ["Відповідь: 13"]}
+{"id": "cf02f1", "skill": "G-PERIM", "statement": "Периметр квадратної ділянки дорівнює 72 м. Знайди довжину сторони.", "gold": "18", "pred": "18", "completions": ["Відповідь: 18"]}
+{"id": "964326", "skill": "G-PERIM", "statement": "Периметр квадрата дорівнює 48 дм. Знайди довжину сторони.", "gold": "12", "pred": "12", "completions": ["Відповідь: 12"]}
+{"id": "7b6465", "skill": "G-VOL", "statement": "Об'єм прямокутного паралелепіпеда дорівнює 1152 см³, площа його основи 96 см². Знайди висоту.", "gold": "12", "pred": "12", "completions": ["Відповідь: 12"]}
+{"id": "cb4a13", "skill": "G-VOL", "statement": "Об'єм прямокутного паралелепіпеда дорівнює 162 дм³, площа його основи 18 дм². Знайди висоту.", "gold": "9", "pred": "9", "completions": ["Відповідь: 9 дм"]}
+{"id": "51cc27", "skill": "G-VOL", "statement": "Об'єм прямокутного паралелепіпеда дорівнює 320 дм³, площа його основи 32 дм². Знайди висоту.", "gold": "10", "pred": "10", "completions": ["Відповідь: 10"]}
+{"id": "dcbeb4", "skill": "G-VOL", "statement": "Ящик має форму прямокутного паралелепіпеда з довжиною 6 дм, шириною 9 дм і висотою 12 дм. Знайди його об'єм.", "gold": "648", "pred": "648", "completions": ["Відповідь: 648"]}
+{"id": "160f52", "skill": "G-VOL", "statement": "Знайди об'єм куба з ребром 11 дм.", "gold": "1331", "pred": "1331", "completions": ["Відповідь: 1331"]}
+{"id": "8ceb31", "skill": "G-VOL", "statement": "Об'єм прямокутного паралелепіпеда дорівнює 198 м³, площа його основи 33 м². Знайди висоту.", "gold": "6", "pred": "6", "completions": ["Відповідь: 6"]}
+{"id": "2c718e", "skill": "G-VOL", "statement": "Об'єм прямокутного паралелепіпеда дорівнює 280 м³, площа його основи 70 м². Знайди висоту.", "gold": "4", "pred": "4", "completions": ["Відповідь: 4"]}
+{"id": "c4568a", "skill": "G-VOL", "statement": "Знайди об'єм куба з ребром 10 м.", "gold": "1000", "pred": "1000", "completions": ["Відповідь: 1000 м³"]}
+{"id": "df4830", "skill": "G-VOL", "statement": "Об'єм прямокутного паралелепіпеда дорівнює 80 м³, площа його основи 10 м². Знайди висоту.", "gold": "8", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "4a0367", "skill": "MOTION", "statement": "Яхта пливе рівномірно й долає 72 км за 6 год. Знайди швидкість руху в км/год.", "gold": "12", "pred": "12", "completions": ["Відповідь: 12"]}
+{"id": "0a1ce6", "skill": "MOTION", "statement": "Електричка рухається рівномірно й долає 150 км за 2 год. Знайди швидкість руху в км/год.", "gold": "75", "pred": "75", "completions": ["Відповідь: 75"]}
+{"id": "5334c8", "skill": "MOTION", "statement": "Туристична група йде зі сталою швидкістю 3 км/год. Яку відстань подолано за 4 год? Відповідь дай у км.", "gold": "12", "pred": "12", "completions": ["Відповідь: 12"]}
+{"id": "217899", "skill": "MOTION", "statement": "Назустріч одне одному одночасно вийшли два пішоходи. Швидкість першого 87 м/хв, швидкість другого 68 м/хв. Вони зустрілися через 7 хв. Яка була початкова відстань між ними, у м?", "gold": "1085", "pred": "1026", "completions": ["Відповідь: 1026"]}
+{"id": "77322a", "skill": "MOTION", "statement": "Катер пливе зі сталою швидкістю 30 км/год. Весь шлях становить 90 км. Скільки годин триває рух?", "gold": "3", "pred": "3", "completions": ["Відповідь: 3"]}
+{"id": "88467b", "skill": "MOTION", "statement": "Потяг рухається зі сталою швидкістю 118 км/год. Весь шлях становить 826 км. Скільки годин триває рух?", "gold": "7", "pred": "7.5", "completions": ["Відповідь: 7.5"]}
+{"id": "2bc19b", "skill": "MOTION", "statement": "Електричка рухається рівномірно й долає 122 км за 2 год. Знайди швидкість руху в км/год.", "gold": "61", "pred": "61", "completions": ["Відповідь: 61"]}
+{"id": "ce810e", "skill": "MOTION", "statement": "Електричка рухається зі сталою швидкістю 52 км/год. Весь шлях становить 468 км. Скільки годин триває рух?", "gold": "9", "pred": "9.5", "completions": ["Відповідь: 9.5"]}
+{"id": "cb07fc", "skill": "MOTION", "statement": "Назустріч одне одному одночасно вирушили два потяги. Швидкість першого 76 км/год, швидкість другого 110 км/год. Вони зустрілися через 6 год. Яка була початкова відстань між ними, у км?", "gold": "1116", "pred": "428", "completions": ["Відповідь: 428"]}
+{"id": "6381b6", "skill": "MOTION", "statement": "Туристична група йде зі сталою швидкістю 6 км/год. Весь шлях становить 24 км. Скільки годин триває рух?", "gold": "4", "pred": "4", "completions": ["Відповідь: 4"]}
+{"id": "e6b031", "skill": "MOTION", "statement": "Велосипедист їде зі сталою швидкістю 19 км/год. Яку відстань подолано за 8 год? Відповідь дай у км.", "gold": "152", "pred": "152", "completions": ["Відповідь: 152"]}
+{"id": "cd7276", "skill": "MOTION", "statement": "Велосипедист їде зі сталою швидкістю 18 км/год. Весь шлях становить 36 км. Скільки годин триває рух?", "gold": "2", "pred": "2", "completions": ["Відповідь: 2"]}
+{"id": "ffe976", "skill": "N-ADD-MULTI", "statement": "Обчисли: 565 + 628", "gold": "1193", "pred": "1193", "completions": ["Відповідь: 1193"]}
+{"id": "0c83e7", "skill": "N-ADD-MULTI", "statement": "Обчисли: 138 + 495", "gold": "633", "pred": "633", "completions": ["Відповідь: 633"]}
+{"id": "7db430", "skill": "N-ADD-MULTI", "statement": "Обчисли: 769 + 435", "gold": "1204", "pred": "1204", "completions": ["Відповідь: 1204"]}
+{"id": "7f45b0", "skill": "N-ADD-MULTI", "statement": "Обчисли: 589 + 265", "gold": "854", "pred": "854", "completions": ["Відповідь: 854"]}
+{"id": "9f1995", "skill": "N-ADD-MULTI", "statement": "Обчисли: 187 + 695", "gold": "882", "pred": "882", "completions": ["Відповідь: 882"]}
+{"id": "02f0ee", "skill": "N-ADD-MULTI", "statement": "Обчисли: 806 + 827", "gold": "1633", "pred": "1633", "completions": ["Відповідь: 1633"]}
+{"id": "e41686", "skill": "N-ADD-MULTI", "statement": "Обчисли: 191 + 269", "gold": "460", "pred": "460", "completions": ["Відповідь: 460"]}
+{"id": "b91ddd", "skill": "N-ADD-MULTI", "statement": "Обчисли: 869 + 416", "gold": "1285", "pred": "1285", "completions": ["Відповідь: 1285"]}
+{"id": "dc28ff", "skill": "N-ADD-MULTI", "statement": "Обчисли: 507 + 246", "gold": "753", "pred": "753", "completions": ["Відповідь: 753"]}
+{"id": "95f19a", "skill": "N-ADD-MULTI", "statement": "Обчисли: 486 + 258", "gold": "744", "pred": "744", "completions": ["Відповідь: 744"]}
+{"id": "a9f530", "skill": "N-ADD-MULTI", "statement": "Обчисли: 807 + 757", "gold": "1564", "pred": "1564", "completions": ["Відповідь: 1564"]}
+{"id": "b464c5", "skill": "N-ADD-MULTI", "statement": "Обчисли: 139 + 483", "gold": "622", "pred": "622", "completions": ["Відповідь: 622"]}
+{"id": "1e17b0", "skill": "N-DIV-MULTI", "statement": "Обчисли: 2030 : 5", "gold": "406", "pred": "406", "completions": ["Відповідь: 406"]}
+{"id": "253676", "skill": "N-DIV-MULTI", "statement": "Обчисли: 610 : 2", "gold": "305", "pred": "305", "completions": ["Відповідь: 305"]}
+{"id": "d8ec58", "skill": "N-DIV-MULTI", "statement": "Обчисли: 44848 : 8", "gold": "5606", "pred": "5606", "completions": ["Відповідь: 5606"]}
+{"id": "faa13e", "skill": "N-DIV-MULTI", "statement": "Обчисли: 27921 : 3", "gold": "9307", "pred": "9307", "completions": ["Відповідь: 9307"]}
+{"id": "be372c", "skill": "N-DIV-MULTI", "statement": "Обчисли: 7254 : 9", "gold": "806", "pred": "806", "completions": ["Відповідь: 806"]}
+{"id": "3bfa9e", "skill": "N-DIV-MULTI", "statement": "Обчисли: 13612 : 2", "gold": "6806", "pred": "6806", "completions": ["Відповідь: 6806"]}
+{"id": "8be19a", "skill": "N-DIV-MULTI", "statement": "Обчисли: 5656 : 7", "gold": "808", "pred": "808", "completions": ["Відповідь: 808"]}
+{"id": "7543ad", "skill": "N-DIV-MULTI", "statement": "Обчисли: 212 : 2", "gold": "106", "pred": "106", "completions": ["Відповідь: 106"]}
+{"id": "ce6ec4", "skill": "N-DIV-MULTI", "statement": "Обчисли: 2127 : 3", "gold": "709", "pred": "709", "completions": ["Відповідь: 709"]}
+{"id": "c46435", "skill": "N-DIV-MULTI", "statement": "Обчисли: 72072 : 8", "gold": "9009", "pred": "9009", "completions": ["Відповідь: 9009"]}
+{"id": "20a958", "skill": "N-DIV-MULTI", "statement": "Обчисли: 327 : 3", "gold": "109", "pred": "109", "completions": ["Відповідь: 109"]}
+{"id": "c0d7c2", "skill": "N-DIV-MULTI", "statement": "Обчисли: 2545 : 5", "gold": "509", "pred": "509", "completions": ["Відповідь: 509"]}
+{"id": "ae80d8", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 163 на 9.", "gold": "1", "pred": "7", "completions": ["Відповідь: 7"]}
+{"id": "b18523", "skill": "N-DIVREM", "statement": "Знайди неповну частку від ділення 307 на 11.", "gold": "27", "pred": "27", "completions": ["Відповідь: 27"]}
+{"id": "d1f97a", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 298 на 12.", "gold": "10", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "a981dd", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 183 на 11.", "gold": "7", "pred": "5", "completions": ["Відповідь: 5"]}
+{"id": "8aaaf2", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 65 на 3.", "gold": "2", "pred": "2", "completions": ["Відповідь: 2"]}
+{"id": "f894ef", "skill": "N-DIVREM", "statement": "Знайди неповну частку від ділення 103 на 7.", "gold": "14", "pred": "14", "completions": ["Відповідь: 14"]}
+{"id": "754b82", "skill": "N-DIVREM", "statement": "Знайди неповну частку від ділення 249 на 10.", "gold": "24", "pred": "24", "completions": ["Відповідь: 24"]}
+{"id": "bf71ca", "skill": "N-DIVREM", "statement": "Знайди неповну частку від ділення 79 на 11.", "gold": "7", "pred": "7", "completions": ["Відповідь: 7"]}
+{"id": "aa1bc2", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 68 на 12.", "gold": "8", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "3e1e8b", "skill": "N-DIVREM", "statement": "Знайди неповну частку від ділення 174 на 7.", "gold": "24", "pred": "24", "completions": ["Відповідь: 24"]}
+{"id": "844e30", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 256 на 9.", "gold": "4", "pred": "7", "completions": ["Відповідь: 7"]}
+{"id": "056116", "skill": "N-DIVREM", "statement": "Знайди остачу від ділення 34 на 7.", "gold": "6", "pred": "3", "completions": ["Відповідь: 3"]}
+{"id": "566273", "skill": "N-DIVTEST", "statement": "Скільки з чисел 272, 796, 815, 225, 576, 728, 546, 496 діляться на 9?", "gold": "2", "pred": "4", "completions": ["Відповідь: 4"]}
+{"id": "82383c", "skill": "N-DIVTEST", "statement": "Скільки з чисел 241, 985, 484, 121, 965, 231, 523, 148 діляться на 5?", "gold": "2", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "d884d5", "skill": "N-DIVTEST", "statement": "Скільки з чисел 753, 942, 665, 182, 431, 669, 196, 332 діляться на 5?", "gold": "1", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "37a413", "skill": "N-DIVTEST", "statement": "Скільки з чисел 730, 545, 175, 724, 233, 342, 929, 612 діляться на 10?", "gold": "1", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "59c901", "skill": "N-DIVTEST", "statement": "Скільки з чисел 545, 809, 484, 987, 672, 139, 233, 943 діляться на 5?", "gold": "1", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "07758d", "skill": "N-DIVTEST", "statement": "Скільки з чисел 938, 307, 817, 223, 901, 883, 157, 437 діляться на 2?", "gold": "1", "pred": "4", "completions": ["Відповідь: 4"]}
+{"id": "fb59ac", "skill": "N-DIVTEST", "statement": "Скільки з чисел 810, 113, 678, 263, 335, 866, 448, 124 діляться на 9?", "gold": "1", "pred": "4", "completions": ["Відповідь: 4"]}
+{"id": "e3f899", "skill": "N-DIVTEST", "statement": "Скільки з чисел 989, 243, 186, 114, 738, 370, 439, 617 діляться на 3?", "gold": "4", "pred": "4", "completions": ["Відповідь: 4"]}
+{"id": "ccd2fa", "skill": "N-DIVTEST", "statement": "Скільки з чисел 290, 581, 336, 875, 429, 956, 743, 781 діляться на 2?", "gold": "3", "pred": "4", "completions": ["Відповідь: 4"]}
+{"id": "e1a86f", "skill": "N-DIVTEST", "statement": "Скільки з чисел 693, 349, 678, 917, 893, 477, 234, 508 діляться на 2?", "gold": "3", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "99fb2c", "skill": "N-DIVTEST", "statement": "Скільки з чисел 870, 170, 525, 670, 494, 730, 232, 650 діляться на 10?", "gold": "5", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "d324e5", "skill": "N-DIVTEST", "statement": "Скільки з чисел 243, 513, 474, 180, 216, 445, 629, 158 діляться на 9?", "gold": "4", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "193a1d", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 18 і 27.", "gold": "9", "pred": "9", "completions": ["Відповідь: 9"]}
+{"id": "b279f5", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 100 і 80.", "gold": "20", "pred": "20", "completions": ["Відповідь: 20"]}
+{"id": "f35423", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 108 і 24.", "gold": "12", "pred": "12", "completions": ["Відповідь: 12"]}
+{"id": "1f6eb1", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 54 і 24.", "gold": "6", "pred": "6", "completions": ["Відповідь: 6"]}
+{"id": "40724b", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 128 і 144.", "gold": "16", "pred": "16", "completions": ["Відповідь: 16"]}
+{"id": "0fb41b", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 40 і 70.", "gold": "10", "pred": "10", "completions": ["Відповідь: 10"]}
+{"id": "6c7000", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 60 і 45.", "gold": "15", "pred": "15", "completions": ["Відповідь: 15"]}
+{"id": "5b9a38", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 70 і 30.", "gold": "10", "pred": "10", "completions": ["Відповідь: 10"]}
+{"id": "86ffc4", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 32 і 72.", "gold": "8", "pred": "4", "completions": ["Відповідь: 4"]}
+{"id": "3c981c", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 80 і 112.", "gold": "16", "pred": "8", "completions": ["Відповідь: 8"]}
+{"id": "8b86d6", "skill": "N-GCD", "statement": "Знайди найбільший спільний дільник чисел 40 і 90.", "gold": "10", "pred": "10", "completions": ["Відповідь: 10"]}
+{"id": "c507a3", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 6 і 8.", "gold": "24", "pred": "24", "completions": ["Відповідь: 24"]}
+{"id": "8a5608", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 10 і 16.", "gold": "80", "pred": "80", "completions": ["Відповідь: 80"]}
+{"id": "009235", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 15 і 6.", "gold": "30", "pred": "30", "completions": ["Відповідь: 30"]}
+{"id": "5c3403", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 28 і 8.", "gold": "56", "pred": "56", "completions": ["Відповідь: 56"]}
+{"id": "0dea93", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 24 і 30.", "gold": "120", "pred": "120", "completions": ["Відповідь: 120"]}
+{"id": "41e2a2", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 8 і 28.", "gold": "56", "pred": "56", "completions": ["Відповідь: 56"]}
+{"id": "774a47", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 36 і 30.", "gold": "180", "pred": "180", "completions": ["Відповідь: 180"]}
+{"id": "62e782", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 56 і 64.", "gold": "448", "pred": "560", "completions": ["Відповідь: 560"]}
+{"id": "5f649a", "skill": "N-LCM", "statement": "Знайди найменше спільне кратне чисел 56 і 16.", "gold": "112", "pred": "224", "completions": ["Відповідь: 224"]}
+{"id": "ca482b", "skill": "N-MUL-MULTI", "statement": "Обчисли: 38 × 52", "gold": "1976", "pred": "1976", "completions": ["Відповідь: 1976"]}
+{"id": "25ce93", "skill": "N-MUL-MULTI", "statement": "Обчисли: 493 × 68", "gold": "33524", "pred": "33744", "completions": ["Відповідь: 33744"]}
+{"id": "63a362", "skill": "N-MUL-MULTI", "statement": "Обчисли: 244 × 42", "gold": "10248", "pred": "10168", "completions": ["Відповідь: 10168"]}
+{"id": "438973", "skill": "N-MUL-MULTI", "statement": "Обчисли: 120 × 25", "gold": "3000", "pred": "3000", "completions": ["Відповідь: 3000"]}
+{"id": "42edff", "skill": "N-MUL-MULTI", "statement": "Обчисли: 35 × 79", "gold": "2765", "pred": "2715", "completions": ["Відповідь: 2715"]}
+{"id": "7c1f91", "skill": "N-MUL-MULTI", "statement": "Обчисли: 254 × 28", "gold": "7112", "pred": "7112", "completions": ["Відповідь: 7112"]}
+{"id": "ef463c", "skill": "N-MUL-MULTI", "statement": "Обчисли: 204 × 87", "gold": "17748", "pred": "17628", "completions": ["Відповідь: 17628"]}
+{"id": "9297d6", "skill": "N-MUL-MULTI", "statement": "Обчисли: 411 × 56", "gold": "23016", "pred": "23176", "completions": ["Відповідь: 23 176"]}
+{"id": "224e22", "skill": "N-MUL-MULTI", "statement": "Обчисли: 254 × 18", "gold": "4572", "pred": "4612", "completions": ["Відповідь: 4612"]}
+{"id": "24530e", "skill": "N-MUL-MULTI", "statement": "Обчисли: 483 × 37", "gold": "17871", "pred": "17531", "completions": ["Відповідь: 17531"]}
+{"id": "51478b", "skill": "N-MUL-MULTI", "statement": "Обчисли: 117 × 35", "gold": "4095", "pred": "4005", "completions": ["Відповідь: 4005"]}
+{"id": "a969bd", "skill": "N-MUL-MULTI", "statement": "Обчисли: 86 × 89", "gold": "7654", "pred": "7654", "completions": ["Відповідь: 7654"]}
+{"id": "da6178", "skill": "N-ORDER", "statement": "Обчисли: 100 - 13 × 6", "gold": "22", "pred": "28", "completions": ["Відповідь: 28"]}
+{"id": "7d70f3", "skill": "N-ORDER", "statement": "Обчисли: 146 - 12 × 8", "gold": "50", "pred": "100", "completions": ["Відповідь: 100"]}
+{"id": "3b3a03", "skill": "N-ORDER", "statement": "Обчисли: 56 - 12 × 4", "gold": "8", "pred": "28", "completions": ["Відповідь: 28"]}
+{"id": "2f6d14", "skill": "N-ORDER", "statement": "Обчисли: 75 - 10 × 4", "gold": "35", "pred": "25", "completions": ["Відповідь: 25"]}
+{"id": "dba6f4", "skill": "N-ORDER", "statement": "Обчисли: 80 - 6 × 6", "gold": "44", "pred": "48", "completions": ["Відповідь: 48"]}
+{"id": "f16e49", "skill": "N-ORDER", "statement": "Обчисли: 76 - 10 × 7", "gold": "6", "pred": "13", "completions": ["Відповідь: 13"]}
+{"id": "ca6e3f", "skill": "N-ORDER", "statement": "Обчисли: 58 - 11 × 5", "gold": "3", "pred": "17", "completions": ["Відповідь: 17"]}
+{"id": "cf176b", "skill": "N-ORDER", "statement": "Обчисли: 74 - 10 × 7", "gold": "4", "pred": "42", "completions": ["Відповідь: 42"]}
+{"id": "1878c0", "skill": "N-ORDER", "statement": "Обчисли: 61 + 11 × 7", "gold": "138", "pred": "98", "completions": ["Відповідь: 98"]}
+{"id": "02b123", "skill": "N-ORDER", "statement": "Обчисли: 85 - 10 × 8", "gold": "5", "pred": "17", "completions": ["Відповідь: 17"]}
+{"id": "45580a", "skill": "N-ORDER", "statement": "Обчисли: 52 + 4 × 5", "gold": "72", "pred": "52", "completions": ["Відповідь: 52"]}
+{"id": "9c9925", "skill": "N-ORDER", "statement": "Обчисли: 90 - 11 × 4", "gold": "46", "pred": "44", "completions": ["Відповідь: 44"]}
+{"id": "26df8b", "skill": "N-POWER", "statement": "Обчисли: 8³ - 5", "gold": "507", "pred": "511", "completions": ["Відповідь: 511"]}
+{"id": "1fa0b5", "skill": "N-POWER", "statement": "Обчисли: 6⁴ + 30", "gold": "1326", "pred": "1296", "completions": ["Відповідь: 1296"]}
+{"id": "de9330", "skill": "N-POWER", "statement": "Обчисли: 4³", "gold": "64", "pred": "64", "completions": ["Відповідь: 64"]}
+{"id": "2d903b", "skill": "N-POWER", "statement": "Обчисли: 9³", "gold": "729", "pred": "729", "completions": ["Відповідь: 729"]}
+{"id": "131f04", "skill": "N-POWER", "statement": "Обчисли: 7³ - 18", "gold": "325", "pred": "343", "completions": ["Відповідь: 343"]}
+{"id": "300acd", "skill": "N-POWER", "statement": "Обчисли: 4³ + 3", "gold": "67", "pred": "64", "completions": ["Відповідь: 64"]}
+{"id": "44abbd", "skill": "N-POWER", "statement": "Обчисли: 9³ - 14", "gold": "715", "pred": "729", "completions": ["Відповідь: 729"]}
+{"id": "2650b3", "skill": "N-POWER", "statement": "Обчисли: 2³ + 3", "gold": "11", "pred": "11", "completions": ["Відповідь: 11"]}
+{"id": "3806a8", "skill": "N-POWER", "statement": "Обчисли: 7³", "gold": "343", "pred": "343", "completions": ["Відповідь: 343"]}
+{"id": "969fa2", "skill": "N-ROUND", "statement": "Округли число 5320 до тисяч.", "gold": "5000", "pred": "5000", "completions": ["Відповідь: 5000"]}
+{"id": "d0470f", "skill": "N-ROUND", "statement": "Округли число 4625 до тисяч.", "gold": "5000", "pred": "5000", "completions": ["Відповідь: 5000"]}
+{"id": "851f34", "skill": "N-ROUND", "statement": "Округли число 61766 до тисяч.", "gold": "62000", "pred": "62000", "completions": ["Відповідь: 62000"]}
+{"id": "87c6b3", "skill": "N-ROUND", "statement": "Округли число 9666 до сотень.", "gold": "9700", "pred": "9600", "completions": ["Відповідь: 9600"]}
+{"id": "9717e7", "skill": "N-ROUND", "statement": "Округли число 244173 до десятків.", "gold": "244170", "pred": "244170", "completions": ["Відповідь: 244170"]}
+{"id": "11fbec", "skill": "N-ROUND", "statement": "Округли число 48658 до тисяч.", "gold": "49000", "pred": "49000", "completions": ["Відповідь: 49000"]}
+{"id": "6e8484", "skill": "N-ROUND", "statement": "Округли число 5701 до тисяч.", "gold": "6000", "pred": "6000", "completions": ["Відповідь: 6000"]}
+{"id": "1d9dd1", "skill": "N-ROUND", "statement": "Округли число 6153 до сотень.", "gold": "6200", "pred": "6200", "completions": ["Відповідь: 6200"]}
+{"id": "8ff59c", "skill": "N-ROUND", "statement": "Округли число 599659 до сотень.", "gold": "599700", "pred": "599600", "completions": ["Відповідь: 599600"]}
+{"id": "7725d8", "skill": "N-ROUND", "statement": "Округли число 958278 до сотень.", "gold": "958300", "pred": "958000", "completions": ["Відповідь: 958000"]}
+{"id": "059f96", "skill": "N-ROUND", "statement": "Округли число 23 до десятків.", "gold": "20", "pred": "20", "completions": ["Відповідь: 20"]}
+{"id": "7510c3", "skill": "N-ROUND", "statement": "Округли число 931479 до тисяч.", "gold": "931000", "pred": "931000", "completions": ["Відповідь: 931000"]}
+{"id": "5497db", "skill": "N-SUB-MULTI", "statement": "Обчисли: 765 - 658", "gold": "107", "pred": "107", "completions": ["Відповідь: 107"]}
+{"id": "42c79c", "skill": "N-SUB-MULTI", "statement": "Обчисли: 923 - 899", "gold": "24", "pred": "24", "completions": ["Відповідь: 24"]}
+{"id": "03f338", "skill": "N-SUB-MULTI", "statement": "Обчисли: 672 - 159", "gold": "513", "pred": "513", "completions": ["Відповідь: 513"]}
+{"id": "5fc816", "skill": "N-SUB-MULTI", "statement": "Обчисли: 655 - 249", "gold": "406", "pred": "406", "completions": ["Відповідь: 406"]}
+{"id": "21f343", "skill": "N-SUB-MULTI", "statement": "Обчисли: 404 - 235", "gold": "169", "pred": "169", "completions": ["Відповідь: 169"]}
+{"id": "2bd8af", "skill": "N-SUB-MULTI", "statement": "Обчисли: 660 - 554", "gold": "106", "pred": "106", "completions": ["Відповідь: 106"]}
+{"id": "afe987", "skill": "N-SUB-MULTI", "statement": "Обчисли: 261 - 155", "gold": "106", "pred": "106", "completions": ["Відповідь: 106"]}
+{"id": "18357a", "skill": "N-SUB-MULTI", "statement": "Обчисли: 448 - 399", "gold": "49", "pred": "49", "completions": ["Відповідь: 49"]}
+{"id": "ea75e2", "skill": "N-SUB-MULTI", "statement": "Обчисли: 970 - 896", "gold": "74", "pred": "74", "completions": ["Відповідь: 74"]}
+{"id": "63989a", "skill": "N-SUB-MULTI", "statement": "Обчисли: 942 - 729", "gold": "213", "pred": "213", "completions": ["Відповідь: 213"]}
+{"id": "3733ef", "skill": "N-SUB-MULTI", "statement": "Обчисли: 214 - 138", "gold": "76", "pred": "76", "completions": ["Відповідь: 76"]}
+{"id": "89d330", "skill": "N-SUB-MULTI", "statement": "Обчисли: 680 - 112", "gold": "568", "pred": "568", "completions": ["Відповідь: 568"]}
+{"id": "5bd50c", "skill": "P-PCT", "statement": "Туристи пройшли 75% маршруту, і це 585 км. Яка довжина всього маршруту в кілометрах?", "gold": "780", "pred": "750", "completions": ["Відповідь: 750"]}
+{"id": "30f140", "skill": "P-PCT", "statement": "Довжина маршруту 150 км. Туристи вже пройшли 20% маршруту. Скільки кілометрів вони пройшли?", "gold": "30", "pred": "30", "completions": ["Відповідь: 30"]}
+{"id": "802ed0", "skill": "P-PCT", "statement": "Туристи пройшли 25% маршруту, і це 130 км. Яка довжина всього маршруту в кілометрах?", "gold": "520", "pred": "520", "completions": ["Відповідь: 520"]}
+{"id": "f0437d", "skill": "P-PCT", "statement": "Знижка становить 25% від ціни, і це 190 грн. Скільки гривень коштував товар без знижки?", "gold": "760", "pred": "760", "completions": ["Відповідь: 760"]}
+{"id": "56a5b0", "skill": "P-PCT", "statement": "Туристи пройшли 25% маршруту, і це 94 км. Яка довжина всього маршруту в кілометрах?", "gold": "376", "pred": "376", "completions": ["Відповідь: 376"]}
+{"id": "2818de", "skill": "P-PCT", "statement": "Туристи пройшли 25% маршруту, і це 191 км. Яка довжина всього маршруту в кілометрах?", "gold": "764", "pred": "760", "completions": ["Відповідь: 760"]}
+{"id": "306daf", "skill": "P-PCT", "statement": "Туристи пройшли 20% маршруту, і це 148 км. Яка довжина всього маршруту в кілометрах?", "gold": "740", "pred": "700", "completions": ["Відповідь: 700"]}
+{"id": "f6aa03", "skill": "P-PCT", "statement": "Ціна товару 405 грн. Знижка становить 20% від ціни. Скільки гривень становить знижка?", "gold": "81", "pred": "81", "completions": ["Відповідь: 81"]}
+{"id": "c5c85a", "skill": "P-PCT", "statement": "Знайди число, якщо його 40% становлять 148.", "gold": "370", "pred": "370", "completions": ["Відповідь: 370"]}
+{"id": "09839e", "skill": "P-PCT", "statement": "Знайди 5% від числа 400.", "gold": "20", "pred": "20", "completions": ["Відповідь: 20"]}
+{"id": "b3eff5", "skill": "P-PCT", "statement": "Ціна товару 795 грн. Знижка становить 20% від ціни. Скільки гривень становить знижка?", "gold": "159", "pred": "159", "completions": ["Відповідь: 159"]}
+{"id": "4b79e6", "skill": "P-PCT", "statement": "Знайди 60% від числа 720.", "gold": "432", "pred": "432", "completions": ["Відповідь: 432"]}
+{"id": "2c19d5", "skill": "U-LEN", "statement": "Переведи 2 дм у сантиметри.", "gold": "20", "pred": "20", "completions": ["Відповідь: 20 см"]}
+{"id": "cda69a", "skill": "U-LEN", "statement": "Переведи 59000 м у кілометри.", "gold": "59", "pred": "59", "completions": ["Відповідь: 59 км"]}
+{"id": "26413f", "skill": "U-LEN", "statement": "Переведи 310 см у дециметри.", "gold": "31", "pred": "31", "completions": ["Відповідь: 31.0"]}
+{"id": "7ff19a", "skill": "U-LEN", "statement": "Переведи 5400 см у метри.", "gold": "54", "pred": "54", "completions": ["Відповідь: 54."]}
+{"id": "f9bef5", "skill": "U-LEN", "statement": "Переведи 8 м у дециметри.", "gold": "80", "pred": "800", "completions": ["Відповідь: 800 дециметрів."]}
+{"id": "ab87eb", "skill": "U-LEN", "statement": "Запиши в сантиметрах: 3 дм 2 см.", "gold": "32", "pred": "32", "completions": ["Відповідь: 32 см"]}
+{"id": "70706a", "skill": "U-LEN", "statement": "Переведи 4300 см у метри.", "gold": "43", "pred": "43", "completions": ["Відповідь: 43 м"]}
+{"id": "b2e2e9", "skill": "U-LEN", "statement": "Запиши в сантиметрах: 11 м 95 см.", "gold": "1195", "pred": "1195", "completions": ["Відповідь: 1195 см"]}
+{"id": "e4c4a6", "skill": "U-LEN", "statement": "Переведи 500 см у метри.", "gold": "5", "pred": "5", "completions": ["Відповідь: 5 м"]}
+{"id": "6aad3d", "skill": "U-LEN", "statement": "Переведи 2 м у сантиметри.", "gold": "200", "pred": "200", "completions": ["Відповідь: 200 см"]}
+{"id": "4a36b1", "skill": "U-LEN", "statement": "Запиши в сантиметрах: 15 м 13 см.", "gold": "1513", "pred": "1513", "completions": ["Відповідь: 1513 см"]}
+{"id": "797be4", "skill": "U-LEN", "statement": "Переведи 570 см у дециметри.", "gold": "57", "pred": "5.7", "completions": ["Відповідь: 5.7"]}
+{"id": "1d5dd9", "skill": "U-MASS", "statement": "Переведи 9 т у центнери.", "gold": "90", "pred": "90", "completions": ["Відповідь: 90"]}
+{"id": "aebf78", "skill": "U-MASS", "statement": "Запиши в кілограмах: 3 т 479 кг.", "gold": "3479", "pred": "3479", "completions": ["Відповідь: 3479 кг"]}
+{"id": "daaa2c", "skill": "U-MASS", "statement": "Переведи 43 ц у кілограми.", "gold": "4300", "pred": "430", "completions": ["Відповідь: 430 кг"]}
+{"id": "a4828e", "skill": "U-MASS", "statement": "Запиши в центнерах: 13 т 7 ц.", "gold": "137", "pred": "137", "completions": ["Відповідь: 137 ц"]}
+{"id": "6d5cf5", "skill": "U-MASS", "statement": "Запиши в грамах: 3 кг 31 г.", "gold": "3031", "pred": "3310", "completions": ["Відповідь: 3310 грамів."]}
+{"id": "7cf1bc", "skill": "U-MASS", "statement": "Переведи 5600 кг у центнери.", "gold": "56", "pred": "56", "completions": ["Відповідь: 56"]}
+{"id": "9a904b", "skill": "U-MASS", "statement": "Переведи 60 ц у тонни.", "gold": "6", "pred": "60", "completions": ["Відповідь: 60"]}
+{"id": "11af52", "skill": "U-MASS", "statement": "Переведи 13000 г у кілограми.", "gold": "13", "pred": "130", "completions": ["Відповідь: 130 кг"]}
+{"id": "593840", "skill": "U-MASS", "statement": "Переведи 1600 кг у центнери.", "gold": "16", "pred": "16", "completions": ["Відповідь: 16"]}
+{"id": "b5475c", "skill": "U-MASS", "statement": "Переведи 48 кг у грами.", "gold": "48000", "pred": "48000", "completions": ["Відповідь: 48000"]}
+{"id": "d3ff77", "skill": "U-MASS", "statement": "Переведи 56 кг у грами.", "gold": "56000", "pred": "56000", "completions": ["Відповідь: 56000"]}
+{"id": "6ae60d", "skill": "U-MASS", "statement": "Запиши в кілограмах: 6 ц 44 кг.", "gold": "644", "pred": "74", "completions": ["Відповідь: 74 кг"]}
+{"id": "af943c", "skill": "U-TIME", "statement": "Переведи 40 хв у секунди.", "gold": "2400", "pred": "2400", "completions": ["Відповідь: 2400"]}
+{"id": "c5c428", "skill": "U-TIME", "statement": "Запиши в хвилинах: 13 год 9 хв.", "gold": "789", "pred": "99", "completions": ["Відповідь: 99 хв."]}
+{"id": "49609b", "skill": "U-TIME", "statement": "Запиши в хвилинах: 6 год 28 хв.", "gold": "388", "pred": "408", "completions": ["Відповідь: 408 хв."]}
+{"id": "ac70e2", "skill": "U-TIME", "statement": "Переведи 23 хв у секунди.", "gold": "1380", "pred": "1440", "completions": ["Відповідь: 1440"]}
+{"id": "6f59c5", "skill": "U-TIME", "statement": "Переведи 2700 с у хвилини.", "gold": "45", "pred": "45", "completions": ["Відповідь: 45"]}
+{"id": "136bcb", "skill": "U-TIME", "statement": "Запиши в секундах: 11 хв 39 с.", "gold": "699", "pred": "799", "completions": ["Відповідь: 799"]}
+{"id": "02f5cd", "skill": "U-TIME", "statement": "Переведи 7 год у хвилини.", "gold": "420", "pred": "420", "completions": ["Відповідь: 420"]}
+{"id": "458a92", "skill": "U-TIME", "statement": "Запиши в хвилинах: 11 год 8 хв.", "gold": "668", "pred": "78", "completions": ["Відповідь: 78 хв."]}
+{"id": "469d0e", "skill": "U-TIME", "statement": "Запиши в секундах: 13 хв 6 с.", "gold": "786", "pred": "806", "completions": ["Відповідь: 806"]}
+{"id": "ea1468", "skill": "U-TIME", "statement": "Запиши в хвилинах: 12 год 24 хв.", "gold": "744", "pred": "180", "completions": ["Відповідь: 180 хв."]}
+{"id": "02d631", "skill": "U-TIME", "statement": "Переведи 10 год у хвилини.", "gold": "600", "pred": "600", "completions": ["Відповідь: 600"]}
+{"id": "766a65", "skill": "WORD-1", "statement": "У кожному ряду актової зали є 32 стільці. Усього є 9 рядів. Скільки стільців у залі?", "gold": "288", "pred": "288", "completions": ["Відповідь: 288"]}
+{"id": "1ed7b7", "skill": "WORD-1", "statement": "Туристична група щодня проходить 25 км. Скільки кілометрів вона пройде за 13 днів?", "gold": "325", "pred": "325", "completions": ["Відповідь: 325"]}
+{"id": "604574", "skill": "WORD-1", "statement": "Порівну розклали 90 яблук у 6 кошиків. Скільки яблук у кожному кошику?", "gold": "15", "pred": "15", "completions": ["Відповідь: 15"]}
+{"id": "6c4e7f", "skill": "WORD-1", "statement": "Один зошит коштує 58 грн. Скільки гривень треба заплатити за 9 зошитів?", "gold": "522", "pred": "522", "completions": ["Відповідь: 522"]}
+{"id": "43fced", "skill": "WORD-1", "statement": "З першої грядки зібрали 853 кг моркви, а з другої грядки зібрали 154 кг. На скільки кілограмів більше зібрали з першої грядки?", "gold": "699", "pred": "700", "completions": ["Відповідь: 700"]}
+{"id": "797a33", "skill": "WORD-1", "statement": "Один пакет містить 20 яблук. Придбали 3 пакети. Скільки яблук придбали?", "gold": "60", "pred": "60", "completions": ["Відповідь: 60"]}
+{"id": "19cb1b", "skill": "WORD-1", "statement": "У кожному кошику є 50 груш. Усього є 6 кошиків. Скільки груш у всіх кошиках разом?", "gold": "300", "pred": "300", "completions": ["Відповідь: 300"]}
+{"id": "674a60", "skill": "WORD-1", "statement": "З першої грядки зібрали 355 кг моркви, а з другої грядки зібрали 311 кг. На скільки кілограмів більше зібрали з першої грядки?", "gold": "44", "pred": "44", "completions": ["Відповідь: 44"]}
+{"id": "50145f", "skill": "WORD-1", "statement": "Довжина першої стежки 794 м, а довжина другої стежки 316 м. На скільки метрів перша стежка довша?", "gold": "478", "pred": "478", "completions": ["Відповідь: 478"]}
+{"id": "9c9b3b", "skill": "WORD-1", "statement": "Туристична група щодня проходить 19 км. Скільки кілометрів вона пройде за 8 днів?", "gold": "152", "pred": "152", "completions": ["Відповідь: 152"]}
+{"id": "573f51", "skill": "WORD-1", "statement": "Заплатили 126 грн за 7 зошитів, усі зошити однакові. Скільки гривень коштує один зошит?", "gold": "18", "pred": "18", "completions": ["Відповідь: 18"]}
+{"id": "2585b4", "skill": "WORD-1", "statement": "У першій цистерні 450 л води, а в другій цистерні 114 л. На скільки літрів у другій цистерні менше води?", "gold": "336", "pred": "336", "completions": ["Відповідь: 336"]}
+{"id": "630c9a", "skill": "WORD-2", "statement": "У магазин привезли 3 ящики, у кожному ящику є 12 яблук. За день продали 9 яблук. Скільки яблук залишилося?", "gold": "27", "pred": "36", "completions": ["Відповідь: 36"]}
+{"id": "3a2337", "skill": "WORD-2", "statement": "У двох бочках було 24 л і 147 л соку. Увесь сік порівну розлили у 9 бідонів. Скільки літрів соку у кожному бідоні?", "gold": "19", "pred": "17.7", "completions": ["Відповідь: 17.7"]}
+{"id": "2d9330", "skill": "WORD-2", "statement": "На стоянці було 419 велосипедів. Приїхало ще 117 велосипедів, а 497 велосипедів поїхало. Скільки велосипедів на стоянці тепер?", "gold": "39", "pred": "255", "completions": ["Відповідь: 255"]}
+{"id": "d30417", "skill": "WORD-2", "statement": "Купили 5 пакетів. У кожному пакеті є 13 яблук, а ще окремо є 28 яблук. Скільки всього яблук?", "gold": "93", "pred": "103", "completions": ["Відповідь: 103"]}
+{"id": "40f313", "skill": "WORD-2", "statement": "У їдальні є 10 столів. Біля кожного столу є 3 стільці, а ще є 4 стільці окремо біля стіни. Скільки всього стільців у їдальні?", "gold": "34", "pred": "39", "completions": ["Відповідь: 39"]}
+{"id": "5e2d70", "skill": "WORD-2", "statement": "У баку було 322 л води. Уранці використали 99 л, а ввечері ще 30 л. Скільки літрів води лишилося?", "gold": "193", "pred": "193", "completions": ["Відповідь: 193"]}
+{"id": "b980e2", "skill": "WORD-2", "statement": "Продали 8 квитків для дітей по 50 грн і 9 квитків для дорослих по 47 грн. Скільки гривень виручили?", "gold": "823", "pred": "613", "completions": ["Відповідь: 613"]}
+{"id": "10d38f", "skill": "WORD-2", "statement": "У їдальні є 6 столів. Біля кожного столу є 8 стільців, а ще є 2 стільці окремо біля стіни. Скільки всього стільців у їдальні?", "gold": "50", "pred": "50", "completions": ["Відповідь: 50"]}
+{"id": "1db1c5", "skill": "WORD-2", "statement": "У мішку було 364 кг борошна. Додали ще 104 кг, а потім використали 314 кг. Скільки кілограмів борошна лишилося?", "gold": "154", "pred": "207", "completions": ["Відповідь: 207"]}
+{"id": "bf04b7", "skill": "WORD-2", "statement": "У магазин привезли 4 ящики, у кожному ящику є 25 яблук. За день продали 3 яблука. Скільки яблук залишилося?", "gold": "97", "pred": "97", "completions": ["Відповідь: 97"]}
+{"id": "d37ddd", "skill": "WORD-2", "statement": "Купили 9 пакетів. У кожному пакеті є 21 яблуко, а ще окремо є 27 яблук. Скільки всього яблук?", "gold": "216", "pred": "219", "completions": ["Відповідь: 219"]}
+{"id": "fdb736", "skill": "WORD-2", "statement": "Купили 8 пакетів. У кожному пакеті є 10 яблук, а ще окремо є 19 яблук. Скільки всього яблук?", "gold": "99", "pred": "97", "completions": ["Відповідь: 97"]}
